@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<robot name="pallet_rack_bay_three_levels">
+  <link name="pallet_rack_bay_three_levels_body">
+    <inertial><origin xyz="0 0 1.94371" rpy="0 0 0"/><mass value="248.160"/><inertia ixx="317.67271" ixy="0" ixz="0" iyy="622.27728" iyz="0" izz="434.14695"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/pallet_rack_bay_three_levels_body.glb"/></geometry></visual>
+    <collision><origin xyz="-1.3875 -0.515 1.8" rpy="0 0 0"/><geometry><box size="0.075 0.07 3.6"/></geometry></collision>
+    <collision><origin xyz="-1.3875 -0.515 0.004" rpy="0 0 0"/><geometry><box size="0.12 0.12 0.008"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0.515 1.8" rpy="0 0 0"/><geometry><box size="0.075 0.07 3.6"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0.515 0.004" rpy="0 0 0"/><geometry><box size="0.12 0.12 0.008"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0 0.15" rpy="0 0 0"/><geometry><box size="0.025 0.96 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0 3.45" rpy="0 0 0"/><geometry><box size="0.025 0.96 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0 0.5625" rpy="0.709912 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0 1.3875" rpy="2.43168 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0 2.2125" rpy="0.709912 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.3875 0 3.0375" rpy="2.43168 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="1.3875 -0.515 1.8" rpy="0 0 0"/><geometry><box size="0.075 0.07 3.6"/></geometry></collision>
+    <collision><origin xyz="1.3875 -0.515 0.004" rpy="0 0 0"/><geometry><box size="0.12 0.12 0.008"/></geometry></collision>
+    <collision><origin xyz="1.3875 0.515 1.8" rpy="0 0 0"/><geometry><box size="0.075 0.07 3.6"/></geometry></collision>
+    <collision><origin xyz="1.3875 0.515 0.004" rpy="0 0 0"/><geometry><box size="0.12 0.12 0.008"/></geometry></collision>
+    <collision><origin xyz="1.3875 0 0.15" rpy="0 0 0"/><geometry><box size="0.025 0.96 0.025"/></geometry></collision>
+    <collision><origin xyz="1.3875 0 3.45" rpy="0 0 0"/><geometry><box size="0.025 0.96 0.025"/></geometry></collision>
+    <collision><origin xyz="1.3875 0 0.5625" rpy="0.709912 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="1.3875 0 1.3875" rpy="2.43168 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="1.3875 0 2.2125" rpy="0.709912 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="1.3875 0 3.0375" rpy="2.43168 0 0"/><geometry><box size="0.025 1.26579 0.025"/></geometry></collision>
+    <collision><origin xyz="0 -0.53 1.55" rpy="0 0 0"/><geometry><box size="2.7 0.04 0.1"/></geometry></collision>
+    <collision><origin xyz="-1.34 -0.53 1.55" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="1.34 -0.53 1.55" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="0 0.53 1.55" rpy="0 0 0"/><geometry><box size="2.7 0.04 0.1"/></geometry></collision>
+    <collision><origin xyz="-1.34 0.53 1.55" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="1.34 0.53 1.55" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="0 -0.53 3.05" rpy="0 0 0"/><geometry><box size="2.7 0.04 0.1"/></geometry></collision>
+    <collision><origin xyz="-1.34 -0.53 3.05" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="1.34 -0.53 3.05" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="0 0.53 3.05" rpy="0 0 0"/><geometry><box size="2.7 0.04 0.1"/></geometry></collision>
+    <collision><origin xyz="-1.34 0.53 3.05" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+    <collision><origin xyz="1.34 0.53 3.05" rpy="0 0 0"/><geometry><box size="0.02 0.046 0.16"/></geometry></collision>
+  </link>
+  <link name="pallet_rack_bay_three_levels_pallet_position_1a"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_1a_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_1a"/><origin xyz="-0.875 0 0" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_1b"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_1b_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_1b"/><origin xyz="0 0 0" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_1c"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_1c_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_1c"/><origin xyz="0.875 0 0" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_2a"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_2a_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_2a"/><origin xyz="-0.875 0 1.6" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_2b"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_2b_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_2b"/><origin xyz="0 0 1.6" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_2c"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_2c_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_2c"/><origin xyz="0.875 0 1.6" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_3a"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_3a_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_3a"/><origin xyz="-0.875 0 3.1" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_3b"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_3b_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_3b"/><origin xyz="0 0 3.1" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_pallet_position_3c"/>
+  <joint name="pallet_rack_bay_three_levels_pallet_position_3c_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_pallet_position_3c"/><origin xyz="0.875 0 3.1" rpy="0 0 0"/></joint>
+  <link name="pallet_rack_bay_three_levels_wall_anchor"/>
+  <joint name="pallet_rack_bay_three_levels_wall_anchor_joint" type="fixed"><parent link="pallet_rack_bay_three_levels_body"/><child link="pallet_rack_bay_three_levels_wall_anchor"/><origin xyz="0 0.55 3.5" rpy="0 0 0"/></joint>
+</robot>

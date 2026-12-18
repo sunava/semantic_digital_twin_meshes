@@ -1,0 +1,64 @@
+{
+ "generator": "scripts/annotate_semantics.py",
+ "urdf": "model.urdf",
+ "object": {
+  "id": "187",
+  "name": "Workbench with Drawers and Cupboard",
+  "type": "workbench",
+  "category": "tables-desks",
+  "category_title": "Tables & Desks",
+  "group": "Furniture"
+ },
+ "annotation_classes": {
+  "Door": "semantic_digital_twin.semantic_annotations.semantic_annotations.Door",
+  "Drawer": "semantic_digital_twin.semantic_annotations.semantic_annotations.Drawer",
+  "Handle": "semantic_digital_twin.semantic_annotations.semantic_annotations.Handle",
+  "NaturalLanguageWithTypeDescription": "semantic_digital_twin.semantic_annotations.natural_language.NaturalLanguageWithTypeDescription"
+ },
+ "annotations": [
+  {
+   "link": "workbench_drawers_cupboard_body",
+   "annotation": "NaturalLanguageWithTypeDescription",
+   "description": "Workbench with Drawers and Cupboard",
+   "type_description": "workbench",
+   "attached_to": null,
+   "part_of": null
+  },
+  {
+   "link": "workbench_drawers_cupboard_door",
+   "annotation": "Door",
+   "attached_to": "workbench_drawers_cupboard_body",
+   "part_of": null
+  },
+  {
+   "link": "workbench_drawers_cupboard_drawer_1",
+   "annotation": "Drawer",
+   "attached_to": "workbench_drawers_cupboard_body",
+   "part_of": null
+  },
+  {
+   "link": "workbench_drawers_cupboard_drawer_2",
+   "annotation": "Drawer",
+   "attached_to": "workbench_drawers_cupboard_body",
+   "part_of": null
+  },
+  {
+   "link": "workbench_drawers_cupboard_door_grip",
+   "annotation": "Handle",
+   "attached_to": "workbench_drawers_cupboard_door",
+   "part_of": "workbench_drawers_cupboard_door"
+  },
+  {
+   "link": "workbench_drawers_cupboard_drawer_1_grip",
+   "annotation": "Handle",
+   "attached_to": "workbench_drawers_cupboard_drawer_1",
+   "part_of": "workbench_drawers_cupboard_drawer_1"
+  },
+  {
+   "link": "workbench_drawers_cupboard_drawer_2_grip",
+   "annotation": "Handle",
+   "attached_to": "workbench_drawers_cupboard_drawer_2",
+   "part_of": "workbench_drawers_cupboard_drawer_2"
+  }
+ ]
+}

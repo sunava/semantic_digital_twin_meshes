@@ -2,7 +2,7 @@
 
 Shelves, cabinets, chests, sideboards, display and filing cabinets.
 
-27 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
+28 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
 
 | Closed | Open | Object | Size W × D × H (cm) | Moving joints | Interaction frames |
 | --- | --- | --- | --- | --- | --- |
@@ -33,5 +33,6 @@ Shelves, cabinets, chests, sideboards, display and filing cabinets.
 | <img src="./138-small_parts_cabinet/renders/rest.webp" width="160"> | <img src="./138-small_parts_cabinet/renders/open.webp" width="160"> | **[#138 Small-Parts Cabinet with Clear Drawers](./138-small_parts_cabinet/)**<br>Bench or wall cabinet with twelve clear drawers in a three-by-four grid, each pulling out on its own runners. | 48 × 23 × 40 | 12× slides | 25 |
 | <img src="./155-two_sided_tote_shelving/renders/rest.webp" width="160"> | <img src="./155-two_sided_tote_shelving/renders/open.webp" width="160"> | **[#155 Two-Sided Tote Shelving](./155-two_sided_tote_shelving/)**<br>Shallow boltless shelving bay open on both faces, with a low tote level that robots load from one side and unload from the other. | 203 × 33 × 130 | none | 3 |
 | <img src="./157-mobile_tray_rack/renders/rest.webp" width="160"> | <img src="./157-mobile_tray_rack/renders/open.webp" width="160"> | **[#157 Mobile Tray Rack](./157-mobile_tray_rack/)**<br>Stainless mobile rack with runners for baking or confectionery trays on four castors; trays slide out to the front. | 46 × 70 × 170 | 1× slides | 4 |
+| <img src="./188-pallet_rack_bay_three_levels/renders/rest.webp" width="160"> | <img src="./188-pallet_rack_bay_three_levels/renders/open.webp" width="160"> | **[#188 Pallet Rack Bay, Three Levels](./188-pallet_rack_bay_three_levels/)**<br>Single pallet-rack bay for nine Euro pallets: two upright frames, two beam levels and the floor level, three pallets per level stored along the depth. Variant of [#134](./134-pallet_racking_bay/). | 285 × 110 × 360 | none | 10 |
 
 [← All categories](../)

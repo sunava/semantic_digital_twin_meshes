@@ -1,0 +1,126 @@
+<?xml version="1.0"?>
+<robot name="euro_pallet">
+  <link name="euro_pallet_body">
+    <inertial>
+      <origin xyz="0 0 0.0861" rpy="0 0 0" />
+      <mass value="25" />
+      <inertia ixx="3.7792" ixy="0" ixz="0" iyy="1.6617" iyz="0" izz="5.3220" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="1.5707963 0 0" />
+      <geometry>
+        <mesh filename="assets/euro_pallet_body.glb" />
+      </geometry>
+    </visual>
+    <collision name="euro_pallet_top_board_1">
+      <origin xyz="-0.32750 0.00000 0.1330" rpy="0 0 0" />
+      <geometry><box size="0.145 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_top_board_2">
+      <origin xyz="-0.16375 0.00000 0.1330" rpy="0 0 0" />
+      <geometry><box size="0.100 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_top_board_3">
+      <origin xyz="0.00000 0.00000 0.1330" rpy="0 0 0" />
+      <geometry><box size="0.145 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_top_board_4">
+      <origin xyz="0.16375 0.00000 0.1330" rpy="0 0 0" />
+      <geometry><box size="0.100 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_top_board_5">
+      <origin xyz="0.32750 0.00000 0.1330" rpy="0 0 0" />
+      <geometry><box size="0.145 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_stringer_board_1">
+      <origin xyz="0.00000 -0.52750 0.1110" rpy="0 0 0" />
+      <geometry><box size="0.800 0.145 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_stringer_board_2">
+      <origin xyz="0.00000 0.00000 0.1110" rpy="0 0 0" />
+      <geometry><box size="0.800 0.145 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_stringer_board_3">
+      <origin xyz="0.00000 0.52750 0.1110" rpy="0 0 0" />
+      <geometry><box size="0.800 0.145 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_bottom_board_1">
+      <origin xyz="-0.35000 0.00000 0.0110" rpy="0 0 0" />
+      <geometry><box size="0.100 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_bottom_board_2">
+      <origin xyz="0.00000 0.00000 0.0110" rpy="0 0 0" />
+      <geometry><box size="0.145 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_bottom_board_3">
+      <origin xyz="0.35000 0.00000 0.0110" rpy="0 0 0" />
+      <geometry><box size="0.100 1.200 0.022" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_11">
+      <origin xyz="-0.35000 -0.52750 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.100 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_12">
+      <origin xyz="-0.35000 0.00000 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.100 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_13">
+      <origin xyz="-0.35000 0.52750 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.100 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_21">
+      <origin xyz="0.00000 -0.52750 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.145 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_22">
+      <origin xyz="0.00000 0.00000 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.145 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_23">
+      <origin xyz="0.00000 0.52750 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.145 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_31">
+      <origin xyz="0.35000 -0.52750 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.100 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_32">
+      <origin xyz="0.35000 0.00000 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.100 0.145 0.078" /></geometry>
+    </collision>
+    <collision name="euro_pallet_block_33">
+      <origin xyz="0.35000 0.52750 0.0610" rpy="0 0 0" />
+      <geometry><box size="0.100 0.145 0.078" /></geometry>
+    </collision>
+  </link>
+  <link name="euro_pallet_top_surface" />
+  <joint name="euro_pallet_top_surface_fixed" type="fixed">
+    <parent link="euro_pallet_body" />
+    <child link="euro_pallet_top_surface" />
+    <origin xyz="0.00000 0.00000 0.1440" rpy="0 0 0.0000000" />
+  </joint>
+  <link name="euro_pallet_front_fork_entry" />
+  <joint name="euro_pallet_front_fork_entry_fixed" type="fixed">
+    <parent link="euro_pallet_body" />
+    <child link="euro_pallet_front_fork_entry" />
+    <origin xyz="0.00000 -0.60000 0.0500" rpy="0 0 1.5707963" />
+  </joint>
+  <link name="euro_pallet_back_fork_entry" />
+  <joint name="euro_pallet_back_fork_entry_fixed" type="fixed">
+    <parent link="euro_pallet_body" />
+    <child link="euro_pallet_back_fork_entry" />
+    <origin xyz="0.00000 0.60000 0.0500" rpy="0 0 -1.5707963" />
+  </joint>
+  <link name="euro_pallet_left_fork_entry" />
+  <joint name="euro_pallet_left_fork_entry_fixed" type="fixed">
+    <parent link="euro_pallet_body" />
+    <child link="euro_pallet_left_fork_entry" />
+    <origin xyz="-0.40000 0.00000 0.0610" rpy="0 0 0.0000000" />
+  </joint>
+  <link name="euro_pallet_right_fork_entry" />
+  <joint name="euro_pallet_right_fork_entry_fixed" type="fixed">
+    <parent link="euro_pallet_body" />
+    <child link="euro_pallet_right_fork_entry" />
+    <origin xyz="0.40000 0.00000 0.0610" rpy="0 0 3.1415927" />
+  </joint>
+</robot>

@@ -7,7 +7,7 @@
    "group": "Furniture",
    "blurb": "Shelves, cabinets, chests, sideboards, display and filing cabinets.",
    "added": "2026-10-14",
-   "count": 27
+   "count": 28
   },
   {
    "key": "wardrobes",
@@ -34,7 +34,7 @@
    "group": "Furniture",
    "blurb": "Desks and tables with height adjustment, drawers, cable flaps and tilting tops.",
    "added": "2026-10-15",
-   "count": 5
+   "count": 6
   },
   {
    "key": "room-dividers",
@@ -79,7 +79,7 @@
    "group": "Material & Logistics",
    "blurb": "Pallet trucks, tipping skips and other equipment for moving loads around a warehouse.",
    "added": "2026-10-19",
-   "count": 6
+   "count": 8
   },
   {
    "key": "ladders-steps",
@@ -115,6 +115,14 @@
    "blurb": "Packaged pantry goods whose contents are loose bodies: open the carton and tip it to pour them out.",
    "added": "2026-11-29",
    "count": 4
+  },
+  {
+   "key": "safety-equipment",
+   "code": "SF",
+   "title": "Safety Equipment",
+   "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
+   "added": "2026-12-15",
+   "count": 1
   }
  ],
  "objects": [
@@ -17263,6 +17271,430 @@
     "poses": "contents.json",
     "mass_total_kg": 0.5184
    }
+  },
+  {
+   "slug": "euro_pallet",
+   "name": "Euro Pallet, Empty",
+   "desc": "Empty 1200 x 800 x 144 mm four-way block pallet: five top boards on three cross boards, nine blocks and three bottom boards, with open fork pockets on all four sides.",
+   "size": [
+    0.8,
+    1.2,
+    0.144
+   ],
+   "joints": [],
+   "frames": [
+    {
+     "name": "euro_pallet_top_surface",
+     "link": "euro_pallet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "euro_pallet_front_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "euro_pallet_back_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "euro_pallet_left_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "euro_pallet_right_fork_entry",
+     "link": "euro_pallet_body",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "186",
+   "category": "material-handling",
+   "added": "2026-12-09",
+   "fingerprint": {
+    "type": "pallet",
+    "joints": {},
+    "size_m": [
+     0.8,
+     1.2,
+     0.144
+    ]
+   },
+   "variant_of": null,
+   "folder": "material-handling/186-euro_pallet"
+  },
+  {
+   "slug": "workbench_drawers_cupboard",
+   "name": "Workbench with Drawers and Cupboard",
+   "desc": "Steel-frame workbench with a beech top and a cabinet hung under the right side: two drawers above a hinged-door cupboard with a shelf, knee space on the left.",
+   "size": [
+    1.5,
+    0.75,
+    0.84
+   ],
+   "joints": [
+    {
+     "name": "workbench_drawers_cupboard_drawer_1_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3739,
+     "inspect": 0.2991
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_2_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3739,
+     "inspect": 0.2991
+    },
+    {
+     "name": "workbench_drawers_cupboard_door_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    }
+   ],
+   "frames": [
+    {
+     "name": "workbench_drawers_cupboard_drawer_1_grip",
+     "link": "workbench_drawers_cupboard_drawer_1",
+     "purpose": "grasp"
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_1_volume",
+     "link": "workbench_drawers_cupboard_drawer_1",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_2_grip",
+     "link": "workbench_drawers_cupboard_drawer_2",
+     "purpose": "grasp"
+    },
+    {
+     "name": "workbench_drawers_cupboard_drawer_2_volume",
+     "link": "workbench_drawers_cupboard_drawer_2",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "workbench_drawers_cupboard_door_grip",
+     "link": "workbench_drawers_cupboard_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "workbench_drawers_cupboard_cupboard_shelf_surface",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "workbench_drawers_cupboard_cupboard_volume",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "workbench_drawers_cupboard_worktop_surface",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "workbench_drawers_cupboard_wall_anchor",
+     "link": "workbench_drawers_cupboard_body",
+     "purpose": "wall_mount"
+    }
+   ],
+   "id": "187",
+   "category": "tables-desks",
+   "added": "2026-12-09",
+   "fingerprint": {
+    "type": "workbench",
+    "joints": {
+     "prismatic": 2,
+     "revolute": 1
+    },
+    "size_m": [
+     1.5,
+     0.75,
+     0.84
+    ]
+   },
+   "variant_of": null,
+   "folder": "tables-desks/187-workbench_drawers_cupboard"
+  },
+  {
+   "slug": "pallet_rack_bay_three_levels",
+   "name": "Pallet Rack Bay, Three Levels",
+   "desc": "Single pallet-rack bay for nine Euro pallets: two upright frames, two beam levels and the floor level, three pallets per level stored along the depth.",
+   "size": [
+    2.85,
+    1.1,
+    3.6
+   ],
+   "joints": [],
+   "frames": [
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_1a",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_1b",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_1c",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_2a",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_2b",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_2c",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_3a",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_3b",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_pallet_position_3c",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "pallet_rack_bay_three_levels_wall_anchor",
+     "link": "pallet_rack_bay_three_levels_body",
+     "purpose": "wall_mount"
+    }
+   ],
+   "id": "188",
+   "category": "storage-shelving",
+   "added": "2026-12-15",
+   "fingerprint": {
+    "type": "pallet racking",
+    "joints": {},
+    "size_m": [
+     2.85,
+     1.1,
+     3.6
+    ]
+   },
+   "variant_of": "134",
+   "folder": "storage-shelving/188-pallet_rack_bay_three_levels"
+  },
+  {
+   "slug": "hand_pallet_truck_loaded",
+   "name": "Hand Pallet Truck, Loaded",
+   "desc": "The hand pallet truck carrying one palletised carton load on its forks: pumping the drawbar lifts the forks and the load with them.",
+   "size": [
+    0.8,
+    1.46,
+    1.228
+   ],
+   "joints": [
+    {
+     "name": "hand_pallet_truck_loaded_forks_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.115,
+     "inspect": 0.11
+    },
+    {
+     "name": "hand_pallet_truck_loaded_drawbar_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.2,
+     "inspect": 1.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_release_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.5,
+     "inspect": 0.45
+    },
+    {
+     "name": "hand_pallet_truck_loaded_left_steer_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_right_steer_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_left_load_roller_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "hand_pallet_truck_loaded_right_load_roller_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    }
+   ],
+   "frames": [
+    {
+     "name": "hand_pallet_truck_loaded_tether_anchor",
+     "link": "hand_pallet_truck_loaded_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_fork_surface",
+     "link": "hand_pallet_truck_loaded_forks",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_handle_grip",
+     "link": "hand_pallet_truck_loaded_drawbar",
+     "purpose": "grasp"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_release_lever_tip",
+     "link": "hand_pallet_truck_loaded_release_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_load_top_surface",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_stack_anchor",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_front_fork_pocket_grip",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "hand_pallet_truck_loaded_load_back_fork_pocket_grip",
+     "link": "hand_pallet_truck_loaded_load_body",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "189",
+   "category": "material-handling",
+   "added": "2026-12-15",
+   "fingerprint": {
+    "type": "pallet truck",
+    "joints": {
+     "continuous": 4,
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     0.8,
+     1.46,
+     1.228
+    ]
+   },
+   "variant_of": "144",
+   "folder": "material-handling/189-hand_pallet_truck_loaded"
+  },
+  {
+   "slug": "co2_fire_extinguisher_5kg",
+   "name": "CO2 Fire Extinguisher, 5 kg",
+   "desc": "Portable 5 kg CO2 extinguisher: squeeze lever over a carry handle, a sideways safety pin, and a swivel horn that swings forward from its clip.",
+   "size": [
+    0.237,
+    0.217,
+    0.707
+   ],
+   "joints": [
+    {
+     "name": "co2_fire_extinguisher_5kg_squeeze_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.25,
+     "inspect": 0.25
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_safety_pin_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.04,
+     "inspect": 0.04
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_horn_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.57,
+     "inspect": 1.4
+    }
+   ],
+   "frames": [
+    {
+     "name": "co2_fire_extinguisher_5kg_carry_handle_grip",
+     "link": "co2_fire_extinguisher_5kg_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_wall_anchor",
+     "link": "co2_fire_extinguisher_5kg_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_squeeze_lever_press",
+     "link": "co2_fire_extinguisher_5kg_squeeze_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_safety_pin_ring",
+     "link": "co2_fire_extinguisher_5kg_safety_pin",
+     "purpose": "grasp"
+    },
+    {
+     "name": "co2_fire_extinguisher_5kg_horn_grip",
+     "link": "co2_fire_extinguisher_5kg_horn",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "190",
+   "category": "safety-equipment",
+   "added": "2026-12-15",
+   "fingerprint": {
+    "type": "fire extinguisher",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     0.237,
+     0.217,
+     0.707
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/190-co2_fire_extinguisher_5kg"
   }
  ]
 }

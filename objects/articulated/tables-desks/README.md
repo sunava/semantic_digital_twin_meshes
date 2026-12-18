@@ -2,7 +2,7 @@
 
 Desks and tables with height adjustment, drawers, cable flaps and tilting tops.
 
-5 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
+6 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
 
 | Closed | Open | Object | Size W × D × H (cm) | Moving joints | Interaction frames |
 | --- | --- | --- | --- | --- | --- |
@@ -11,5 +11,6 @@ Desks and tables with height adjustment, drawers, cable flaps and tilting tops.
 | <img src="./026-desk_with_drawer/renders/rest.webp" width="160"> | <img src="./026-desk_with_drawer/renders/open.webp" width="160"> | **[#026 Desk with Drawer and Cable Flap](./026-desk_with_drawer/)**<br>Panel-leg writing desk with a shallow under-top drawer and a hinged cable flap. Variant of [#017](./017-sit_stand_desk/). | 140 × 70 × 74 | 1× slides, 1× hinges | 5 |
 | <img src="./028-tilt_top_standing_table/renders/rest.webp" width="160"> | <img src="./028-tilt_top_standing_table/renders/open.webp" width="160"> | **[#028 Tilt-Top Standing Table](./028-tilt_top_standing_table/)**<br>Round standing table on a cross base whose top tilts upright for storage. | 80 × 80 × 110 | 2× hinges | 4 |
 | <img src="./152-packing_station/renders/rest.webp" width="160"> | <img src="./152-packing_station/renders/open.webp" width="160"> | **[#152 Packing Station with Tote In-feed](./152-packing_station/)**<br>Height-adjustable packing table with a drawer, a carton shelf above and a low in-feed shelf for delivered totes. | 200 × 80 × 157 | 2× slides | 6 |
+| <img src="./187-workbench_drawers_cupboard/renders/rest.webp" width="160"> | <img src="./187-workbench_drawers_cupboard/renders/open.webp" width="160"> | **[#187 Workbench with Drawers and Cupboard](./187-workbench_drawers_cupboard/)**<br>Steel-frame workbench with a beech top and a cabinet hung under the right side: two drawers above a hinged-door cupboard with a shelf, knee space on the left. | 150 × 75 × 84 | 2× slides, 1× hinges | 9 |
 
 [← All categories](../)

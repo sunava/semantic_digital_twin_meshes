@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<robot name="co2_fire_extinguisher_5kg">
+  <link name="co2_fire_extinguisher_5kg_body">
+    <inertial><origin xyz="-0.000582 -0.000523 0.31419" rpy="0 0 0"/><mass value="14.907"/><inertia ixx="0.546585" ixy="0.000005" ixz="0.002142" iyy="0.546740" iyz="0.001868" izz="0.033431"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.015" rpy="0 0 0"/><geometry><cylinder radius="0.072" length="0.03"/></geometry></collision>
+    <collision><origin xyz="0 0 0.265" rpy="0 0 0"/><geometry><cylinder radius="0.07" length="0.51"/></geometry></collision>
+    <collision><origin xyz="0 0 0.5475" rpy="0 0 0"/><geometry><cylinder radius="0.07" length="0.055"/></geometry></collision>
+    <collision><origin xyz="0 0 0.5875" rpy="0 0 0"/><geometry><cylinder radius="0.02" length="0.025"/></geometry></collision>
+    <collision><origin xyz="0 0 0.6325" rpy="0 0 0"/><geometry><cylinder radius="0.02" length="0.065"/></geometry></collision>
+    <collision><origin xyz="0 -0.012 0.645" rpy="0 0 0"/><geometry><box size="0.032 0.04 0.04"/></geometry></collision>
+    <collision><origin xyz="0 -0.087 0.635" rpy="0 0 0"/><geometry><box size="0.03 0.11 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.139 0.627" rpy="0 0 0"/><geometry><box size="0.03 0.006 0.016"/></geometry></collision>
+    <collision><origin xyz="0 0.01 0.662" rpy="0 0 0"/><geometry><box size="0.036 0.016 0.022"/></geometry></collision>
+    <collision><origin xyz="-0.063 0 0.62" rpy="0 1.5708 0"/><geometry><cylinder radius="0.007" length="0.09"/></geometry></collision>
+    <collision><origin xyz="-0.08 0 0.34" rpy="0 0 0"/><geometry><box size="0.022 0.03 0.03"/></geometry></collision>
+    <collision><origin xyz="0 0.0475 0.59" rpy="0 0 0"/><geometry><box size="0.02 0.055 0.008"/></geometry></collision>
+  </link>
+  <link name="co2_fire_extinguisher_5kg_squeeze_lever">
+    <inertial><origin xyz="0 -0.070246 0.017937" rpy="0 0 0"/><mass value="0.205"/><inertia ixx="0.000360" ixy="0.000000" ixz="0.000000" iyy="0.000038" iyz="0.000086" izz="0.000352"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_squeeze_lever.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.070246 0.017937" rpy="-0.25 0 0"/><geometry><box size="0.03 0.145 0.006"/></geometry></collision>
+  </link>
+  <link name="co2_fire_extinguisher_5kg_safety_pin">
+    <inertial><origin xyz="-0.004348 0 0" rpy="0 0 0"/><mass value="0.007"/><inertia ixx="0.000000" ixy="0.000000" ixz="0.000000" iyy="0.000002" iyz="0.000000" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_safety_pin.glb"/></geometry></visual>
+    <collision><origin xyz="-0.012 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0025" length="0.036"/></geometry></collision>
+    <collision><origin xyz="0.018 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.012" length="0.004"/></geometry></collision>
+  </link>
+  <link name="co2_fire_extinguisher_5kg_horn">
+    <inertial><origin xyz="0 0 -0.140853" rpy="0 0 0"/><mass value="0.414"/><inertia ixx="0.006211" ixy="0.000000" ixz="0.000000" iyy="0.006213" iyz="0.000000" izz="0.000121"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_horn.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.013" length="0.026"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.0375" rpy="0 0 0"/><geometry><cylinder radius="0.008" length="0.065"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.225" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.31"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.105" rpy="0 0 0"/><geometry><cylinder radius="0.022" length="0.05"/></geometry></collision>
+  </link>
+  <joint name="co2_fire_extinguisher_5kg_squeeze_lever_joint" type="revolute">
+    <parent link="co2_fire_extinguisher_5kg_body"/><child link="co2_fire_extinguisher_5kg_squeeze_lever"/>
+    <origin xyz="0 0.01 0.668" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="0.25" effort="10" velocity="1.0"/>
+  </joint>
+  <joint name="co2_fire_extinguisher_5kg_safety_pin_joint" type="prismatic">
+    <parent link="co2_fire_extinguisher_5kg_body"/><child link="co2_fire_extinguisher_5kg_safety_pin"/>
+    <origin xyz="0.016 -0.02 0.655" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="0.04" effort="20" velocity="0.1"/>
+  </joint>
+  <joint name="co2_fire_extinguisher_5kg_horn_joint" type="revolute">
+    <parent link="co2_fire_extinguisher_5kg_body"/><child link="co2_fire_extinguisher_5kg_horn"/>
+    <origin xyz="-0.12 0 0.62" rpy="0 0 0"/><axis xyz="-1 0 0"/>
+    <limit lower="0" upper="1.57" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="co2_fire_extinguisher_5kg_carry_handle_grip"/>
+  <joint name="co2_fire_extinguisher_5kg_carry_handle_grip_joint" type="fixed"><parent link="co2_fire_extinguisher_5kg_body"/><child link="co2_fire_extinguisher_5kg_carry_handle_grip"/><origin xyz="0 -0.097 0.635" rpy="0 0 1.5708"/></joint>
+  <link name="co2_fire_extinguisher_5kg_wall_anchor"/>
+  <joint name="co2_fire_extinguisher_5kg_wall_anchor_joint" type="fixed"><parent link="co2_fire_extinguisher_5kg_body"/><child link="co2_fire_extinguisher_5kg_wall_anchor"/><origin xyz="0 0.065 0.59" rpy="0 0 0"/></joint>
+  <link name="co2_fire_extinguisher_5kg_squeeze_lever_press"/>
+  <joint name="co2_fire_extinguisher_5kg_squeeze_lever_press_joint" type="fixed"><parent link="co2_fire_extinguisher_5kg_squeeze_lever"/><child link="co2_fire_extinguisher_5kg_squeeze_lever_press"/><origin xyz="0 -0.10658 0.030214" rpy="-0.25 0 0"/></joint>
+  <link name="co2_fire_extinguisher_5kg_safety_pin_ring"/>
+  <joint name="co2_fire_extinguisher_5kg_safety_pin_ring_joint" type="fixed"><parent link="co2_fire_extinguisher_5kg_safety_pin"/><child link="co2_fire_extinguisher_5kg_safety_pin_ring"/><origin xyz="0.022 0 0" rpy="0 0 0"/></joint>
+  <link name="co2_fire_extinguisher_5kg_horn_grip"/>
+  <joint name="co2_fire_extinguisher_5kg_horn_grip_joint" type="fixed"><parent link="co2_fire_extinguisher_5kg_horn"/><child link="co2_fire_extinguisher_5kg_horn_grip"/><origin xyz="0 0 -0.105" rpy="0 1.5708 0"/></joint>
+</robot>

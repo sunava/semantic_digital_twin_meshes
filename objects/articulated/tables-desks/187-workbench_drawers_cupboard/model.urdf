@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<robot name="workbench_drawers_cupboard">
+  <link name="workbench_drawers_cupboard_body">
+    <inertial><origin xyz="0.069147 0.026687 0.524219" rpy="0 0 0"/><mass value="173.520"/><inertia ixx="24.68927" ixy="0" ixz="0" iyy="73.43473" iyz="0" izz="70.93562"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.82" rpy="0 0 0"/><geometry><box size="1.5 0.75 0.04"/></geometry></collision>
+    <collision><origin xyz="-0.7025 -0.305 0.4" rpy="0 0 0"/><geometry><box size="0.035 0.08 0.8"/></geometry></collision>
+    <collision><origin xyz="-0.7025 0.305 0.4" rpy="0 0 0"/><geometry><box size="0.035 0.08 0.8"/></geometry></collision>
+    <collision><origin xyz="0.7025 -0.305 0.4" rpy="0 0 0"/><geometry><box size="0.035 0.08 0.8"/></geometry></collision>
+    <collision><origin xyz="0.7025 0.305 0.4" rpy="0 0 0"/><geometry><box size="0.035 0.08 0.8"/></geometry></collision>
+    <collision><origin xyz="-0.7025 0 0.78" rpy="0 0 0"/><geometry><box size="0.035 0.53 0.04"/></geometry></collision>
+    <collision><origin xyz="-0.7025 0 0.1" rpy="0 0 0"/><geometry><box size="0.035 0.53 0.04"/></geometry></collision>
+    <collision><origin xyz="0.7025 0 0.78" rpy="0 0 0"/><geometry><box size="0.035 0.53 0.04"/></geometry></collision>
+    <collision><origin xyz="0.7025 0 0.1" rpy="0 0 0"/><geometry><box size="0.035 0.53 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.305 0.78" rpy="0 0 0"/><geometry><box size="1.37 0.035 0.04"/></geometry></collision>
+    <collision><origin xyz="0.03575 -0.05 0.4425" rpy="0 0 0"/><geometry><box size="0.0015 0.6 0.715"/></geometry></collision>
+    <collision><origin xyz="0.68425 -0.05 0.4425" rpy="0 0 0"/><geometry><box size="0.0015 0.6 0.715"/></geometry></collision>
+    <collision><origin xyz="0.36 -0.05 0.79925" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.36 -0.05 0.08575" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.36 -0.05 0.591" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.36 0.24925 0.4425" rpy="0 0 0"/><geometry><box size="0.647 0.0015 0.712"/></geometry></collision>
+    <collision><origin xyz="0.36 -0.03 0.33875" rpy="0 0 0"/><geometry><box size="0.643 0.54 0.0015"/></geometry></collision>
+  </link>
+  <link name="workbench_drawers_cupboard_door">
+    <inertial><origin xyz="0.329785 0.009179 0.253654" rpy="0 0 0"/><mass value="7.802"/><inertia ixx="0.16262" ixy="0" ixz="0" iyy="0.44062" iyz="0" izz="0.27888"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_door.glb"/></geometry></visual>
+    <collision><origin xyz="0.322 0.01 0.25" rpy="0 0 0"/><geometry><box size="0.644 0.02 0.5"/></geometry></collision>
+    <collision><origin xyz="0.599 -0.0215 0.38" rpy="0 0 0"/><geometry><box size="0.012 0.012 0.16"/></geometry></collision>
+    <collision><origin xyz="0.599 -0.0085 0.306" rpy="0 0 0"/><geometry><box size="0.012 0.017 0.012"/></geometry></collision>
+    <collision><origin xyz="0.599 -0.0085 0.454" rpy="0 0 0"/><geometry><box size="0.012 0.017 0.012"/></geometry></collision>
+  </link>
+  <link name="workbench_drawers_cupboard_drawer_1">
+    <inertial><origin xyz="0 0.163261 0.044876" rpy="0 0 0"/><mass value="4.208"/><inertia ixx="0.13329" ixy="0" ixz="0" iyy="0.25245" iyz="0" izz="0.38115"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_drawer_1.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.01 0.05" rpy="0 0 0"/><geometry><box size="0.644 0.02 0.1"/></geometry></collision>
+    <collision><origin xyz="0 0.27 0.01075" rpy="0 0 0"/><geometry><box size="0.622 0.5 0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
+    <collision><origin xyz="0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
+    <collision><origin xyz="-0.314 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.5 0.035"/></geometry></collision>
+    <collision><origin xyz="0.314 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.5 0.035"/></geometry></collision>
+    <collision><origin xyz="0 0.51925 0.05" rpy="0 0 0"/><geometry><box size="0.619 0.0015 0.08"/></geometry></collision>
+    <collision><origin xyz="0 -0.0215 0.05" rpy="0 0 0"/><geometry><box size="0.2 0.012 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.094 -0.0085 0.05" rpy="0 0 0"/><geometry><box size="0.012 0.017 0.012"/></geometry></collision>
+    <collision><origin xyz="0.094 -0.0085 0.05" rpy="0 0 0"/><geometry><box size="0.012 0.017 0.012"/></geometry></collision>
+  </link>
+  <link name="workbench_drawers_cupboard_drawer_2">
+    <inertial><origin xyz="0 0.163261 0.044876" rpy="0 0 0"/><mass value="4.208"/><inertia ixx="0.13329" ixy="0" ixz="0" iyy="0.25245" iyz="0" izz="0.38115"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_drawer_2.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.01 0.05" rpy="0 0 0"/><geometry><box size="0.644 0.02 0.1"/></geometry></collision>
+    <collision><origin xyz="0 0.27 0.01075" rpy="0 0 0"/><geometry><box size="0.622 0.5 0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
+    <collision><origin xyz="0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
+    <collision><origin xyz="-0.314 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.5 0.035"/></geometry></collision>
+    <collision><origin xyz="0.314 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.5 0.035"/></geometry></collision>
+    <collision><origin xyz="0 0.51925 0.05" rpy="0 0 0"/><geometry><box size="0.619 0.0015 0.08"/></geometry></collision>
+    <collision><origin xyz="0 -0.0215 0.05" rpy="0 0 0"/><geometry><box size="0.2 0.012 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.094 -0.0085 0.05" rpy="0 0 0"/><geometry><box size="0.012 0.017 0.012"/></geometry></collision>
+    <collision><origin xyz="0.094 -0.0085 0.05" rpy="0 0 0"/><geometry><box size="0.012 0.017 0.012"/></geometry></collision>
+  </link>
+  <joint name="workbench_drawers_cupboard_door_joint" type="revolute">
+    <parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_door"/>
+    <origin xyz="0.038 -0.37 0.0895" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="1.92" effort="50" velocity="1.0"/>
+  </joint>
+  <joint name="workbench_drawers_cupboard_drawer_1_joint" type="prismatic">
+    <parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_drawer_1"/>
+    <origin xyz="0.36 -0.37 0.6955" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.3739" effort="200" velocity="0.1"/>
+  </joint>
+  <joint name="workbench_drawers_cupboard_drawer_2_joint" type="prismatic">
+    <parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_drawer_2"/>
+    <origin xyz="0.36 -0.37 0.5925" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.3739" effort="200" velocity="0.1"/>
+  </joint>
+  <link name="workbench_drawers_cupboard_worktop_surface"/>
+  <joint name="workbench_drawers_cupboard_worktop_surface_joint" type="fixed"><parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_worktop_surface"/><origin xyz="-0.2 0 0.84" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_wall_anchor"/>
+  <joint name="workbench_drawers_cupboard_wall_anchor_joint" type="fixed"><parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_wall_anchor"/><origin xyz="0 0.375 0.8" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_cupboard_shelf_surface"/>
+  <joint name="workbench_drawers_cupboard_cupboard_shelf_surface_joint" type="fixed"><parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_cupboard_shelf_surface"/><origin xyz="0.36 -0.05 0.3395" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_cupboard_volume"/>
+  <joint name="workbench_drawers_cupboard_cupboard_volume_joint" type="fixed"><parent link="workbench_drawers_cupboard_body"/><child link="workbench_drawers_cupboard_cupboard_volume"/><origin xyz="0.36 -0.05 0.338" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_door_grip"/>
+  <joint name="workbench_drawers_cupboard_door_grip_joint" type="fixed"><parent link="workbench_drawers_cupboard_door"/><child link="workbench_drawers_cupboard_door_grip"/><origin xyz="0.599 -0.0215 0.38" rpy="0 -1.5708 0"/></joint>
+  <link name="workbench_drawers_cupboard_drawer_1_grip"/>
+  <joint name="workbench_drawers_cupboard_drawer_1_grip_joint" type="fixed"><parent link="workbench_drawers_cupboard_drawer_1"/><child link="workbench_drawers_cupboard_drawer_1_grip"/><origin xyz="0 -0.0215 0.05" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_drawer_1_volume"/>
+  <joint name="workbench_drawers_cupboard_drawer_1_volume_joint" type="fixed"><parent link="workbench_drawers_cupboard_drawer_1"/><child link="workbench_drawers_cupboard_drawer_1_volume"/><origin xyz="0 0.27 0.05" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_drawer_2_grip"/>
+  <joint name="workbench_drawers_cupboard_drawer_2_grip_joint" type="fixed"><parent link="workbench_drawers_cupboard_drawer_2"/><child link="workbench_drawers_cupboard_drawer_2_grip"/><origin xyz="0 -0.0215 0.05" rpy="0 0 0"/></joint>
+  <link name="workbench_drawers_cupboard_drawer_2_volume"/>
+  <joint name="workbench_drawers_cupboard_drawer_2_volume_joint" type="fixed"><parent link="workbench_drawers_cupboard_drawer_2"/><child link="workbench_drawers_cupboard_drawer_2_volume"/><origin xyz="0 0.27 0.05" rpy="0 0 0"/></joint>
+</robot>
