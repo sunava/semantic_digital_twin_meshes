@@ -2,7 +2,7 @@
 
 Hand-held piston pipette for 20 to 200 µl; turning the push button sets the volume on a three-digit display. It has a calibration lock, a tip ejector of adjustable height and a loose disposable tip.
 
-Model by Yannick Schröder, built after the Socorex Acura manual 825, 20–200 µl (catalogue number 825.0200).
+Concept model by Yannick Schröder, with the Socorex Acura manual 825, 20–200 µl (catalogue number 825.0200) as its reference.
 Outline, prints and dimensions come from two photos of a real one, front and side, and from the catalogue.
 Brand names and logos are left off; the prints use the Inter font, which ships with Blender. The manufacturer has not made, checked or endorsed this model.
 

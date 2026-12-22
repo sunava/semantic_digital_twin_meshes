@@ -2,7 +2,7 @@
 
 Translucent 120 ml sample cup with graduation and write-on field, and a loose red screw cap.
 
-Model by Yannick Schröder, built after the LABSOLUTE sample cup, 120 ml, PP, with red screw cap (Th. Geyer article number 7696275).
+Concept model by Yannick Schröder, with the LABSOLUTE sample cup, 120 ml, PP, with red screw cap (Th. Geyer article number 7696275) as its reference.
 Its height and the diameter of the cap come from the product data.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

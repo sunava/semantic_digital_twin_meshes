@@ -1,6 +1,6 @@
 # Notice: Bench Meter with Electrode Arm
 
-Model by Yannick Schröder, built after the Hanna Instruments bench meter HI5522 with its electrode arm, the pH electrode HI1131B, the conductivity probe HI76312 and the temperature probe HI7662-T.
+Concept model by Yannick Schröder, with the Hanna Instruments bench meter HI5522 with its electrode arm, the pH electrode HI1131B, the conductivity probe HI76312 and the temperature probe HI7662-T as its reference.
 
 Sources for its shape and dimensions:
 - https://www.medlinescientific.co.uk/product/hanna-hi-5522-02-professional-bench-top-ph-ise-ec-dual-channel-meter/

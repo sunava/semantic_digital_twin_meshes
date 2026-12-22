@@ -1,6 +1,6 @@
 # Notice: Adjustable Pipette, Single Channel
 
-Model by Yannick Schröder, built after the Eppendorf Research plus, single channel, 100–1000 µl (order number 3123000063).
+Concept model by Yannick Schröder, with the Eppendorf Research plus, single channel, 100–1000 µl (order number 3123000063) as its reference.
 
 Sources for its shape and dimensions:
 - https://patents.google.com/patent/USD625429S1/en

@@ -1,6 +1,6 @@
 # Notice: Syringe Filter, 25 mm
 
-Model by Yannick Schröder, built after the Restek syringe filter, 25 mm, PVDF, 0.22 µm (catalogue number 26152).
+Concept model by Yannick Schröder, with the Restek syringe filter, 25 mm, PVDF, 0.22 µm (catalogue number 26152) as its reference.
 
 Sources for its shape and dimensions:
 - https://de.restek.com/p/26152

@@ -1,6 +1,6 @@
 # Notice: Disposable Syringe, Luer Slip, 5 ml
 
-Model by Yannick Schröder, built after the HSW HENKE-JECT two-part syringe, 5 (6) ml, Luer slip.
+Concept model by Yannick Schröder, with the HSW HENKE-JECT two-part syringe, 5 (6) ml, Luer slip as its reference.
 
 Sources for its shape and dimensions:
 - https://faustlabscience.de/Einmalspritzen-HSW-HENKE-JECT-eco-2-teilig-unst/6493496

@@ -2,7 +2,7 @@
 
 Rigid 25 mm membrane filter, 0.22 µm, with a clear Luer lock inlet that fits the disposable syringe, a blue ring and a blue Luer slip outlet.
 
-Model by Yannick Schröder, built after the Restek syringe filter, 25 mm, PVDF, 0.22 µm (catalogue number 26152).
+Concept model by Yannick Schröder, with the Restek syringe filter, 25 mm, PVDF, 0.22 µm (catalogue number 26152) as its reference.
 Its build and colours come from the product data and from a photo of real ones: a clear inlet half, a blue outlet half and a blue ring with black print.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

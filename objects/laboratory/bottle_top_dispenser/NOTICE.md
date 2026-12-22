@@ -1,6 +1,6 @@
 # Notice: Bottle-Top Dispenser
 
-Model by Yannick Schröder, built after the LLG-uniTOPDISPENS 2, 10–100 ml.
+Concept model by Yannick Schröder, with the LLG-uniTOPDISPENS 2, 10–100 ml as its reference.
 
 Sources for its shape and dimensions:
 - https://shop.llg-labware.com/info908_Bottletop_dispenser_LLG-uniTOPDISPENS_2_lang_DE.htm

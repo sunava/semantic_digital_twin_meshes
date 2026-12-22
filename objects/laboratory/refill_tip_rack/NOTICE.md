@@ -1,6 +1,6 @@
 # Notice: Refill Tip Rack with Reusable Base, 96 Tips
 
-Model by Yannick Schröder, built after the INTEGRA ECO rack for 1250 µl tips (order number 3744) in the POPTOP base (3255).
+Concept model by Yannick Schröder, with the INTEGRA ECO rack for 1250 µl tips (order number 3744) in the POPTOP base (3255) as its reference.
 
 Sources for its shape and dimensions:
 - https://www.integra-biosciences.com/sites/default/files/documents/Product_Description_ECO_GRIPTIPS_2022.pdf

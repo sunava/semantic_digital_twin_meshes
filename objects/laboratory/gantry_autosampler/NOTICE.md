@@ -1,6 +1,6 @@
 # Notice: Gantry Autosampler
 
-Model by Yannick Schröder, built after the CTC Analytics HTS PAL autosampler with a three-drawer stack, a fast wash station and a Rheodyne injection valve.
+Concept model by Yannick Schröder, with the CTC Analytics HTS PAL autosampler with a three-drawer stack, a fast wash station and a Rheodyne injection valve as its reference.
 
 Sources for its shape and dimensions:
 - https://www.palsystem.com/fileadmin/user_upload/content_hub/Files/Manuals/HTS_PAL_Manual_Edition06.pdf

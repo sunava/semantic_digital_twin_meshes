@@ -1,6 +1,6 @@
 # Notice: Sample Cup, Screw Cap, 120 ml
 
-Model by Yannick Schröder, built after the LABSOLUTE sample cup, 120 ml, PP, with red screw cap (Th. Geyer article number 7696275).
+Concept model by Yannick Schröder, with the LABSOLUTE sample cup, 120 ml, PP, with red screw cap (Th. Geyer article number 7696275) as its reference.
 
 Sources for its shape and dimensions:
 - https://www.thgeyer.com/de/lab/shop/probenbecher-120-ml-pp-mit-rotem-sc/labsolute/7696275

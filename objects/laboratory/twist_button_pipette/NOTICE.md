@@ -1,6 +1,6 @@
 # Notice: Adjustable Pipette, 20–200 µl, Twist Button
 
-Model by Yannick Schröder, built after the Socorex Acura manual 825, 20–200 µl (catalogue number 825.0200).
+Concept model by Yannick Schröder, with the Socorex Acura manual 825, 20–200 µl (catalogue number 825.0200) as its reference.
 
 Sources for its shape and dimensions:
 - two photos of a real pipette of this model, front and side

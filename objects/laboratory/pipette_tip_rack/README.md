@@ -2,7 +2,7 @@
 
 Disposable rack with a wide foot, a blue tray and a hinged clear lid for 1000 µl pipette tips; 96 tips hang in an 8 × 12 grid as loose bodies.
 
-Model by Yannick Schröder, built after the Eppendorf epT.I.P.S. rack, 50–1000 µl (order number 0030075250).
+Concept model by Yannick Schröder, with the Eppendorf epT.I.P.S. rack, 50–1000 µl (order number 0030075250) as its reference.
 Shape and dimensions come from product photos of the rack in its design since 2019.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

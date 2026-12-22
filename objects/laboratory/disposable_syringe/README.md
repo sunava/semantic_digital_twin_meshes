@@ -2,7 +2,7 @@
 
 Two-part 5 ml syringe with a transparent barrel, a blue scale up to 6 ml, a Luer slip cone and a white plunger.
 
-Model by Yannick Schröder, built after the HSW HENKE-JECT two-part syringe, 5 (6) ml, Luer slip.
+Concept model by Yannick Schröder, with the HSW HENKE-JECT two-part syringe, 5 (6) ml, Luer slip as its reference.
 Its build and colours come from the product data and from a photo of real ones: a clear PP barrel with a blue scale and a white PE plunger.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

@@ -2,7 +2,7 @@
 
 Light clear rack with a blue tray, a hinged lid and 96 loose 1250 µl pipette tips; it lifts out of a reusable base and can be swapped.
 
-Model by Yannick Schröder, built after the INTEGRA ECO rack for 1250 µl tips (order number 3744) in the POPTOP base (3255).
+Concept model by Yannick Schröder, with the INTEGRA ECO rack for 1250 µl tips (order number 3744) in the POPTOP base (3255) as its reference.
 Shape and dimensions of the rack come from a photo of a real one and from catalogue photos.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

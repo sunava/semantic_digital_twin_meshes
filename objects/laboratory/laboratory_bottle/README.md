@@ -2,7 +2,7 @@
 
 One-litre borosilicate glass laboratory bottle with a 45 mm neck thread, a loose ribbed screw cap and a loose pouring ring.
 
-Model by Yannick Schröder, built after the DURAN laboratory bottle GL 45, 1000 ml.
+Concept model by Yannick Schröder, with the DURAN laboratory bottle GL 45, 1000 ml as its reference.
 Its outline and print were measured in the product photo and in a photo of a real one.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

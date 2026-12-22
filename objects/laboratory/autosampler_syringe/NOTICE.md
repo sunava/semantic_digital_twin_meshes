@@ -1,6 +1,6 @@
 # Notice: Autosampler Syringe, 25 µl
 
-Model by Yannick Schröder, built after the CTC Analytics gas-tight syringe, 25 µl, X series, 60 mm scale, fixed needle of gauge 22S, point style 3 (order number C-SYRX-G25-22S-3).
+Concept model by Yannick Schröder, with the CTC Analytics gas-tight syringe, 25 µl, X series, 60 mm scale, fixed needle of gauge 22S, point style 3 (order number C-SYRX-G25-22S-3) as its reference.
 
 Sources for its shape and dimensions:
 - https://bgb-analytik.com/ch/CTC-Syringe-gastight-25-l-Serie-X-syringe-scale-60mm-Fixed-Ndl-G22S-pst.3/C-SYRX-G25-22S-3

@@ -2,7 +2,7 @@
 
 Hand-operated piston dispenser on a one-litre glass bottle; the head lifts to draw liquid, a slider sets 10 to 100 ml, the nozzle bends, and the whole dispenser comes off the bottle.
 
-Model by Yannick Schröder, built after the LLG-uniTOPDISPENS 2, 10–100 ml.
+Concept model by Yannick Schröder, with the LLG-uniTOPDISPENS 2, 10–100 ml as its reference.
 Its shape was measured in a photo of a real one and compared with the product photo and the manual of the maker.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

@@ -1,6 +1,6 @@
 # Notice: Laboratory Bottle, Screw Cap
 
-Model by Yannick Schröder, built after the DURAN laboratory bottle GL 45, 1000 ml.
+Concept model by Yannick Schröder, with the DURAN laboratory bottle GL 45, 1000 ml as its reference.
 
 Sources for its shape and dimensions:
 - https://www.neolab.de/de/laborflasche-duran-laborflaschen-gl-45-1000ml-giessring-schraubkappe-sd-0808

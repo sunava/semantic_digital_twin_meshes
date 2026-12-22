@@ -1,6 +1,6 @@
 # Notice: Pipette Tip Rack, 96 Tips
 
-Model by Yannick Schröder, built after the Eppendorf epT.I.P.S. rack, 50–1000 µl (order number 0030075250).
+Concept model by Yannick Schröder, with the Eppendorf epT.I.P.S. rack, 50–1000 µl (order number 0030075250) as its reference.
 
 Sources for its shape and dimensions:
 - https://www.eppendorf.com/product-media/doc/en/856087/Liquid-Handling_Flyer_epTIPS-Racks_New-Racks-Improved-Sustainability.pdf

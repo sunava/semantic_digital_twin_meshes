@@ -2,7 +2,7 @@
 
 Two-channel pH and conductivity bench meter with a screen and eight touch keys, a spring-balanced electrode arm that keeps its holder level, and three loose probes with their cables.
 
-Model by Yannick Schröder, built after the Hanna Instruments bench meter HI5522 with its electrode arm, the pH electrode HI1131B, the conductivity probe HI76312 and the temperature probe HI7662-T.
+Concept model by Yannick Schröder, with the Hanna Instruments bench meter HI5522 with its electrode arm, the pH electrode HI1131B, the conductivity probe HI76312 and the temperature probe HI7662-T as its reference.
 The housing follows the drawings in its manual; the arm and the probes were measured in photos.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

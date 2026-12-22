@@ -61,7 +61,7 @@ Not covered by the licence, and keeping their own rights and terms: the AICOR na
 AICOR logo artwork in the visual models (no trademark or logo permission is granted), font
 artwork, the separately obtained PR2 model, and the CRAM/CRAMERA software. Typology references named in object notices (manufacturer or retailer catalogues)
 were used only for the kind of object and its size class; no material from them is included.
-The laboratory devices #174–#185 are built after the real products named in their notices. The pages, documents and
+The laboratory devices #174–#185 are concept models with the products named in their notices as references. The pages, documents and
 photos named there were used as references only; no material from them is included. Product and company names belong
 to their owners, and the shapes of the products may be protected as designs of their owners: the licence covers only
 the authors' own work.

@@ -2,7 +2,7 @@
 
 Hand-held piston pipette for 100 to 1000 µl with a push button, a volume ring with a four-digit display, a tip ejector and a loose disposable tip.
 
-Model by Yannick Schröder, built after the Eppendorf Research plus, single channel, 100–1000 µl (order number 3123000063).
+Concept model by Yannick Schröder, with the Eppendorf Research plus, single channel, 100–1000 µl (order number 3123000063) as its reference.
 Outlines and dimensions come from its design patent, a section drawing, the data sheet, the adjustment table and photos.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 

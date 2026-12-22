@@ -2,7 +2,7 @@
 
 Bench-top sampling robot: a three-axis gantry with a syringe adapter, needle guides and a plunger drive, a stack of three drawers with two loose 54-position trays and vials, a wash station, an injection valve, a hand terminal and the external cables. A second URDF has the autosampler syringe (#183) in the adapter.
 
-Model by Yannick Schröder, built after the CTC Analytics HTS PAL autosampler with a three-drawer stack, a fast wash station and a Rheodyne injection valve.
+Concept model by Yannick Schröder, with the CTC Analytics HTS PAL autosampler with a three-drawer stack, a fast wash station and a Rheodyne injection valve as its reference.
 It was measured in photos of one instrument; the overall size and the rear side come from its manual.
 Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 
