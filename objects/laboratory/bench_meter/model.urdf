@@ -115,7 +115,7 @@
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ph_probe.glb"/></geometry></visual>
     <collision><origin xyz="0 0 -0.1165" rpy="0 0 0"/><geometry><cylinder radius="0.0047" length="0.015"/></geometry></collision>
     <collision><origin xyz="0 0 -0.0545" rpy="0 0 0"/><geometry><cylinder radius="0.006" length="0.109"/></geometry></collision>
-    <collision><origin xyz="0 0 0.02645" rpy="0 0 0"/><geometry><cylinder radius="0.008" length="0.0529"/></geometry></collision>
+    <collision><origin xyz="0 0 0.02645" rpy="0 0 0"/><geometry><cylinder radius="0.0076" length="0.0529"/></geometry></collision>
     <collision><origin xyz="0 0 0.06095" rpy="0 0 0"/><geometry><cylinder radius="0.004" length="0.0161"/></geometry></collision>
   </link>
   <link name="bench_meter_ec_probe">
@@ -131,7 +131,7 @@
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_temperature_probe.glb"/></geometry></visual>
     <collision><origin xyz="0 0 -0.0853" rpy="0 0 0"/><geometry><cylinder radius="0.0017" length="0.11"/></geometry></collision>
     <collision><origin xyz="0 0 -0.01515" rpy="0 0 0"/><geometry><cylinder radius="0.0053" length="0.0303"/></geometry></collision>
-    <collision><origin xyz="0 0 0.01695" rpy="0 0 0"/><geometry><cylinder radius="0.0079" length="0.0339"/></geometry></collision>
+    <collision><origin xyz="0 0 0.01695" rpy="0 0 0"/><geometry><cylinder radius="0.0075" length="0.0339"/></geometry></collision>
     <collision><origin xyz="0 0 0.04145" rpy="0 0 0"/><geometry><cylinder radius="0.0054" length="0.0151"/></geometry></collision>
   </link>
   <link name="bench_meter_elbow_cables">

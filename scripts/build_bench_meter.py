@@ -96,6 +96,7 @@ def follow(spring, span, zero):
 # ------------------------------------------------------------------------------------------ probes
 SEAT = -0.0153                                         # ledge in the clips below the pivot of the holder
 CLIP_R, LIP_R = 0.0081, 0.0065
+CAP_R, GRIP_R = 0.0076, 0.0075                         # collisions of the pH cap and the temperature grip, 0.4 mm thinner than the parts, so they slide out of the holder when pulled at a slant
 PROBES = {"ph_probe": (-0.0093, -0.0610), "ec_probe": (0.0093, -0.0610), "temperature_probe": (0.0, -0.0340)}
 TIPS = {"ph_probe": -0.1240, "ec_probe": -0.0981, "temperature_probe": -0.1403}
 OUTLET = {"ph_probe": 0.0690, "ec_probe": 0.0670, "temperature_probe": 0.0490}
@@ -726,9 +727,9 @@ def collisions():
     return {"body": body, "power_button": [("cylinder", tuple(REAR.to_3x3() @ Vector((0, 0, 0.0026))), (math.pi / 2 - REAR_TURN, 0, math.pi), (0.0034, 0.0052))], "arm_base": base,
             "lower_arm": rod(lower_vector(LEAN)), "lower_rod": rod(lower_vector(LEAN)), "elbow_bracket": bracket, "tension_knob": [cyl((-0.0125, 0, 0), 0.0046, 0.0050, (0, math.pi / 2, 0)), cyl((-0.0178, 0, 0), 0.0071, 0.0056, (0, math.pi / 2, 0))],
             "upper_arm": rod(upper_vector(DROP)) + clips, "upper_rod": rod(upper_vector(DROP)), "probe_holder": hold,
-            "ph_probe": [up(0.0047, ph, ph + 0.0150), up(0.0060, ph + 0.0150, 0), up(0.0080, 0, 0.0529), up(0.0040, 0.0529, OUTLET["ph_probe"])],
+            "ph_probe": [up(0.0047, ph, ph + 0.0150), up(0.0060, ph + 0.0150, 0), up(CAP_R, 0, 0.0529), up(0.0040, 0.0529, OUTLET["ph_probe"])],
             "ec_probe": [up(0.0061, ec, 0.0192), up(0.0092, 0.0192, 0.0212), up(0.0083, 0.0212, 0.0562), up(0.0040, 0.0562, OUTLET["ec_probe"])],
-            "temperature_probe": [up(0.0017, t, -0.0303), up(0.0053, -0.0303, 0), up(0.0079, 0, 0.0339), up(0.0054, 0.0339, OUTLET["temperature_probe"])]}
+            "temperature_probe": [up(0.0017, t, -0.0303), up(0.0053, -0.0303, 0), up(GRIP_R, 0, 0.0339), up(0.0054, 0.0339, OUTLET["temperature_probe"])]}
 
 
 def sweeps():

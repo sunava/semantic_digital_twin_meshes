@@ -15,7 +15,7 @@ Coordinates are metres, Z up, front toward negative Y, origin at the centre of t
 Use a unique URDF parser prefix for each instance.
 Size: the housing is 160 mm wide, 231 mm deep and 94 mm high. With the arm, the probes, the cables and the power adapter the meter is 259 mm wide, 378 mm deep and 272 mm high at zero joint positions.
 The dimensions of the housing come from the drawings in the manual. Those of the arm and the probes were measured in photos and are accurate to about 2 mm. The depth of the rear panel, the power adapter, the path of the cables and the limits of the joints are estimates.
-Collision uses boxes and cylinders. The hole and the two clips of the probe holder are open, with a ledge at the bottom that carries the probes. The rear connectors, the plugs, the springs and the cables have no collision shapes.
+Collision uses boxes and cylinders. The hole and the two clips of the probe holder are open, with a ledge at the bottom that carries the probes. The collision cylinders of the pH electrode's cap and of the temperature probe's grip are 0.4 mm thinner than the parts, so that the probes slide out of the holder even when they are pulled at a slant. The rear connectors, the plugs, the springs and the cables have no collision shapes.
 Masses/inertias are approximate model parameters (housing with power adapter and rear cables 1.16 kg, arm with probes 0.23 kg), not manufacturer specifications.
 
 ## Taking the probes out
