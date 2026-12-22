@@ -2,8 +2,9 @@
 
 Gas-tight 25 µl glass syringe for autosamplers with a fixed blunt needle, a 60 mm scale and a sliding plunger.
 
-Original concept model by Yannick Schröder.
-Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
+Model by Yannick Schröder, built after the CTC Analytics gas-tight syringe, 25 µl, X series, 60 mm scale, fixed needle of gauge 22S, point style 3 (order number C-SYRX-G25-22S-3).
+Its volume, scale length and needle come from the product data; the collar and the plunger button are estimates.
+Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 
 `model.blend` is editable in Blender 5.2 or newer. Its timeline shows the plunger pushed in at frame 1,
 drawn to 20 µl at frame 60, and pushed in again at frame 120.
@@ -42,6 +43,7 @@ The lower edge of the plunger tip marks the volume on the scale, which has a lin
 | `autosampler_syringe_plunger_button` | `autosampler_syringe_plunger` | control |
 
 The Z axis of `autosampler_syringe_needle_tip` points down, in the direction of flow. `autosampler_syringe_collar_seat` is the underside of the metal collar, by which a holder carries the syringe. `autosampler_syringe_plunger_button` is the middle of the spool-shaped button; the groove between its two discs is where a plunger holder grips. `autosampler_syringe_barrel_grip` is for picking the syringe up by hand or with a gripper.
+`with_syringe.urdf` of `gantry_autosampler` (#185) carries this syringe in its injection unit.
 
 The collar and the button are generic shapes. Their dimensions are estimates, so check them against the holder of a real instrument before relying on the fit.
 The URDF supplies geometry, articulation and frames. It does not model the liquid, the friction of the plunger, the small volume in the needle, or the bending of the needle and the plunger rod.

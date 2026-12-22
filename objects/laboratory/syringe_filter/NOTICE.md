@@ -1,11 +1,15 @@
 # Notice: Syringe Filter, 25 mm
 
-Original concept model by Yannick Schröder.
+Model by Yannick Schröder, built after the Restek syringe filter, 25 mm, PVDF, 0.22 µm (catalogue number 26152).
 
-Typology reference: https://de.restek.com/p/26152
-That page was used only as a reference for the kind of object and its typical size class.
-This model is not a replica of, or affiliated with, any manufacturer's or retailer's product,
-and the reference implies no endorsement or partnership.
+Sources for its shape and dimensions:
+- https://de.restek.com/p/26152
+- https://www.restek.com/articles/simplify-sample-prep-and-protect-analytical-equipment-with-syringe-filters
+- a photo of real filters of this model
+
+The geometry was modelled from scratch. This folder contains no files, drawings or pictures of the manufacturer,
+and brand names and logos are left off the model. Product and company names belong to their owners and are only
+used to say which product the model follows. The manufacturer has not made, checked or endorsed this model.
 
 Copyright (c) 2026, Yannick Schröder. Licensed under the BSD 3-Clause License (SPDX: BSD-3-Clause), see
 LICENSE.txt in this folder. Keep this NOTICE.md and LICENSE.txt with every copy.

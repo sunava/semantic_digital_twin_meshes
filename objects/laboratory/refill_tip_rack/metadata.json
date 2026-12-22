@@ -4,7 +4,9 @@
   "units": "metres",
   "upAxis": "Z",
   "joints": [
-    "refill_tip_rack_insert_joint"
+    "refill_tip_rack_carrier_joint",
+    "refill_tip_rack_insert_joint",
+    "refill_tip_rack_lid_joint"
   ],
   "assetRights": {
     "author": "Yannick Schröder",

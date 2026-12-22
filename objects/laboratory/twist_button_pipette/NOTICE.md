@@ -1,13 +1,20 @@
 # Notice: Adjustable Pipette, 20–200 µl, Twist Button
 
-Original concept model by Yannick Schröder.
+Model by Yannick Schröder, built after the Socorex Acura manual 825, 20–200 µl (catalogue number 825.0200).
 
-Typology references: https://www.fishersci.de/shop/products/acura-variable-volume-manual-pipettes/10292102
-and the public operating instructions linked from
-https://www.socorex.com/en/laboratory/manual-pipettes/acura-manual/825-manual-micropipette
-They were used only as references for the kind of object, its controls and its typical size class.
-This model is not a replica of, or affiliated with, any manufacturer's or retailer's product,
-and the references imply no endorsement or partnership.
+Sources for its shape and dimensions:
+- two photos of a real pipette of this model, front and side
+- https://www.socorex.com/images/Documents/LAB/Catalogues/Acura%20manual/Acura%20manual%20Catalogue%20Socorex%20-%20EN.pdf
+- https://www.socorex.com/images/Documents/LAB/Catalogues/General%20Catalogue%20Laboratory%20instruments/Socorex_Laboratory_Instruments_General_Catalogue_-_EN.pdf
+- https://www.socorex.com/images/Highlights/Images/Acura%20manual/Acura%20manual%20825/Acura%20manual%20825%20Adjustable%20Tip%20Ejector.jpg
+- https://www.fishersci.de/shop/products/acura-variable-volume-manual-pipettes/10292102
+
+The geometry was modelled from scratch. This folder contains no files, drawings or pictures of the manufacturer,
+and brand names and logos are left off the model. Product and company names belong to their owners and are only
+used to say which product the model follows. The manufacturer has not made, checked or endorsed this model.
+
+The prints use letter shapes of the Inter font (Copyright 2020 The Inter Project Authors, SIL Open Font License 1.1),
+which ships with Blender.
 
 Copyright (c) 2026, Yannick Schröder. Licensed under the BSD 3-Clause License (SPDX: BSD-3-Clause), see
 LICENSE.txt in this folder. Keep this NOTICE.md and LICENSE.txt with every copy.

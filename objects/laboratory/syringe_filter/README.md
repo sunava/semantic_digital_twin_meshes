@@ -1,9 +1,10 @@
 # Syringe Filter, 25 mm
 
-Rigid 25 mm membrane filter, 0.22 µm, with a Luer lock inlet that fits the disposable syringe and a Luer slip outlet.
+Rigid 25 mm membrane filter, 0.22 µm, with a clear Luer lock inlet that fits the disposable syringe, a blue ring and a blue Luer slip outlet.
 
-Original concept model by Yannick Schröder.
-Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
+Model by Yannick Schröder, built after the Restek syringe filter, 25 mm, PVDF, 0.22 µm (catalogue number 26152).
+Its build and colours come from the product data and from a photo of real ones: a clear inlet half, a blue outlet half and a blue ring with black print.
+Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 
 `model.blend` is editable in Blender 5.2 or newer. The object has no moving parts.
 `model.urdf` loads independently using only local `assets/*.glb` files.
@@ -11,7 +12,7 @@ Licensed under BSD-3-Clause (see LICENSE.txt and NOTICE.md); keep both with ever
 
 Coordinates are metres, Z up, front (printed label) toward negative Y. The filter is upright, inlet up, and the origin is its outlet. It does not stand on its own.
 Use a unique URDF parser prefix for each instance.
-Size: 30.6 mm across, 27 mm high, for a membrane of 25 mm.
+Size: 30.6 mm across, 27 mm high, for a membrane of 25 mm. These dimensions are estimates for a filter of this size.
 Collision uses cylinders for the housing and a ring of boxes for the inlet, so a syringe cone can enter it. The flow path through the filter is closed in the collision model.
 Masses/inertias are approximate model parameters (4 g), not manufacturer specifications.
 

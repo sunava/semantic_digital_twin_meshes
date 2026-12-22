@@ -1,41 +1,42 @@
 # Laboratory Bottle, Screw Cap
 
-One-litre borosilicate glass laboratory bottle with a 45 mm neck thread, a ribbed screw cap that turns and lifts off, and a removable pouring ring.
+One-litre borosilicate glass laboratory bottle with a 45 mm neck thread, a loose ribbed screw cap and a loose pouring ring.
 
-Original concept model by Yannick Schröder.
-Typology drawn from a public product catalogue; not a replica of, or affiliated with, any manufacturer's product.
+Model by Yannick Schröder, built after the DURAN laboratory bottle GL 45, 1000 ml.
+Its outline and print were measured in the product photo and in a photo of a real one.
+Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 
-`model.blend` is editable in Blender 5.2 or newer. Its timeline shows closed/rest at frame 1,
-an inspection pose at frame 60, and closed/rest again at frame 120.
+`model.blend` is editable in Blender 5.2 or newer. Its timeline shows rest at frame 1,
+an inspection pose at frame 60, and rest again at frame 120.
 `model.urdf` loads independently using only local `assets/*.glb` files.
 Licensed under BSD-3-Clause (see LICENSE.txt and NOTICE.md); keep both with every copy.
 
-Coordinates are metres, Z up, front (write-on field) toward negative Y. Origin at floor level, centre of the bottle.
+Coordinates are metres, Z up, front (label field and scale) toward negative Y. Origin at floor level, centre of the bottle.
 Use a unique URDF parser prefix for each instance.
-Size: 101 mm across, 230 mm high with the cap on, 225 mm to the glass rim.
+Size: 101 mm across, 230 mm high with the cap on, 225 mm to the glass rim. The outline was read off two photos and is accurate to about 1 mm. The wall thickness is an estimate.
 Collision uses rings of boxes for the bottle, neck, pouring ring and cap, so the open bottle can be filled, poured and reached into.
-Masses/inertias are approximate model parameters (bottle 524 g, cap 15 g, pouring ring 1.4 g, empty), not manufacturer specifications.
+Masses/inertias are approximate model parameters (bottle 504 g, cap 14 g, pouring ring 1.4 g, empty), not manufacturer specifications.
 
 ## Moving parts
 
 | Joint | Motion | Range | Inspection position | Function |
 | --- | --- | --- | --- | --- |
-| `laboratory_bottle_pouring_ring_joint` | prismatic | 0 to 0.03 | 0.016 | pulls the pouring ring off the rim, once the cap is off |
-| `laboratory_bottle_cap_carriage_joint` | prismatic | 0 to 0.06 | 0.05 | lifts the cap off the neck |
-| `laboratory_bottle_cap_joint` | continuous | no limits | 0 | turns the cap; positive unscrews |
+| `laboratory_bottle_pouring_ring_joint` | floating | free | set apart | loose pouring ring on the rim, under the cap |
+| `laboratory_bottle_cap_joint` | floating | free | set apart | loose screw cap |
 
-## Opening the cap
+## Opening the bottle
 
-The thread has a pitch of 4 mm. URDF has no screw joint, so turning and lifting are two joints that a controller has to couple: while the cap is on the thread, the carriage position is 0.004 × turn angle / 2π. After about two and a quarter turns the cap is free and only the carriage moves.
+Cap and pouring ring are loose bodies: their joints are of the type `floating`, so they can be taken off and put down anywhere. All positions at 0 show the closed bottle.
+The thread has a pitch of 4 mm, but turning and lifting are not coupled. A program that wants to show the unscrewing lifts the cap by 0.004 per turn; after about two and a quarter turns it is free.
 
-| Step | Cap carriage | Pouring ring |
+| Step | Height of the cap | Height of the pouring ring |
 | --- | --- | --- |
 | Closed | 0 | 0 |
 | Cap free of the thread | 0.009 | 0 |
 | Cap clear above the pouring ring | 0.024 or more | 0 |
-| Pouring ring off the rim | 0.030 or more | 0.006 or more |
+| Pouring ring off the rim | aside | 0.006 or more |
 
-Keep the pouring ring position at or below the carriage position, otherwise the ring runs into the cap. Both parts stay above the neck; to set the cap down elsewhere, the consuming application has to detach it.
+A program that has no `floating` joints must attach both parts at these positions or leave them out.
 
 ## Interaction frames
 
@@ -49,7 +50,6 @@ Keep the pouring ring position at or below the carriage position, otherwise the 
 | `laboratory_bottle_pour_edge` | `laboratory_bottle_pouring_ring` | pour_edge |
 
 `laboratory_bottle_pour_edge` marks the front of the drip lip, where liquid leaves when the bottle is tipped forward. `laboratory_bottle_neck_thread` is the centre of the glass rim.
+The scale marks every 100 ml from 100 to 900 ml: height = 0.0068 + 0.0001464 × volume in ml.
 
-The scale marks every 100 ml up to 900 ml, at the height the volume reaches in the straight part of the bottle.
-
-The URDF supplies geometry, articulation and frames. It does not model the liquid, thread friction, the seal between cap and pouring ring, or glass breakage.
+The URDF supplies geometry, articulation and frames. It does not model the liquid, the hold of the thread, the seal between cap and pouring ring, or glass breakage.
