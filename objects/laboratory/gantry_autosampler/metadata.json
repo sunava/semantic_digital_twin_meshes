@@ -8,6 +8,7 @@
     "gantry_autosampler_y_arm_joint",
     "gantry_autosampler_z_slide_joint",
     "gantry_autosampler_needle_guide_joint",
+    "gantry_autosampler_upper_guide_joint",
     "gantry_autosampler_plunger_holder_joint",
     "gantry_autosampler_cover_joint",
     "gantry_autosampler_drawer_bottom_joint",

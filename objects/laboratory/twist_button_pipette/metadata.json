@@ -10,6 +10,10 @@
     "twist_button_pipette_ejector_joint",
     "twist_button_pipette_height_screw_joint",
     "twist_button_pipette_ejector_sleeve_joint",
+    "twist_button_pipette_calibration_lock_joint",
+    "twist_button_pipette_hundreds_drum_joint",
+    "twist_button_pipette_tens_drum_joint",
+    "twist_button_pipette_units_drum_joint",
     "twist_button_pipette_tip_joint"
   ],
   "assetRights": {

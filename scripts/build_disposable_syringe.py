@@ -38,18 +38,18 @@ def parts():
     for i in range(31):
         z, major = ZERO_Z + i / 5 * PER_ML, i % 5 == 0
         h = 0.00016 if major else 0.00010
-        body.append(("dark", patch(r, math.radians(-52 if major else -30), math.radians(12), z - h, z + h), False))
+        body.append(("royal", patch(r, math.radians(-52 if major else -30), math.radians(12), z - h, z + h), False))
         if major and i:
-            body.append(("dark", text(str(i // 5), r, math.radians(30), z, 0.0036), False))
-    body.append(("dark", text("ml", r, math.radians(30), ZERO_Z + 6 * PER_ML + 0.0038, 0.0030), False))
+            body.append(("royal", text(str(i // 5), r, math.radians(30), z, 0.0036), False))
+    body.append(("royal", text("ml", r, math.radians(30), ZERO_Z + 6 * PER_ML + 0.0038, 0.0030), False))
 
     top = LENGTH - ZERO_Z
-    plunger = [("accent", lathe([(0, -0.00108), (0.0009, -0.00108), (0.00612, 0.0001), (0.00618, 0.0002), (0.00618, 0.0008), (0.00580, 0.0011), (0.00580, 0.0044),
+    plunger = [("white", lathe([(0, -0.00108), (0.0009, -0.00108), (0.00612, 0.0001), (0.00618, 0.0002), (0.00618, 0.0008), (0.00580, 0.0011), (0.00580, 0.0044),
                                  (0.00618, 0.0048), (0.00618, 0.0055), (0.00570, 0.0060), (0, 0.0060)], seg=96), True),
-               ("accent", lathe([(0, top - 0.0018), (0.0069, top - 0.0018), (0.0073, top - 0.0014), (0.0073, top - 0.0004), (0.0069, top), (0, top)], seg=96), True),
-               ("accent", lathe([(0, 0.0560), (0.0056, 0.0560), (0.0058, 0.0562), (0.0058, 0.0570), (0.0056, 0.0572), (0, 0.0572)], seg=96), True)]
+               ("white", lathe([(0, top - 0.0018), (0.0069, top - 0.0018), (0.0073, top - 0.0014), (0.0073, top - 0.0004), (0.0069, top), (0, top)], seg=96), True),
+               ("white", lathe([(0, 0.0560), (0.0056, 0.0560), (0.0058, 0.0562), (0.0058, 0.0570), (0.0056, 0.0572), (0, 0.0572)], seg=96), True)]
     for size in ((0.0112, 0.0013), (0.0013, 0.0112)):       # cross-shaped rod
-        plunger.append(("accent", box((0, 0, (0.0058 + top - 0.0016) / 2), (*size, top - 0.0016 - 0.0058), 0.0002), True))
+        plunger.append(("white", box((0, 0, (0.0058 + top - 0.0016) / 2), (*size, top - 0.0016 - 0.0058), 0.0002), True))
     return {"barrel": body, "plunger": plunger}
 
 

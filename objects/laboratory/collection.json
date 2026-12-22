@@ -223,14 +223,21 @@
       "id": "174",
       "slug": "bottle_top_dispenser",
       "name": "Bottle-Top Dispenser",
-      "desc": "Hand-operated piston dispenser on a one-litre glass bottle; the head lifts to draw liquid, a slider sets 5 to 50 ml, and the valve block swivels 360 degrees on the bottle.",
+      "desc": "Hand-operated piston dispenser on a one-litre glass bottle; the head lifts to draw liquid, a slider sets 10 to 100 ml, the nozzle bends, and the whole dispenser comes off the bottle.",
       "size": [
-        0.1708,
-        0.1011,
-        0.4548
+        0.22,
+        0.101,
+        0.5394
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
+        {
+          "name": "bottle_top_dispenser_adapter_joint",
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
+        },
         {
           "name": "bottle_top_dispenser_valve_block_joint",
           "type": "continuous",
@@ -242,36 +249,134 @@
           "name": "bottle_top_dispenser_piston_head_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.0812,
-          "inspect": 0.065
+          "upper": 0.122,
+          "inspect": 0.0732
+        },
+        {
+          "name": "bottle_top_dispenser_sleeve_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": 0.0
         },
         {
           "name": "bottle_top_dispenser_volume_slider_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.0731,
-          "inspect": 0.0568
+          "upper": 0.1098,
+          "inspect": 0.061
+        },
+        {
+          "name": "bottle_top_dispenser_volume_lock_joint",
+          "type": "revolute",
+          "lower": 0.0,
+          "upper": 3.1416,
+          "inspect": 0.0
         },
         {
           "name": "bottle_top_dispenser_recirculation_valve_joint",
           "type": "revolute",
           "lower": 0.0,
-          "upper": 1.57,
-          "inspect": 1.57
+          "upper": 1.5708,
+          "inspect": 1.5708
+        },
+        {
+          "name": "bottle_top_dispenser_nozzle_bend_1_joint",
+          "type": "revolute",
+          "lower": -0.06,
+          "upper": 0.3142,
+          "inspect": 0.12
+        },
+        {
+          "name": "bottle_top_dispenser_nozzle_bend_2_joint",
+          "type": "revolute",
+          "lower": -0.06,
+          "upper": 0.3142,
+          "inspect": 0.12
+        },
+        {
+          "name": "bottle_top_dispenser_nozzle_bend_3_joint",
+          "type": "revolute",
+          "lower": -0.06,
+          "upper": 0.3142,
+          "inspect": 0.12
+        },
+        {
+          "name": "bottle_top_dispenser_nozzle_bend_4_joint",
+          "type": "revolute",
+          "lower": -0.06,
+          "upper": 0.3142,
+          "inspect": 0.12
         },
         {
           "name": "bottle_top_dispenser_nozzle_joint",
           "type": "revolute",
+          "lower": -0.06,
+          "upper": 0.3142,
+          "inspect": 0.12
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_1_joint",
+          "type": "revolute",
           "lower": 0.0,
-          "upper": 0.7,
-          "inspect": 0.45
+          "upper": 0.8657,
+          "inspect": 0.8657
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_2_joint",
+          "type": "revolute",
+          "lower": -0.855228,
+          "upper": 0.0,
+          "inspect": -0.855228
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_3_joint",
+          "type": "revolute",
+          "lower": -0.249587,
+          "upper": 0.0,
+          "inspect": -0.249587
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_4_joint",
+          "type": "revolute",
+          "lower": -0.109958,
+          "upper": 0.0,
+          "inspect": -0.109958
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_5_joint",
+          "type": "revolute",
+          "lower": -0.008727,
+          "upper": 0.0,
+          "inspect": -0.008727
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_6_joint",
+          "type": "revolute",
+          "lower": 0.0,
+          "upper": 0.027926,
+          "inspect": 0.027926
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_7_joint",
+          "type": "revolute",
+          "lower": 0.0,
+          "upper": 0.029671,
+          "inspect": 0.029671
+        },
+        {
+          "name": "bottle_top_dispenser_cap_strap_8_joint",
+          "type": "revolute",
+          "lower": -0.010472,
+          "upper": 0.0,
+          "inspect": -0.010472
         },
         {
           "name": "bottle_top_dispenser_nozzle_cap_joint",
           "type": "revolute",
-          "lower": 0.0,
-          "upper": 2.6,
-          "inspect": 2.2
+          "lower": -0.9,
+          "upper": 0.5,
+          "inspect": -0.3665
         }
       ],
       "frames": [
@@ -287,17 +392,27 @@
         },
         {
           "name": "bottle_top_dispenser_neck_adapter",
+          "link": "bottle_top_dispenser_adapter",
+          "purpose": "tool_attachment"
+        },
+        {
+          "name": "bottle_top_dispenser_bottle_neck",
           "link": "bottle_top_dispenser_body",
           "purpose": "tool_attachment"
         },
         {
           "name": "bottle_top_dispenser_head_grip",
-          "link": "bottle_top_dispenser_piston_head",
+          "link": "bottle_top_dispenser_sleeve",
           "purpose": "grasp"
         },
         {
           "name": "bottle_top_dispenser_volume_slider_pad",
           "link": "bottle_top_dispenser_volume_slider",
+          "purpose": "control"
+        },
+        {
+          "name": "bottle_top_dispenser_volume_lock_tip",
+          "link": "bottle_top_dispenser_volume_lock",
           "purpose": "control"
         },
         {
@@ -322,14 +437,15 @@
       "fingerprint": {
         "type": "bottle-top dispenser",
         "joints": {
-          "continuous": 1,
+          "floating": 1,
+          "continuous": 2,
           "prismatic": 2,
-          "revolute": 3
+          "revolute": 16
         },
         "size_m": [
-          0.1708,
-          0.1011,
-          0.4548
+          0.22,
+          0.101,
+          0.5394
         ]
       },
       "variant_of": null,
@@ -339,34 +455,27 @@
       "id": "175",
       "slug": "laboratory_bottle",
       "name": "Laboratory Bottle, Screw Cap",
-      "desc": "One-litre borosilicate glass laboratory bottle with a 45 mm neck thread, a ribbed screw cap that turns and lifts off, and a removable pouring ring.",
+      "desc": "One-litre borosilicate glass laboratory bottle with a 45 mm neck thread, a loose ribbed screw cap and a loose pouring ring.",
       "size": [
         0.101,
-        0.1011,
+        0.101,
         0.23
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
         {
           "name": "laboratory_bottle_pouring_ring_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.03,
-          "inspect": 0.016
-        },
-        {
-          "name": "laboratory_bottle_cap_carriage_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.06,
-          "inspect": 0.05
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         },
         {
           "name": "laboratory_bottle_cap_joint",
-          "type": "continuous",
+          "type": "floating",
           "lower": null,
           "upper": null,
-          "inspect": 0.0
+          "inspect": null
         }
       ],
       "frames": [
@@ -407,12 +516,11 @@
       "fingerprint": {
         "type": "laboratory bottle",
         "joints": {
-          "prismatic": 2,
-          "continuous": 1
+          "floating": 2
         },
         "size_m": [
           0.101,
-          0.1011,
+          0.101,
           0.23
         ]
       },
@@ -423,11 +531,11 @@
       "id": "176",
       "slug": "adjustable_pipette",
       "name": "Adjustable Pipette, Single Channel",
-      "desc": "Hand-held piston pipette for 100 to 1000 µl with a push button, a volume setting ring, a tip ejector and a fitted disposable tip.",
+      "desc": "Hand-held piston pipette for 100 to 1000 µl with a push button, a volume ring with a four-digit display, a tip ejector and a loose disposable tip.",
       "size": [
-        0.0284,
-        0.0846,
-        0.3005
+        0.025,
+        0.0575,
+        0.2993
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
@@ -435,29 +543,57 @@
           "name": "adjustable_pipette_button_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.01804,
-          "inspect": 0.01429
+          "upper": 0.0167,
+          "inspect": 0.0147
         },
         {
           "name": "adjustable_pipette_volume_ring_joint",
           "type": "revolute",
-          "lower": -28.274,
+          "lower": -52.36,
           "upper": 0.0,
-          "inspect": -1.57
+          "inspect": -29.089
         },
         {
           "name": "adjustable_pipette_ejector_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.009,
-          "inspect": 0.009
+          "upper": 0.008,
+          "inspect": 0.008
+        },
+        {
+          "name": "adjustable_pipette_thousands_drum_joint",
+          "type": "revolute",
+          "lower": -0.628,
+          "upper": 0.0,
+          "inspect": -0.628
+        },
+        {
+          "name": "adjustable_pipette_hundreds_drum_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": 3.142
+        },
+        {
+          "name": "adjustable_pipette_tens_drum_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": 0.0
+        },
+        {
+          "name": "adjustable_pipette_units_drum_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": -157.0806
         },
         {
           "name": "adjustable_pipette_tip_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.03,
-          "inspect": 0.016
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         }
       ],
       "frames": [
@@ -508,13 +644,15 @@
       "fingerprint": {
         "type": "pipette",
         "joints": {
-          "prismatic": 3,
-          "revolute": 1
+          "prismatic": 2,
+          "revolute": 2,
+          "continuous": 3,
+          "floating": 1
         },
         "size_m": [
-          0.0284,
-          0.0846,
-          0.3005
+          0.025,
+          0.0575,
+          0.2993
         ]
       },
       "variant_of": null,
@@ -524,11 +662,11 @@
       "id": "177",
       "slug": "pipette_tip_rack",
       "name": "Pipette Tip Rack, 96 Tips",
-      "desc": "Tray box with a hinged clear lid for 1000 µl pipette tips; 96 tips hang in an 8 × 12 grid as loose bodies.",
+      "desc": "Disposable rack with a wide foot, a blue tray and a hinged clear lid for 1000 µl pipette tips; 96 tips hang in an 8 × 12 grid as loose bodies.",
       "size": [
-        0.122,
-        0.0898,
-        0.079
+        0.1232,
+        0.0976,
+        0.083
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
@@ -576,9 +714,9 @@
           "revolute": 1
         },
         "size_m": [
-          0.122,
-          0.0898,
-          0.079
+          0.1232,
+          0.0976,
+          0.083
         ]
       },
       "variant_of": null,
@@ -588,27 +726,41 @@
         "count": 96,
         "piece_model": "piece.urdf",
         "poses": "contents.json",
-        "mass_total_kg": 0.05376
+        "mass_total_kg": 0.05131
       }
     },
     {
       "id": "178",
       "slug": "refill_tip_rack",
       "name": "Refill Tip Rack with Reusable Base, 96 Tips",
-      "desc": "Thin-walled refill insert with 96 loose 1250 µl pipette tips; the insert lifts out of a reusable base and can be swapped.",
+      "desc": "Light clear rack with a blue tray, a hinged lid and 96 loose 1250 µl pipette tips; it lifts out of a reusable base and can be swapped.",
       "size": [
-        0.128,
-        0.0861,
-        0.0957
+        0.1584,
+        0.1224,
+        0.1091
       ],
       "size_basis": "Visual bounds at zero joint positions, without the loose tips; metres, X/Y/Z.",
       "joints": [
         {
-          "name": "refill_tip_rack_insert_joint",
+          "name": "refill_tip_rack_carrier_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.1,
-          "inspect": 0.055
+          "upper": 0.024,
+          "inspect": 0.024
+        },
+        {
+          "name": "refill_tip_rack_insert_joint",
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
+        },
+        {
+          "name": "refill_tip_rack_lid_joint",
+          "type": "revolute",
+          "lower": 0.0,
+          "upper": 1.92,
+          "inspect": 1.75
         }
       ],
       "frames": [
@@ -619,7 +771,7 @@
         },
         {
           "name": "refill_tip_rack_insert_seat",
-          "link": "refill_tip_rack_base",
+          "link": "refill_tip_rack_carrier",
           "purpose": "insert_seat"
         },
         {
@@ -636,6 +788,11 @@
           "name": "refill_tip_rack_tip_a1",
           "link": "refill_tip_rack_insert",
           "purpose": "tip_pickup"
+        },
+        {
+          "name": "refill_tip_rack_lid_tab",
+          "link": "refill_tip_rack_lid",
+          "purpose": "grasp"
         }
       ],
       "category": "laboratory",
@@ -644,12 +801,14 @@
       "fingerprint": {
         "type": "refill pipette tip rack",
         "joints": {
-          "prismatic": 1
+          "prismatic": 1,
+          "floating": 1,
+          "revolute": 1
         },
         "size_m": [
-          0.128,
-          0.0861,
-          0.0957
+          0.1584,
+          0.1224,
+          0.1091
         ]
       },
       "variant_of": null,
@@ -659,18 +818,18 @@
         "count": 96,
         "piece_model": "piece.urdf",
         "poses": "contents.json",
-        "mass_total_kg": 0.0608
+        "mass_total_kg": 0.05911
       }
     },
     {
       "id": "179",
       "slug": "twist_button_pipette",
       "name": "Adjustable Pipette, 20–200 µl, Twist Button",
-      "desc": "Hand-held piston pipette for 20 to 200 µl; the push button also sets the volume, and the height of the tip ejector is adjustable.",
+      "desc": "Hand-held piston pipette for 20 to 200 µl; turning the push button sets the volume on a three-digit display. It has a calibration lock, a tip ejector of adjustable height and a loose disposable tip.",
       "size": [
-        0.0276,
-        0.0798,
-        0.2725
+        0.0258,
+        0.0574,
+        0.2811
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
@@ -678,15 +837,15 @@
           "name": "twist_button_pipette_button_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.01815,
-          "inspect": 0.01477
+          "upper": 0.0168,
+          "inspect": 0.0129
         },
         {
           "name": "twist_button_pipette_volume_dial_joint",
           "type": "revolute",
-          "lower": -56.549,
+          "lower": -113.097,
           "upper": 0.0,
-          "inspect": -1.57
+          "inspect": -17.593
         },
         {
           "name": "twist_button_pipette_button_cap_joint",
@@ -699,29 +858,57 @@
           "name": "twist_button_pipette_ejector_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.009,
-          "inspect": 0.009
+          "upper": 0.0042,
+          "inspect": 0.0042
         },
         {
           "name": "twist_button_pipette_height_screw_joint",
           "type": "revolute",
-          "lower": -6.283,
-          "upper": 6.283,
+          "lower": -2.827,
+          "upper": 9.738,
           "inspect": 1.571
         },
         {
           "name": "twist_button_pipette_ejector_sleeve_joint",
           "type": "prismatic",
-          "lower": -0.002,
-          "upper": 0.002,
+          "lower": -0.0009,
+          "upper": 0.0031,
           "inspect": 0.0005
         },
         {
-          "name": "twist_button_pipette_tip_joint",
+          "name": "twist_button_pipette_calibration_lock_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.03,
-          "inspect": 0.016
+          "upper": 0.0031,
+          "inspect": 0.0
+        },
+        {
+          "name": "twist_button_pipette_hundreds_drum_joint",
+          "type": "revolute",
+          "lower": -1.257,
+          "upper": 0.0,
+          "inspect": -0.628
+        },
+        {
+          "name": "twist_button_pipette_tens_drum_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": -1.885
+        },
+        {
+          "name": "twist_button_pipette_units_drum_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": -17.593
+        },
+        {
+          "name": "twist_button_pipette_tip_joint",
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         }
       ],
       "frames": [
@@ -761,6 +948,11 @@
           "purpose": "control"
         },
         {
+          "name": "twist_button_pipette_calibration_lock_tip",
+          "link": "twist_button_pipette_calibration_lock",
+          "purpose": "control"
+        },
+        {
           "name": "twist_button_pipette_tip_volume",
           "link": "twist_button_pipette_tip",
           "purpose": "container_volume"
@@ -778,13 +970,14 @@
         "type": "pipette",
         "joints": {
           "prismatic": 4,
-          "revolute": 2,
-          "continuous": 1
+          "revolute": 3,
+          "continuous": 3,
+          "floating": 1
         },
         "size_m": [
-          0.0276,
-          0.0798,
-          0.2725
+          0.0258,
+          0.0574,
+          0.2811
         ]
       },
       "variant_of": "176",
@@ -794,7 +987,7 @@
       "id": "180",
       "slug": "sample_cup",
       "name": "Sample Cup, Screw Cap, 120 ml",
-      "desc": "Translucent 120 ml sample cup with graduation and write-on field; the ribbed screw cap turns and lifts off.",
+      "desc": "Translucent 120 ml sample cup with graduation and write-on field, and a loose red screw cap.",
       "size": [
         0.0625,
         0.0625,
@@ -803,18 +996,11 @@
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
         {
-          "name": "sample_cup_cap_carriage_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.04,
-          "inspect": 0.03
-        },
-        {
           "name": "sample_cup_cap_joint",
-          "type": "continuous",
+          "type": "floating",
           "lower": null,
           "upper": null,
-          "inspect": 0.0
+          "inspect": null
         }
       ],
       "frames": [
@@ -850,8 +1036,7 @@
       "fingerprint": {
         "type": "sample cup",
         "joints": {
-          "prismatic": 1,
-          "continuous": 1
+          "floating": 1
         },
         "size_m": [
           0.0625,
@@ -866,7 +1051,7 @@
       "id": "181",
       "slug": "disposable_syringe",
       "name": "Disposable Syringe, Luer Slip, 5 ml",
-      "desc": "Two-part 5 ml syringe with a transparent barrel, a scale up to 6 ml, a Luer slip cone and a sliding plunger.",
+      "desc": "Two-part 5 ml syringe with a transparent barrel, a blue scale up to 6 ml, a Luer slip cone and a white plunger.",
       "size": [
         0.025,
         0.0166,
@@ -940,7 +1125,7 @@
       "id": "182",
       "slug": "syringe_filter",
       "name": "Syringe Filter, 25 mm",
-      "desc": "Rigid 25 mm membrane filter, 0.22 µm, with a Luer lock inlet that fits the disposable syringe and a Luer slip outlet.",
+      "desc": "Rigid 25 mm membrane filter, 0.22 µm, with a clear Luer lock inlet that fits the disposable syringe, a blue ring and a blue Luer slip outlet.",
       "size": [
         0.0306,
         0.0306,
@@ -1048,90 +1233,153 @@
       "id": "184",
       "slug": "bench_meter",
       "name": "Bench Meter with Electrode Arm",
-      "desc": "Two-channel pH and conductivity bench meter with a screen and eight touch keys, an electrode arm that keeps its holder level, and three probes that lift out, with all their cables.",
+      "desc": "Two-channel pH and conductivity bench meter with a screen and eight touch keys, a spring-balanced electrode arm that keeps its holder level, and three loose probes with their cables.",
       "size": [
-        0.226,
-        0.3788,
-        0.3042
+        0.259,
+        0.3785,
+        0.2723
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
       "joints": [
+        {
+          "name": "bench_meter_power_button_joint",
+          "type": "prismatic",
+          "lower": 0.0,
+          "upper": 0.0015,
+          "inspect": 0.0
+        },
         {
           "name": "bench_meter_arm_base_joint",
           "type": "revolute",
           "lower": -1.571,
           "upper": 1.571,
-          "inspect": 1.2
+          "inspect": 0.2
         },
         {
           "name": "bench_meter_lower_arm_joint",
           "type": "revolute",
-          "lower": -0.436,
-          "upper": 0.611,
-          "inspect": 0.2
+          "lower": -0.10471975511965975,
+          "upper": 0.8552113334772214,
+          "inspect": 0.25
+        },
+        {
+          "name": "bench_meter_lower_rod_joint",
+          "type": "revolute",
+          "lower": -0.10471975511965975,
+          "upper": 0.8552113334772214,
+          "inspect": 0.25
+        },
+        {
+          "name": "bench_meter_lower_springs_joint",
+          "type": "revolute",
+          "lower": -0.11008092358328399,
+          "upper": 0.898994209263486,
+          "inspect": 0.262799
         },
         {
           "name": "bench_meter_elbow_bracket_joint",
           "type": "revolute",
-          "lower": -0.611,
-          "upper": 0.436,
-          "inspect": -0.2
+          "lower": -0.8552113334772214,
+          "upper": 0.10471975511965975,
+          "inspect": -0.25
+        },
+        {
+          "name": "bench_meter_lower_springs_top_joint",
+          "type": "revolute",
+          "lower": -0.11008092358328399,
+          "upper": 0.898994209263486,
+          "inspect": 0.262799
+        },
+        {
+          "name": "bench_meter_tension_knob_joint",
+          "type": "continuous",
+          "lower": null,
+          "upper": null,
+          "inspect": 0.0
         },
         {
           "name": "bench_meter_upper_arm_joint",
           "type": "revolute",
-          "lower": -0.175,
-          "upper": 1.047,
-          "inspect": 0.8
+          "lower": -0.4188790204786391,
+          "upper": 0.5585053606381855,
+          "inspect": 0.35
+        },
+        {
+          "name": "bench_meter_upper_rod_joint",
+          "type": "revolute",
+          "lower": -0.4188790204786391,
+          "upper": 0.5585053606381855,
+          "inspect": 0.35
+        },
+        {
+          "name": "bench_meter_upper_springs_joint",
+          "type": "revolute",
+          "lower": -0.40556767035778807,
+          "upper": 0.540756893810384,
+          "inspect": 0.338878
         },
         {
           "name": "bench_meter_probe_holder_joint",
           "type": "revolute",
-          "lower": -1.047,
-          "upper": 0.175,
-          "inspect": -0.8
+          "lower": -0.5585053606381855,
+          "upper": 0.4188790204786391,
+          "inspect": -0.35
+        },
+        {
+          "name": "bench_meter_upper_springs_bottom_joint",
+          "type": "revolute",
+          "lower": -0.40556767035778807,
+          "upper": 0.540756893810384,
+          "inspect": 0.338878
         },
         {
           "name": "bench_meter_ph_probe_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.14,
-          "inspect": 0.14
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         },
         {
           "name": "bench_meter_ec_probe_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.14,
-          "inspect": 0.0
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         },
         {
           "name": "bench_meter_temperature_probe_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.14,
-          "inspect": 0.0
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         },
         {
-          "name": "bench_meter_ph_cable_loop_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.07,
-          "inspect": 0.07
+          "name": "bench_meter_elbow_cables_joint",
+          "type": "revolute",
+          "lower": -0.20943951023931956,
+          "upper": 0.2792526803190927,
+          "inspect": 0.175
         },
         {
-          "name": "bench_meter_ec_cable_loop_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.07,
-          "inspect": 0.0
+          "name": "bench_meter_ph_cable_middle_joint",
+          "type": "revolute",
+          "lower": -0.2792526803190927,
+          "upper": 0.20943951023931956,
+          "inspect": -0.175
         },
         {
-          "name": "bench_meter_temperature_cable_loop_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.07,
-          "inspect": 0.0
+          "name": "bench_meter_ec_cable_middle_joint",
+          "type": "revolute",
+          "lower": -0.2792526803190927,
+          "upper": 0.20943951023931956,
+          "inspect": -0.175
+        },
+        {
+          "name": "bench_meter_temperature_cable_middle_joint",
+          "type": "revolute",
+          "lower": -0.2792526803190927,
+          "upper": 0.20943951023931956,
+          "inspect": -0.175
         }
       ],
       "frames": [
@@ -1181,6 +1429,11 @@
           "purpose": "tool_attachment"
         },
         {
+          "name": "bench_meter_temperature_input",
+          "link": "bench_meter_body",
+          "purpose": "tool_attachment"
+        },
+        {
           "name": "bench_meter_reference_input",
           "link": "bench_meter_body",
           "purpose": "tool_attachment"
@@ -1191,7 +1444,7 @@
           "purpose": "tool_attachment"
         },
         {
-          "name": "bench_meter_temperature_input",
+          "name": "bench_meter_usb_port",
           "link": "bench_meter_body",
           "purpose": "tool_attachment"
         },
@@ -1204,6 +1457,21 @@
           "name": "bench_meter_holder_grip",
           "link": "bench_meter_probe_holder",
           "purpose": "grasp"
+        },
+        {
+          "name": "bench_meter_ph_probe_seat",
+          "link": "bench_meter_probe_holder",
+          "purpose": "insertion_axis"
+        },
+        {
+          "name": "bench_meter_ec_probe_seat",
+          "link": "bench_meter_probe_holder",
+          "purpose": "insertion_axis"
+        },
+        {
+          "name": "bench_meter_temperature_probe_seat",
+          "link": "bench_meter_probe_holder",
+          "purpose": "insertion_axis"
         },
         {
           "name": "bench_meter_ph_probe_grip",
@@ -1234,6 +1502,36 @@
           "name": "bench_meter_temperature_probe_tip",
           "link": "bench_meter_temperature_probe",
           "purpose": "sensor_tip"
+        },
+        {
+          "name": "bench_meter_ph_cable_outlet",
+          "link": "bench_meter_ph_probe",
+          "purpose": "cable_end"
+        },
+        {
+          "name": "bench_meter_ec_cable_outlet",
+          "link": "bench_meter_ec_probe",
+          "purpose": "cable_end"
+        },
+        {
+          "name": "bench_meter_temperature_cable_outlet",
+          "link": "bench_meter_temperature_probe",
+          "purpose": "cable_end"
+        },
+        {
+          "name": "bench_meter_ph_cable_anchor",
+          "link": "bench_meter_upper_arm",
+          "purpose": "cable_end"
+        },
+        {
+          "name": "bench_meter_ec_cable_anchor",
+          "link": "bench_meter_upper_arm",
+          "purpose": "cable_end"
+        },
+        {
+          "name": "bench_meter_temperature_cable_anchor",
+          "link": "bench_meter_upper_arm",
+          "purpose": "cable_end"
         }
       ],
       "category": "laboratory",
@@ -1242,13 +1540,15 @@
       "fingerprint": {
         "type": "bench meter",
         "joints": {
-          "revolute": 5,
-          "prismatic": 6
+          "prismatic": 1,
+          "revolute": 15,
+          "continuous": 1,
+          "floating": 3
         },
         "size_m": [
-          0.226,
-          0.3788,
-          0.3042
+          0.259,
+          0.3785,
+          0.2723
         ]
       },
       "variant_of": null,
@@ -1258,10 +1558,10 @@
       "id": "185",
       "slug": "gantry_autosampler",
       "name": "Gantry Autosampler",
-      "desc": "Bench-top sampling robot: a three-axis gantry with a syringe, needle guide and plunger drive, a stack of three drawers with two 54-position trays and loose vials, a wash station, an injection valve, a hand terminal and the external cables.",
+      "desc": "Bench-top sampling robot: a three-axis gantry with a syringe adapter, needle guides and a plunger drive, a stack of three drawers with two loose 54-position trays and vials, a wash station, an injection valve, a hand terminal and the external cables. A second URDF has the autosampler syringe (#183) in the adapter.",
       "size": [
-        0.8638,
-        0.7923,
+        0.8607,
+        0.8842,
         0.648
       ],
       "size_basis": "Visual bounds at zero joint positions, including handles; metres, X/Y/Z.",
@@ -1277,21 +1577,28 @@
           "name": "gantry_autosampler_y_arm_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.24,
+          "upper": 0.18,
           "inspect": 0.1
         },
         {
           "name": "gantry_autosampler_z_slide_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.17,
+          "upper": 0.203,
           "inspect": 0.09
         },
         {
           "name": "gantry_autosampler_needle_guide_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.043,
+          "upper": 0.038,
+          "inspect": 0.0
+        },
+        {
+          "name": "gantry_autosampler_upper_guide_joint",
+          "type": "prismatic",
+          "lower": 0.0,
+          "upper": 0.02394,
           "inspect": 0.0
         },
         {
@@ -1312,36 +1619,36 @@
           "name": "gantry_autosampler_drawer_bottom_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.24,
+          "upper": 0.2115,
           "inspect": 0.0
         },
         {
           "name": "gantry_autosampler_drawer_middle_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.24,
+          "upper": 0.2115,
           "inspect": 0.0
         },
         {
           "name": "gantry_autosampler_drawer_top_joint",
           "type": "prismatic",
           "lower": 0.0,
-          "upper": 0.24,
-          "inspect": 0.24
+          "upper": 0.2115,
+          "inspect": 0.2115
         },
         {
           "name": "gantry_autosampler_tray_front_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.06,
-          "inspect": 0.0
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         },
         {
           "name": "gantry_autosampler_tray_rear_joint",
-          "type": "prismatic",
-          "lower": 0.0,
-          "upper": 0.06,
-          "inspect": 0.0
+          "type": "floating",
+          "lower": null,
+          "upper": null,
+          "inspect": null
         },
         {
           "name": "gantry_autosampler_terminal_joint",
@@ -1354,7 +1661,7 @@
           "name": "gantry_autosampler_terminal_cable_joint",
           "type": "revolute",
           "lower": 0.0,
-          "upper": 0.3402,
+          "upper": 0.3428,
           "inspect": 0.0
         },
         {
@@ -1374,13 +1681,8 @@
       ],
       "frames": [
         {
-          "name": "gantry_autosampler_needle_tip",
+          "name": "gantry_autosampler_syringe_seat",
           "link": "gantry_autosampler_z_slide",
-          "purpose": "dispense_outlet"
-        },
-        {
-          "name": "gantry_autosampler_needle_guide_face",
-          "link": "gantry_autosampler_needle_guide",
           "purpose": "tool_attachment"
         },
         {
@@ -1389,9 +1691,14 @@
           "purpose": "grasp"
         },
         {
-          "name": "gantry_autosampler_plunger_screw",
+          "name": "gantry_autosampler_needle_guide_face",
+          "link": "gantry_autosampler_needle_guide",
+          "purpose": "tool_attachment"
+        },
+        {
+          "name": "gantry_autosampler_plunger_socket",
           "link": "gantry_autosampler_plunger_holder",
-          "purpose": "control"
+          "purpose": "tool_attachment"
         },
         {
           "name": "gantry_autosampler_cover_grip",
@@ -1404,7 +1711,12 @@
           "purpose": "tool_attachment"
         },
         {
-          "name": "gantry_autosampler_solvent_bottle",
+          "name": "gantry_autosampler_solvent_bottle_1",
+          "link": "gantry_autosampler_base",
+          "purpose": "container_volume"
+        },
+        {
+          "name": "gantry_autosampler_solvent_bottle_2",
           "link": "gantry_autosampler_base",
           "purpose": "container_volume"
         },
@@ -1415,11 +1727,6 @@
         },
         {
           "name": "gantry_autosampler_wash_port_2",
-          "link": "gantry_autosampler_base",
-          "purpose": "tool_attachment"
-        },
-        {
-          "name": "gantry_autosampler_waste_port",
           "link": "gantry_autosampler_base",
           "purpose": "tool_attachment"
         },
@@ -1540,13 +1847,14 @@
       "fingerprint": {
         "type": "gantry autosampler",
         "joints": {
-          "prismatic": 13,
+          "prismatic": 12,
+          "floating": 2,
           "revolute": 1,
           "continuous": 1
         },
         "size_m": [
-          0.8638,
-          0.7923,
+          0.8607,
+          0.8842,
           0.648
         ]
       },
@@ -1557,7 +1865,7 @@
         "count": 4,
         "piece_model": "piece.urdf",
         "poses": "contents.json",
-        "mass_total_kg": 0.01055
+        "mass_total_kg": 0.01071
       }
     }
   ]
