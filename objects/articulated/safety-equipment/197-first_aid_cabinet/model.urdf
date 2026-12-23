@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+<robot name="first_aid_cabinet">
+  <link name="first_aid_cabinet_body">
+    <inertial><origin xyz="0.000145 -0.047208 0.283403" rpy="0 0 0"/><mass value="7.6308"/><inertia ixx="0.301619" ixy="0.000121688" ixz="-7.31151e-06" iyy="0.458321" iyz="-0.00369192" izz="0.195394"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/first_aid_cabinet_body.glb"/></geometry></visual>
+    <collision><origin xyz="-0.20925 -0.0775 0.29" rpy="0 0 0"/><geometry><box size="0.0015 0.155 0.58"/></geometry></collision>
+    <collision><origin xyz="0.20925 -0.0775 0.29" rpy="0 0 0"/><geometry><box size="0.0015 0.155 0.58"/></geometry></collision>
+    <collision><origin xyz="0 -0.0775 -0.0015" rpy="0 0 0"/><geometry><box size="0.417 0.155 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.0775 0.577" rpy="0 0 0"/><geometry><box size="0.417 0.155 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.00075 0.29" rpy="0 0 0"/><geometry><box size="0.417 0.0015 0.577"/></geometry></collision>
+    <collision><origin xyz="-0.18475 -0.15025 0.07575" rpy="0 0 0"/><geometry><box size="0.0475 0.0015 0.1485"/></geometry></collision>
+    <collision><origin xyz="0.18475 -0.15025 0.07575" rpy="0 0 0"/><geometry><box size="0.0475 0.0015 0.1485"/></geometry></collision>
+    <collision><origin xyz="0 -0.04575 0.177" rpy="0 0 0"/><geometry><box size="0.417 0.0885 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.08925 0.186" rpy="0 0 0"/><geometry><box size="0.417 0.0015 0.012"/></geometry></collision>
+    <collision><origin xyz="0 -0.04575 0.367" rpy="0 0 0"/><geometry><box size="0.417 0.0885 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.08925 0.376" rpy="0 0 0"/><geometry><box size="0.417 0.0015 0.012"/></geometry></collision>
+  </link>
+  <link name="first_aid_cabinet_door">
+    <inertial><origin xyz="-0.210512 -0.000344 0.301966" rpy="0 0 0"/><mass value="4.9029"/><inertia ixx="0.122655" ixy="-8.27962e-05" ixz="-0.000176152" iyy="0.193868" iyz="-0.00212177" izz="0.0782121"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/first_aid_cabinet_door.glb"/></geometry></visual>
+    <collision><origin xyz="-0.21 -0.01725 0.29" rpy="0 0 0"/><geometry><box size="0.42 0.0015 0.58"/></geometry></collision>
+    <collision><origin xyz="-0.41925 -0.00825 0.29" rpy="0 0 0"/><geometry><box size="0.0015 0.0165 0.58"/></geometry></collision>
+    <collision><origin xyz="-0.00075 -0.00825 0.29" rpy="0 0 0"/><geometry><box size="0.0015 0.0165 0.58"/></geometry></collision>
+    <collision><origin xyz="-0.21 -0.00825 0.00075" rpy="0 0 0"/><geometry><box size="0.417 0.0165 0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.21 -0.00825 0.57925" rpy="0 0 0"/><geometry><box size="0.417 0.0165 0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.39 -0.02 0.3" rpy="1.5708 0 0"/><geometry><cylinder radius="0.016" length="0.004"/></geometry></collision>
+    <collision><origin xyz="-0.39 -0.04 0.21" rpy="0 0 0"/><geometry><cylinder radius="0.005" length="0.1"/></geometry></collision>
+    <collision><origin xyz="-0.39 -0.029 0.17" rpy="1.5708 0 0"/><geometry><cylinder radius="0.004" length="0.022"/></geometry></collision>
+    <collision><origin xyz="-0.39 -0.029 0.25" rpy="1.5708 0 0"/><geometry><cylinder radius="0.004" length="0.022"/></geometry></collision>
+    <collision><origin xyz="-0.21 0.02025 0.1885" rpy="0 0 0"/><geometry><box size="0.34 0.0735 0.006"/></geometry></collision>
+    <collision><origin xyz="-0.21 0.05625 0.21325" rpy="0 0 0"/><geometry><box size="0.34 0.0015 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.37925 0.0195 0.21325" rpy="0 0 0"/><geometry><box size="0.0015 0.072 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.04075 0.0195 0.21325" rpy="0 0 0"/><geometry><box size="0.0015 0.072 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.21 0.02025 0.3135" rpy="0 0 0"/><geometry><box size="0.34 0.0735 0.006"/></geometry></collision>
+    <collision><origin xyz="-0.21 0.05625 0.33825" rpy="0 0 0"/><geometry><box size="0.34 0.0015 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.37925 0.0195 0.33825" rpy="0 0 0"/><geometry><box size="0.0015 0.072 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.04075 0.0195 0.33825" rpy="0 0 0"/><geometry><box size="0.0015 0.072 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.21 0.02025 0.4385" rpy="0 0 0"/><geometry><box size="0.34 0.0735 0.006"/></geometry></collision>
+    <collision><origin xyz="-0.21 0.05625 0.46325" rpy="0 0 0"/><geometry><box size="0.34 0.0015 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.37925 0.0195 0.46325" rpy="0 0 0"/><geometry><box size="0.0015 0.072 0.0435"/></geometry></collision>
+    <collision><origin xyz="-0.04075 0.0195 0.46325" rpy="0 0 0"/><geometry><box size="0.0015 0.072 0.0435"/></geometry></collision>
+  </link>
+  <link name="first_aid_cabinet_latch">
+    <inertial><origin xyz="0 -0.00961 0" rpy="0 0 0"/><mass value="0.0081773"/><inertia ixx="8.22756e-07" ixy="0" ixz="0" iyy="6.90438e-07" iyz="5.74451e-15" izz="5.10881e-07"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/first_aid_cabinet_latch.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.005 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.012" length="0.01"/></geometry></collision>
+    <collision><origin xyz="0 -0.016 0" rpy="0 0 0"/><geometry><box size="0.008 0.012 0.034"/></geometry></collision>
+  </link>
+  <link name="first_aid_cabinet_folding_tray">
+    <inertial><origin xyz="0 0.000651 0.076632" rpy="0 0 0"/><mass value="0.62799"/><inertia ixx="0.00115821" ixy="6.71701e-13" ixz="4.85101e-14" iyy="0.00711702" iyz="-3.18196e-05" izz="0.00597462"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/first_aid_cabinet_folding_tray.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.003 0.0685" rpy="0 0 0"/><geometry><box size="0.32 0.006 0.137"/></geometry></collision>
+    <collision><origin xyz="0 0.0075 0.13625" rpy="0 0 0"/><geometry><box size="0.32 0.015 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 0.00425 0.143" rpy="0 0 0"/><geometry><box size="0.09 0.0115 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.15925 0.0075 0.07575" rpy="0 0 0"/><geometry><box size="0.0015 0.015 0.1195"/></geometry></collision>
+    <collision><origin xyz="0.15925 0.0075 0.07575" rpy="0 0 0"/><geometry><box size="0.0015 0.015 0.1195"/></geometry></collision>
+  </link>
+  <joint name="first_aid_cabinet_door_joint" type="revolute">
+    <parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_door"/>
+    <origin xyz="0.21 -0.157 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="1.92" effort="20" velocity="1"/>
+  </joint>
+  <joint name="first_aid_cabinet_latch_joint" type="revolute">
+    <parent link="first_aid_cabinet_door"/><child link="first_aid_cabinet_latch"/>
+    <origin xyz="-0.39 -0.022 0.3" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="1.57" effort="5" velocity="1"/>
+  </joint>
+  <joint name="first_aid_cabinet_folding_tray_joint" type="revolute">
+    <parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_folding_tray"/>
+    <origin xyz="0 -0.1495 0.008" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.57" effort="20" velocity="1"/>
+  </joint>
+  <link name="first_aid_cabinet_wall_anchor"/>
+  <joint name="first_aid_cabinet_wall_anchor_joint" type="fixed"><parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_wall_anchor"/><origin xyz="0 0 0.54" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_top_surface"/>
+  <joint name="first_aid_cabinet_top_surface_joint" type="fixed"><parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_top_surface"/><origin xyz="0 -0.0775 0.58" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_lower_compartment"/>
+  <joint name="first_aid_cabinet_lower_compartment_joint" type="fixed"><parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_lower_compartment"/><origin xyz="0 -0.075 0.09" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_shelf_1_surface"/>
+  <joint name="first_aid_cabinet_shelf_1_surface_joint" type="fixed"><parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_shelf_1_surface"/><origin xyz="0 -0.045 0.18" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_shelf_2_surface"/>
+  <joint name="first_aid_cabinet_shelf_2_surface_joint" type="fixed"><parent link="first_aid_cabinet_body"/><child link="first_aid_cabinet_shelf_2_surface"/><origin xyz="0 -0.045 0.37" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_door_grip"/>
+  <joint name="first_aid_cabinet_door_grip_joint" type="fixed"><parent link="first_aid_cabinet_door"/><child link="first_aid_cabinet_door_grip"/><origin xyz="-0.39 -0.04 0.21" rpy="0 1.5708 0"/></joint>
+  <link name="first_aid_cabinet_door_tray_1_volume"/>
+  <joint name="first_aid_cabinet_door_tray_1_volume_joint" type="fixed"><parent link="first_aid_cabinet_door"/><child link="first_aid_cabinet_door_tray_1_volume"/><origin xyz="-0.21 0.02025 0.2125" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_door_tray_2_volume"/>
+  <joint name="first_aid_cabinet_door_tray_2_volume_joint" type="fixed"><parent link="first_aid_cabinet_door"/><child link="first_aid_cabinet_door_tray_2_volume"/><origin xyz="-0.21 0.02025 0.3375" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_door_tray_3_volume"/>
+  <joint name="first_aid_cabinet_door_tray_3_volume_joint" type="fixed"><parent link="first_aid_cabinet_door"/><child link="first_aid_cabinet_door_tray_3_volume"/><origin xyz="-0.21 0.02025 0.4625" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_latch_control"/>
+  <joint name="first_aid_cabinet_latch_control_joint" type="fixed"><parent link="first_aid_cabinet_latch"/><child link="first_aid_cabinet_latch_control"/><origin xyz="0 -0.016 0" rpy="0 1.5708 0"/></joint>
+  <link name="first_aid_cabinet_folding_tray_grip"/>
+  <joint name="first_aid_cabinet_folding_tray_grip_joint" type="fixed"><parent link="first_aid_cabinet_folding_tray"/><child link="first_aid_cabinet_folding_tray_grip"/><origin xyz="0 0.004 0.143" rpy="0 0 0"/></joint>
+  <link name="first_aid_cabinet_folding_tray_surface"/>
+  <joint name="first_aid_cabinet_folding_tray_surface_joint" type="fixed"><parent link="first_aid_cabinet_folding_tray"/><child link="first_aid_cabinet_folding_tray_surface"/><origin xyz="0 0 0.0685" rpy="-1.5708 0 0"/></joint>
+</robot>

@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<robot name="ceiling_smoke_detector">
+  <link name="ceiling_smoke_detector_body">
+    <inertial><origin xyz="0 0 -0.005" rpy="0 0 0"/><mass value="0.076757"/><inertia ixx="4.52885e-05" ixy="4.65063e-15" ixz="0" iyy="4.52885e-05" iyz="0" izz="8.93023e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/ceiling_smoke_detector_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.005" rpy="0 0 0"/><geometry><cylinder radius="0.048" length="0.01"/></geometry></collision>
+    <collision><origin xyz="0.024 -0.041569 -0.005" rpy="0 0 -1.0472"/><geometry><box size="0.003 0.01 0.008"/></geometry></collision>
+    <collision><origin xyz="0.024 0.041569 -0.005" rpy="0 0 1.0472"/><geometry><box size="0.003 0.01 0.008"/></geometry></collision>
+    <collision><origin xyz="-0.048 0 -0.005" rpy="0 0 3.14159"/><geometry><box size="0.003 0.01 0.008"/></geometry></collision>
+  </link>
+  <link name="ceiling_smoke_detector_bayonet_ring">
+    <inertial><origin xyz="0 0 -0.002172" rpy="0 0 0"/><mass value="0.027429"/><inertia ixx="1.32788e-05" ixy="-1.17573e-14" ixz="1.00014e-15" iyy="1.32788e-05" iyz="-1.23692e-15" izz="2.64672e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/ceiling_smoke_detector_bayonet_ring.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.002" rpy="0 0 0"/><geometry><cylinder radius="0.044" length="0.004"/></geometry></collision>
+  </link>
+  <link name="ceiling_smoke_detector_head">
+    <inertial><origin xyz="0 -3e-06 -0.014315" rpy="0 0 0"/><mass value="0.20693"/><inertia ixx="0.000126347" ixy="-3.42242e-14" ixz="-1.04578e-15" iyy="0.000126331" iyz="-1.32235e-08" izz="0.000211404"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/ceiling_smoke_detector_head.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.006" rpy="0 0 0"/><geometry><cylinder radius="0.05" length="0.012"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.016" rpy="0 0 0"/><geometry><cylinder radius="0.05" length="0.008"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.026" rpy="0 0 0"/><geometry><cylinder radius="0.028" length="0.012"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.034" rpy="0 0 0"/><geometry><cylinder radius="0.038" length="0.004"/></geometry></collision>
+    <collision><origin xyz="0.031876 0.00634 -0.026" rpy="0 0 0.19635"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.027023 0.018056 -0.026" rpy="0 0 0.589049"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.018056 0.027023 -0.026" rpy="0 0 0.981748"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.00634 0.031876 -0.026" rpy="0 0 1.37445"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.00634 0.031876 -0.026" rpy="0 0 1.76715"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.018056 0.027023 -0.026" rpy="0 0 2.15984"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.027023 0.018056 -0.026" rpy="0 0 2.55254"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.031876 0.00634 -0.026" rpy="0 0 2.94524"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.031876 -0.00634 -0.026" rpy="0 0 3.33794"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.027023 -0.018056 -0.026" rpy="0 0 3.73064"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.018056 -0.027023 -0.026" rpy="0 0 4.12334"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.00634 -0.031876 -0.026" rpy="0 0 4.51604"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.00634 -0.031876 -0.026" rpy="0 0 4.90874"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.018056 -0.027023 -0.026" rpy="0 0 5.30144"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.027023 -0.018056 -0.026" rpy="0 0 5.69414"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0.031876 -0.00634 -0.026" rpy="0 0 6.08684"/><geometry><box size="0.009 0.002 0.012"/></geometry></collision>
+    <collision><origin xyz="0 -0.0505 -0.006" rpy="0 0 -1.5708"/><geometry><box size="0.004 0.018 0.01"/></geometry></collision>
+    <collision><origin xyz="0.043734 0.02525 -0.006" rpy="0 0 0.523599"/><geometry><box size="0.004 0.018 0.01"/></geometry></collision>
+    <collision><origin xyz="-0.043734 0.02525 -0.006" rpy="0 0 2.61799"/><geometry><box size="0.004 0.018 0.01"/></geometry></collision>
+  </link>
+  <joint name="ceiling_smoke_detector_bayonet_ring_joint" type="revolute">
+    <parent link="ceiling_smoke_detector_body"/><child link="ceiling_smoke_detector_bayonet_ring"/>
+    <origin xyz="0 0 -0.01" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="0.35" effort="5" velocity="1"/>
+  </joint>
+  <joint name="ceiling_smoke_detector_head_joint" type="prismatic">
+    <parent link="ceiling_smoke_detector_bayonet_ring"/><child link="ceiling_smoke_detector_head"/>
+    <origin xyz="0 0 -0.004" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="0.08" effort="20" velocity="1"/>
+  </joint>
+  <link name="ceiling_smoke_detector_ceiling_anchor"/>
+  <joint name="ceiling_smoke_detector_ceiling_anchor_joint" type="fixed"><parent link="ceiling_smoke_detector_body"/><child link="ceiling_smoke_detector_ceiling_anchor"/><origin xyz="0 0 0" rpy="0 0 0"/></joint>
+  <link name="ceiling_smoke_detector_head_seat"/>
+  <joint name="ceiling_smoke_detector_head_seat_joint" type="fixed"><parent link="ceiling_smoke_detector_bayonet_ring"/><child link="ceiling_smoke_detector_head_seat"/><origin xyz="0 0 -0.004" rpy="0 0 0"/></joint>
+  <link name="ceiling_smoke_detector_head_grip"/>
+  <joint name="ceiling_smoke_detector_head_grip_joint" type="fixed"><parent link="ceiling_smoke_detector_head"/><child link="ceiling_smoke_detector_head_grip"/><origin xyz="0 -0.0525 -0.006" rpy="0 0 0"/></joint>
+  <link name="ceiling_smoke_detector_test_point"/>
+  <joint name="ceiling_smoke_detector_test_point_joint" type="fixed"><parent link="ceiling_smoke_detector_head"/><child link="ceiling_smoke_detector_test_point"/><origin xyz="0 0 -0.036" rpy="3.14159 0 0"/></joint>
+</robot>

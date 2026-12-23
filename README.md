@@ -5,7 +5,7 @@ Reusable 3D objects and assembled environments, developed for AICOR Solutions.
 **Author and design direction:** Vanessa Hassouna (33067562+sunava@users.noreply.github.com).
 Objects #001–#150 and #170–#173, the laboratory devices #174–#185, the produce models and the
 semantic annotations: Yannick Schröder.
-Objects #186–#190: Haneesh Mekala.
+Objects #186–#201: Haneesh Mekala.
 Licensed under the [BSD 3-Clause License](LICENSE.txt) within the scope described 
 in [NOTICE.md](NOTICE.md), which lists the copyright holder of each part.
 
@@ -13,7 +13,7 @@ in [NOTICE.md](NOTICE.md), which lists the copyright holder of each part.
 
 ```text
 objects/                         independently loadable models
-  articulated/                   173 models, organised by category
+  articulated/                   184 models, organised by category
     collection.json              web-catalogue metadata
     <category>/<id>-<slug>/       Blender, URDF, meshes, previews and notices
   laboratory/                    17 portable laboratory devices, articulated and rigid
@@ -46,7 +46,7 @@ environments/                    assembled scenes and their configuration
 - **[Environments](environments/README.md):** load an assembled scene with its
   placements, configuration and supporting assets. The medical laboratory is a
   complete environment, even though it contains individually movable objects.
-- **[Web catalogue](https://sunava.github.io/private_meshes/):** browse all 190
+- **[Web catalogue](https://sunava.github.io/private_meshes/):** browse all 201
   models, filter articulated or rigid objects, compare available poses and
   download complete model folders. The Laboratory category includes all 17 devices.
 

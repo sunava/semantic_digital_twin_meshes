@@ -16,10 +16,10 @@
     <collision><origin xyz="0.03575 -0.05 0.4425" rpy="0 0 0"/><geometry><box size="0.0015 0.6 0.715"/></geometry></collision>
     <collision><origin xyz="0.68425 -0.05 0.4425" rpy="0 0 0"/><geometry><box size="0.0015 0.6 0.715"/></geometry></collision>
     <collision><origin xyz="0.36 -0.05 0.79925" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.0015"/></geometry></collision>
-    <collision><origin xyz="0.36 -0.05 0.08575" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.36 -0.05 0.0835" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.006"/></geometry></collision>
     <collision><origin xyz="0.36 -0.05 0.591" rpy="0 0 0"/><geometry><box size="0.647 0.6 0.0015"/></geometry></collision>
     <collision><origin xyz="0.36 0.24925 0.4425" rpy="0 0 0"/><geometry><box size="0.647 0.0015 0.712"/></geometry></collision>
-    <collision><origin xyz="0.36 -0.03 0.33875" rpy="0 0 0"/><geometry><box size="0.643 0.54 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.36 -0.03 0.3365" rpy="0 0 0"/><geometry><box size="0.643 0.54 0.006"/></geometry></collision>
   </link>
   <link name="workbench_drawers_cupboard_door">
     <inertial><origin xyz="0.329785 0.009179 0.253654" rpy="0 0 0"/><mass value="7.802"/><inertia ixx="0.16262" ixy="0" ixz="0" iyy="0.44062" iyz="0" izz="0.27888"/></inertial>
@@ -33,7 +33,7 @@
     <inertial><origin xyz="0 0.163261 0.044876" rpy="0 0 0"/><mass value="4.208"/><inertia ixx="0.13329" ixy="0" ixz="0" iyy="0.25245" iyz="0" izz="0.38115"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_drawer_1.glb"/></geometry></visual>
     <collision><origin xyz="0 0.01 0.05" rpy="0 0 0"/><geometry><box size="0.644 0.02 0.1"/></geometry></collision>
-    <collision><origin xyz="0 0.27 0.01075" rpy="0 0 0"/><geometry><box size="0.622 0.5 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 0.27 0.0085" rpy="0 0 0"/><geometry><box size="0.622 0.5 0.006"/></geometry></collision>
     <collision><origin xyz="-0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
     <collision><origin xyz="0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
     <collision><origin xyz="-0.314 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.5 0.035"/></geometry></collision>
@@ -47,7 +47,7 @@
     <inertial><origin xyz="0 0.163261 0.044876" rpy="0 0 0"/><mass value="4.208"/><inertia ixx="0.13329" ixy="0" ixz="0" iyy="0.25245" iyz="0" izz="0.38115"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/workbench_drawers_cupboard_drawer_2.glb"/></geometry></visual>
     <collision><origin xyz="0 0.01 0.05" rpy="0 0 0"/><geometry><box size="0.644 0.02 0.1"/></geometry></collision>
-    <collision><origin xyz="0 0.27 0.01075" rpy="0 0 0"/><geometry><box size="0.622 0.5 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 0.27 0.0085" rpy="0 0 0"/><geometry><box size="0.622 0.5 0.006"/></geometry></collision>
     <collision><origin xyz="-0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
     <collision><origin xyz="0.31025 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.0015 0.5 0.08"/></geometry></collision>
     <collision><origin xyz="-0.314 0.27 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.5 0.035"/></geometry></collision>

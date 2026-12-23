@@ -392,9 +392,9 @@ def write_urdf(links):
         name = f"{SLUG}_{link.part}"
         m, c, I = inertial(link)
         out += [f'  <link name="{name}">',
-                f'    <inertial><origin xyz="{f3(c)}" rpy="0 0 0"/><mass value="{m:.3f}"/>'
-                f'<inertia ixx="{I[0][0]:.6f}" ixy="{I[0][1]:.6f}" ixz="{I[0][2]:.6f}" '
-                f'iyy="{I[1][1]:.6f}" iyz="{I[1][2]:.6f}" izz="{I[2][2]:.6f}"/></inertial>',
+                f'    <inertial><origin xyz="{f3(c)}" rpy="0 0 0"/><mass value="{m:.5g}"/>'
+                f'<inertia ixx="{I[0][0]:.6g}" ixy="{I[0][1]:.6g}" ixz="{I[0][2]:.6g}" '
+                f'iyy="{I[1][1]:.6g}" iyz="{I[1][2]:.6g}" izz="{I[2][2]:.6g}"/></inertial>',
                 f'    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/>'
                 f'<geometry><mesh filename="assets/{name}.glb"/></geometry></visual>']
         out += [collision_xml(s) for s in link.shapes if s.collide]

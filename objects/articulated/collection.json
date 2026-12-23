@@ -61,7 +61,7 @@
    "group": "Tools & Workshop",
    "blurb": "Power tools and workshop machines: drills, saws, grinders, vacuums, compressors and pumps, plus welding, soldering, joining and adhesive equipment.",
    "added": "2026-10-18",
-   "count": 54
+   "count": 55
   },
   {
    "key": "containers-boxes",
@@ -79,7 +79,7 @@
    "group": "Material & Logistics",
    "blurb": "Pallet trucks, tipping skips and other equipment for moving loads around a warehouse.",
    "added": "2026-10-19",
-   "count": 8
+   "count": 9
   },
   {
    "key": "ladders-steps",
@@ -105,7 +105,7 @@
    "title": "Robot Cell Equipment",
    "blurb": "Robot portals, grippers, AMR top modules and process stations that automated cells are built from.",
    "added": "2026-10-30",
-   "count": 4
+   "count": 6
   },
   {
    "key": "stored-goods",
@@ -122,7 +122,7 @@
    "title": "Safety Equipment",
    "blurb": "Fire extinguishers and other emergency equipment kept at hand in work areas.",
    "added": "2026-12-15",
-   "count": 1
+   "count": 8
   }
  ],
  "objects": [
@@ -17695,6 +17695,1331 @@
    },
    "variant_of": null,
    "folder": "safety-equipment/190-co2_fire_extinguisher_5kg"
+  },
+  {
+   "slug": "bench_pillar_drill",
+   "name": "Bench Pillar Drill",
+   "desc": "Belt-driven bench drill: a three-rod feed handle lowers the quill, the T-slot table swings and cranks up the column, and a clear guard and belt cover hinge open.",
+   "size": [
+    0.369,
+    0.585,
+    1.05
+   ],
+   "joints": [
+    {
+     "name": "bench_pillar_drill_table_rack_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.45
+    },
+    {
+     "name": "bench_pillar_drill_table_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3,
+     "inspect": 0.22
+    },
+    {
+     "name": "bench_pillar_drill_table_crank_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 1.57
+    },
+    {
+     "name": "bench_pillar_drill_table_clamp_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.2,
+     "inspect": 1.0
+    },
+    {
+     "name": "bench_pillar_drill_quill_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.085,
+     "inspect": 0.085
+    },
+    {
+     "name": "bench_pillar_drill_spindle_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.9
+    },
+    {
+     "name": "bench_pillar_drill_feed_handle_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 3.14,
+     "inspect": 3.14
+    },
+    {
+     "name": "bench_pillar_drill_depth_stop_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.085,
+     "inspect": 0.06
+    },
+    {
+     "name": "bench_pillar_drill_chuck_guard_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "bench_pillar_drill_belt_cover_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.57,
+     "inspect": 1.2
+    },
+    {
+     "name": "bench_pillar_drill_belt_tension_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.7,
+     "inspect": 0.6
+    },
+    {
+     "name": "bench_pillar_drill_start_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.003,
+     "inspect": 0.003
+    },
+    {
+     "name": "bench_pillar_drill_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.003,
+     "inspect": 0.003
+    },
+    {
+     "name": "bench_pillar_drill_emergency_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.006,
+     "inspect": 0.006
+    }
+   ],
+   "frames": [
+    {
+     "name": "bench_pillar_drill_base_surface",
+     "link": "bench_pillar_drill_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "bench_pillar_drill_rear_anchor",
+     "link": "bench_pillar_drill_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "bench_pillar_drill_table_surface",
+     "link": "bench_pillar_drill_table",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "bench_pillar_drill_table_vice_position",
+     "link": "bench_pillar_drill_table",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "bench_pillar_drill_table_crank_grip",
+     "link": "bench_pillar_drill_table_crank",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_table_clamp_grip",
+     "link": "bench_pillar_drill_table_clamp_lever",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_chuck_tip",
+     "link": "bench_pillar_drill_spindle",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "bench_pillar_drill_feed_handle_grip",
+     "link": "bench_pillar_drill_feed_handle",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_depth_stop_grip",
+     "link": "bench_pillar_drill_depth_stop",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_chuck_guard_grip",
+     "link": "bench_pillar_drill_chuck_guard",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_belt_cover_grip",
+     "link": "bench_pillar_drill_belt_cover",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_belt_tension_lever_grip",
+     "link": "bench_pillar_drill_belt_tension_lever",
+     "purpose": "grasp"
+    },
+    {
+     "name": "bench_pillar_drill_start_button_contact",
+     "link": "bench_pillar_drill_start_button",
+     "purpose": "control"
+    },
+    {
+     "name": "bench_pillar_drill_stop_button_contact",
+     "link": "bench_pillar_drill_stop_button",
+     "purpose": "control"
+    },
+    {
+     "name": "bench_pillar_drill_emergency_stop_button_contact",
+     "link": "bench_pillar_drill_emergency_stop_button",
+     "purpose": "control"
+    }
+   ],
+   "id": "191",
+   "category": "tools-workshop",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "pillar drill",
+    "joints": {
+     "continuous": 3,
+     "prismatic": 6,
+     "revolute": 5
+    },
+    "size_m": [
+     0.369,
+     0.585,
+     1.05
+    ]
+   },
+   "variant_of": null,
+   "folder": "tools-workshop/191-bench_pillar_drill"
+  },
+  {
+   "slug": "machine_guard_fence_door",
+   "name": "Machine Guard Fence with Door",
+   "desc": "Three-bay wire mesh safety fence on four posts: a hinged door with a slide bolt, worked by a lever on both sides, sits between two fixed panels.",
+   "size": [
+    3.3,
+    0.161,
+    2.3
+   ],
+   "joints": [
+    {
+     "name": "machine_guard_fence_door_door_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "machine_guard_fence_door_door_lever_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.78,
+     "inspect": 0.7
+    },
+    {
+     "name": "machine_guard_fence_door_latch_bolt_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.045,
+     "inspect": 0.045
+    }
+   ],
+   "frames": [
+    {
+     "name": "machine_guard_fence_door_left_connection",
+     "link": "machine_guard_fence_door_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "machine_guard_fence_door_right_connection",
+     "link": "machine_guard_fence_door_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "machine_guard_fence_door_floor_anchor",
+     "link": "machine_guard_fence_door_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "machine_guard_fence_door_door_pull_grip",
+     "link": "machine_guard_fence_door_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "machine_guard_fence_door_door_lever_press",
+     "link": "machine_guard_fence_door_door_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "machine_guard_fence_door_door_lever_inside_press",
+     "link": "machine_guard_fence_door_door_lever",
+     "purpose": "control"
+    }
+   ],
+   "id": "192",
+   "category": "robot-cell-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "guard fence",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     3.3,
+     0.161,
+     2.3
+    ]
+   },
+   "variant_of": null,
+   "folder": "robot-cell-equipment/192-machine_guard_fence_door"
+  },
+  {
+   "slug": "counterbalance_forklift",
+   "name": "Counterbalance Forklift, 2.5 t",
+   "desc": "Electric seated forklift: a tilting two-stage mast lifts a carriage with two sliding forks sized for Euro pallets, with steered rear wheels, levers and pedals.",
+   "size": [
+    1.196,
+    3.35,
+    2.15
+   ],
+   "joints": [
+    {
+     "name": "counterbalance_forklift_mast_joint",
+     "type": "revolute",
+     "lower": -0.0873,
+     "upper": 0.1396,
+     "inspect": 0.1
+    },
+    {
+     "name": "counterbalance_forklift_inner_mast_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 1.5,
+     "inspect": 0.9
+    },
+    {
+     "name": "counterbalance_forklift_fork_carriage_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 1.5,
+     "inspect": 0.9
+    },
+    {
+     "name": "counterbalance_forklift_left_fork_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.25,
+     "inspect": 0.12
+    },
+    {
+     "name": "counterbalance_forklift_right_fork_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.25,
+     "inspect": 0.12
+    },
+    {
+     "name": "counterbalance_forklift_front_left_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_front_right_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_rear_left_steer_joint",
+     "type": "revolute",
+     "lower": -1.3,
+     "upper": 1.3,
+     "inspect": 0.5
+    },
+    {
+     "name": "counterbalance_forklift_rear_right_steer_joint",
+     "type": "revolute",
+     "lower": -1.3,
+     "upper": 1.3,
+     "inspect": 0.5
+    },
+    {
+     "name": "counterbalance_forklift_rear_left_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_rear_right_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.0
+    },
+    {
+     "name": "counterbalance_forklift_steering_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.8
+    },
+    {
+     "name": "counterbalance_forklift_lift_lever_joint",
+     "type": "revolute",
+     "lower": -0.3,
+     "upper": 0.3,
+     "inspect": 0.25
+    },
+    {
+     "name": "counterbalance_forklift_tilt_lever_joint",
+     "type": "revolute",
+     "lower": -0.3,
+     "upper": 0.3,
+     "inspect": 0.25
+    },
+    {
+     "name": "counterbalance_forklift_accelerator_pedal_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.35,
+     "inspect": 0.3
+    },
+    {
+     "name": "counterbalance_forklift_brake_pedal_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 0.35,
+     "inspect": 0.3
+    },
+    {
+     "name": "counterbalance_forklift_emergency_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.006,
+     "inspect": 0.006
+    }
+   ],
+   "frames": [
+    {
+     "name": "counterbalance_forklift_seat_surface",
+     "link": "counterbalance_forklift_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "counterbalance_forklift_entry_grab_grip",
+     "link": "counterbalance_forklift_body",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_tow_coupling",
+     "link": "counterbalance_forklift_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "counterbalance_forklift_tether_anchor",
+     "link": "counterbalance_forklift_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "counterbalance_forklift_fork_surface",
+     "link": "counterbalance_forklift_fork_carriage",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "counterbalance_forklift_pallet_position",
+     "link": "counterbalance_forklift_fork_carriage",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "counterbalance_forklift_left_fork_pin_grip",
+     "link": "counterbalance_forklift_left_fork",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_right_fork_pin_grip",
+     "link": "counterbalance_forklift_right_fork",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_steering_wheel_knob_grip",
+     "link": "counterbalance_forklift_steering_wheel",
+     "purpose": "grasp"
+    },
+    {
+     "name": "counterbalance_forklift_lift_lever_grip",
+     "link": "counterbalance_forklift_lift_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_tilt_lever_grip",
+     "link": "counterbalance_forklift_tilt_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_accelerator_pedal_contact",
+     "link": "counterbalance_forklift_accelerator_pedal",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_brake_pedal_contact",
+     "link": "counterbalance_forklift_brake_pedal",
+     "purpose": "control"
+    },
+    {
+     "name": "counterbalance_forklift_emergency_stop_button_contact",
+     "link": "counterbalance_forklift_emergency_stop_button",
+     "purpose": "control"
+    }
+   ],
+   "id": "193",
+   "category": "material-handling",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "forklift",
+    "joints": {
+     "continuous": 5,
+     "prismatic": 5,
+     "revolute": 7
+    },
+    "size_m": [
+     1.196,
+     3.35,
+     2.15
+    ]
+   },
+   "variant_of": null,
+   "folder": "material-handling/193-counterbalance_forklift"
+  },
+  {
+   "slug": "vertical_cnc_machining_centre",
+   "name": "Vertical CNC Machining Centre",
+   "desc": "Enclosed three-axis milling machine: two sliding doors open onto a T-slot table under a vertical spindle, with a drum tool magazine, a swinging control pendant and a chip drawer.",
+   "size": [
+    2.4,
+    2.439,
+    2.772
+   ],
+   "joints": [
+    {
+     "name": "vertical_cnc_machining_centre_saddle_joint",
+     "type": "prismatic",
+     "lower": -0.203,
+     "upper": 0.203,
+     "inspect": -0.16
+    },
+    {
+     "name": "vertical_cnc_machining_centre_table_joint",
+     "type": "prismatic",
+     "lower": -0.381,
+     "upper": 0.381,
+     "inspect": -0.25
+    },
+    {
+     "name": "vertical_cnc_machining_centre_spindle_head_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.508,
+     "inspect": 0.25
+    },
+    {
+     "name": "vertical_cnc_machining_centre_spindle_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.9
+    },
+    {
+     "name": "vertical_cnc_machining_centre_tool_magazine_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0.589
+    },
+    {
+     "name": "vertical_cnc_machining_centre_tool_arm_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 3.14,
+     "inspect": 3.14
+    },
+    {
+     "name": "vertical_cnc_machining_centre_left_door_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.565,
+     "inspect": 0.565
+    },
+    {
+     "name": "vertical_cnc_machining_centre_right_door_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.565,
+     "inspect": 0.565
+    },
+    {
+     "name": "vertical_cnc_machining_centre_chip_drawer_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.3975,
+     "inspect": 0.318
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "vertical_cnc_machining_centre_pendant_joint",
+     "type": "revolute",
+     "lower": 0.0,
+     "upper": 1.57,
+     "inspect": 0.9
+    },
+    {
+     "name": "vertical_cnc_machining_centre_emergency_stop_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.006,
+     "inspect": 0.006
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cycle_start_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.004,
+     "inspect": 0.004
+    },
+    {
+     "name": "vertical_cnc_machining_centre_feed_hold_button_joint",
+     "type": "prismatic",
+     "lower": 0.0,
+     "upper": 0.004,
+     "inspect": 0.004
+    },
+    {
+     "name": "vertical_cnc_machining_centre_jog_wheel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 1.57
+    }
+   ],
+   "frames": [
+    {
+     "name": "vertical_cnc_machining_centre_work_area_volume",
+     "link": "vertical_cnc_machining_centre_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_floor_anchor",
+     "link": "vertical_cnc_machining_centre_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_table_surface",
+     "link": "vertical_cnc_machining_centre_table",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_table_vice_position",
+     "link": "vertical_cnc_machining_centre_table",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_spindle_nose",
+     "link": "vertical_cnc_machining_centre_spindle",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_left_door_grip",
+     "link": "vertical_cnc_machining_centre_left_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_right_door_grip",
+     "link": "vertical_cnc_machining_centre_right_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_chip_drawer_grip",
+     "link": "vertical_cnc_machining_centre_chip_drawer",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_chip_drawer_volume",
+     "link": "vertical_cnc_machining_centre_chip_drawer",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cabinet_door_grip",
+     "link": "vertical_cnc_machining_centre_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_pendant_grip",
+     "link": "vertical_cnc_machining_centre_pendant",
+     "purpose": "grasp"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_emergency_stop_button_contact",
+     "link": "vertical_cnc_machining_centre_emergency_stop_button",
+     "purpose": "control"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_cycle_start_button_contact",
+     "link": "vertical_cnc_machining_centre_cycle_start_button",
+     "purpose": "control"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_feed_hold_button_contact",
+     "link": "vertical_cnc_machining_centre_feed_hold_button",
+     "purpose": "control"
+    },
+    {
+     "name": "vertical_cnc_machining_centre_jog_wheel_knob",
+     "link": "vertical_cnc_machining_centre_jog_wheel",
+     "purpose": "control"
+    }
+   ],
+   "id": "194",
+   "category": "robot-cell-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "machining centre",
+    "joints": {
+     "continuous": 3,
+     "prismatic": 9,
+     "revolute": 3
+    },
+    "size_m": [
+     2.4,
+     2.439,
+     2.772
+    ]
+   },
+   "variant_of": null,
+   "folder": "robot-cell-equipment/194-vertical_cnc_machining_centre"
+  },
+  {
+   "slug": "ceiling_smoke_detector",
+   "name": "Ceiling Smoke Detector",
+   "desc": "Point smoke detector for a ceiling: the head twists out of its fixed base and drops free for cleaning or replacement.",
+   "size": [
+    0.1,
+    0.103,
+    0.05
+   ],
+   "joints": [
+    {
+     "name": "ceiling_smoke_detector_bayonet_ring_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 0.35,
+     "inspect": 0.35
+    },
+    {
+     "name": "ceiling_smoke_detector_head_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.08,
+     "inspect": 0.06
+    }
+   ],
+   "frames": [
+    {
+     "name": "ceiling_smoke_detector_ceiling_anchor",
+     "link": "ceiling_smoke_detector_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "ceiling_smoke_detector_head_seat",
+     "link": "ceiling_smoke_detector_bayonet_ring",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "ceiling_smoke_detector_head_grip",
+     "link": "ceiling_smoke_detector_head",
+     "purpose": "grasp"
+    },
+    {
+     "name": "ceiling_smoke_detector_test_point",
+     "link": "ceiling_smoke_detector_head",
+     "purpose": "tool_attachment"
+    }
+   ],
+   "id": "195",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "smoke detector",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 1
+    },
+    "size_m": [
+     0.1,
+     0.103,
+     0.05
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/195-ceiling_smoke_detector"
+  },
+  {
+   "slug": "manual_call_point",
+   "name": "Manual Fire Alarm Call Point",
+   "desc": "Wall-mounted fire alarm call point with a hinged clear cover, a press element and a reset key.",
+   "size": [
+    0.095,
+    0.06,
+    0.1
+   ],
+   "joints": [
+    {
+     "name": "manual_call_point_press_element_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.004,
+     "inspect": 0.004
+    },
+    {
+     "name": "manual_call_point_cover_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.2
+    },
+    {
+     "name": "manual_call_point_reset_key_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    }
+   ],
+   "frames": [
+    {
+     "name": "manual_call_point_wall_anchor",
+     "link": "manual_call_point_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "manual_call_point_press_contact",
+     "link": "manual_call_point_press_element",
+     "purpose": "control"
+    },
+    {
+     "name": "manual_call_point_cover_grip",
+     "link": "manual_call_point_cover",
+     "purpose": "grasp"
+    },
+    {
+     "name": "manual_call_point_reset_key_grip",
+     "link": "manual_call_point_reset_key",
+     "purpose": "control"
+    }
+   ],
+   "id": "196",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "manual call point",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 2
+    },
+    "size_m": [
+     0.095,
+     0.06,
+     0.1
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/196-manual_call_point"
+  },
+  {
+   "slug": "first_aid_cabinet",
+   "name": "First-Aid Cabinet",
+   "desc": "Wall-mounted steel first-aid cabinet with a latched door, three door trays, two shelves and a fold-down tray.",
+   "size": [
+    0.424,
+    0.202,
+    0.58
+   ],
+   "joints": [
+    {
+     "name": "first_aid_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "first_aid_cabinet_latch_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    },
+    {
+     "name": "first_aid_cabinet_folding_tray_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.2
+    }
+   ],
+   "frames": [
+    {
+     "name": "first_aid_cabinet_wall_anchor",
+     "link": "first_aid_cabinet_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "first_aid_cabinet_top_surface",
+     "link": "first_aid_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "first_aid_cabinet_lower_compartment",
+     "link": "first_aid_cabinet_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_shelf_1_surface",
+     "link": "first_aid_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "first_aid_cabinet_shelf_2_surface",
+     "link": "first_aid_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "first_aid_cabinet_door_grip",
+     "link": "first_aid_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "first_aid_cabinet_door_tray_1_volume",
+     "link": "first_aid_cabinet_door",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_door_tray_2_volume",
+     "link": "first_aid_cabinet_door",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_door_tray_3_volume",
+     "link": "first_aid_cabinet_door",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "first_aid_cabinet_latch_control",
+     "link": "first_aid_cabinet_latch",
+     "purpose": "control"
+    },
+    {
+     "name": "first_aid_cabinet_folding_tray_grip",
+     "link": "first_aid_cabinet_folding_tray",
+     "purpose": "grasp"
+    },
+    {
+     "name": "first_aid_cabinet_folding_tray_surface",
+     "link": "first_aid_cabinet_folding_tray",
+     "purpose": "place_surface"
+    }
+   ],
+   "id": "197",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "first-aid cabinet",
+    "joints": {
+     "revolute": 3
+    },
+    "size_m": [
+     0.424,
+     0.202,
+     0.58
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/197-first_aid_cabinet"
+  },
+  {
+   "slug": "emergency_stop_station",
+   "name": "Emergency Stop Station",
+   "desc": "Small wall box with a 40 mm emergency stop button that presses in and twists to release.",
+   "size": [
+    0.075,
+    0.078,
+    0.087
+   ],
+   "joints": [
+    {
+     "name": "emergency_stop_station_plunger_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.006,
+     "inspect": 0.006
+    },
+    {
+     "name": "emergency_stop_station_button_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 0.785,
+     "inspect": 0.785
+    }
+   ],
+   "frames": [
+    {
+     "name": "emergency_stop_station_wall_anchor",
+     "link": "emergency_stop_station_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "emergency_stop_station_cable_entry",
+     "link": "emergency_stop_station_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "emergency_stop_station_button_press",
+     "link": "emergency_stop_station_button",
+     "purpose": "control"
+    },
+    {
+     "name": "emergency_stop_station_button_twist",
+     "link": "emergency_stop_station_button",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "198",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "emergency stop station",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 1
+    },
+    "size_m": [
+     0.075,
+     0.078,
+     0.087
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/198-emergency_stop_station"
+  },
+  {
+   "slug": "eyewash_station",
+   "name": "Eyewash Station",
+   "desc": "Wall-mounted eye and face wash: a push plate opens the water, and two hinged covers protect the nozzles over an open steel bowl.",
+   "size": [
+    0.393,
+    0.388,
+    0.3
+   ],
+   "joints": [
+    {
+     "name": "eyewash_station_push_plate_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 0.9,
+     "inspect": 0.8
+    },
+    {
+     "name": "eyewash_station_left_nozzle_cover_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 2.0,
+     "inspect": 1.9
+    },
+    {
+     "name": "eyewash_station_right_nozzle_cover_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 2.0,
+     "inspect": 1.9
+    }
+   ],
+   "frames": [
+    {
+     "name": "eyewash_station_wall_anchor",
+     "link": "eyewash_station_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "eyewash_station_water_inlet",
+     "link": "eyewash_station_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "eyewash_station_drain_outlet",
+     "link": "eyewash_station_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "eyewash_station_bowl_volume",
+     "link": "eyewash_station_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "eyewash_station_push_plate_contact",
+     "link": "eyewash_station_push_plate",
+     "purpose": "control"
+    },
+    {
+     "name": "eyewash_station_left_cover_grip",
+     "link": "eyewash_station_left_nozzle_cover",
+     "purpose": "grasp"
+    },
+    {
+     "name": "eyewash_station_right_cover_grip",
+     "link": "eyewash_station_right_nozzle_cover",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "199",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "eyewash station",
+    "joints": {
+     "revolute": 3
+    },
+    "size_m": [
+     0.393,
+     0.388,
+     0.3
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/199-eyewash_station"
+  },
+  {
+   "slug": "fire_hose_reel_cabinet",
+   "name": "Fire Hose Reel Cabinet",
+   "desc": "Wall cabinet with a fire hose reel on a swing-out arm, a valve lever, a pressure gauge and a pull-out nozzle with a turning collar.",
+   "size": [
+    0.644,
+    0.282,
+    0.68
+   ],
+   "joints": [
+    {
+     "name": "fire_hose_reel_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "fire_hose_reel_cabinet_latch_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    },
+    {
+     "name": "fire_hose_reel_cabinet_swing_arm_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.4
+    },
+    {
+     "name": "fire_hose_reel_cabinet_reel_joint",
+     "type": "continuous",
+     "lower": null,
+     "upper": null,
+     "inspect": 0
+    },
+    {
+     "name": "fire_hose_reel_cabinet_valve_lever_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.4
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.15,
+     "inspect": 0.12
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_collar_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.57,
+     "inspect": 1.57
+    }
+   ],
+   "frames": [
+    {
+     "name": "fire_hose_reel_cabinet_wall_anchor",
+     "link": "fire_hose_reel_cabinet_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_water_inlet",
+     "link": "fire_hose_reel_cabinet_body",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_cabinet_volume",
+     "link": "fire_hose_reel_cabinet_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_door_grip",
+     "link": "fire_hose_reel_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_latch_control",
+     "link": "fire_hose_reel_cabinet_latch",
+     "purpose": "control"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_reel_grip",
+     "link": "fire_hose_reel_cabinet_reel",
+     "purpose": "grasp"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_valve_lever_control",
+     "link": "fire_hose_reel_cabinet_valve_lever",
+     "purpose": "control"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_grip",
+     "link": "fire_hose_reel_cabinet_nozzle",
+     "purpose": "grasp"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_outlet",
+     "link": "fire_hose_reel_cabinet_nozzle",
+     "purpose": "tool_attachment"
+    },
+    {
+     "name": "fire_hose_reel_cabinet_nozzle_collar_control",
+     "link": "fire_hose_reel_cabinet_nozzle_collar",
+     "purpose": "control"
+    }
+   ],
+   "id": "200",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "fire hose reel cabinet",
+    "joints": {
+     "continuous": 1,
+     "prismatic": 1,
+     "revolute": 5
+    },
+    "size_m": [
+     0.644,
+     0.282,
+     0.68
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/200-fire_hose_reel_cabinet"
+  },
+  {
+   "slug": "aed_cabinet",
+   "name": "AED Cabinet",
+   "desc": "Indoor wall cabinet with a windowed door and a removable defibrillator that slides out by its carry handle.",
+   "size": [
+    0.404,
+    0.207,
+    0.42
+   ],
+   "joints": [
+    {
+     "name": "aed_cabinet_door_joint",
+     "type": "revolute",
+     "lower": 0,
+     "upper": 1.92,
+     "inspect": 1.4
+    },
+    {
+     "name": "aed_cabinet_defibrillator_joint",
+     "type": "prismatic",
+     "lower": 0,
+     "upper": 0.2,
+     "inspect": 0.17
+    }
+   ],
+   "frames": [
+    {
+     "name": "aed_cabinet_wall_anchor",
+     "link": "aed_cabinet_body",
+     "purpose": "wall_mount"
+    },
+    {
+     "name": "aed_cabinet_top_surface",
+     "link": "aed_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "aed_cabinet_shelf_surface",
+     "link": "aed_cabinet_body",
+     "purpose": "place_surface"
+    },
+    {
+     "name": "aed_cabinet_cabinet_volume",
+     "link": "aed_cabinet_body",
+     "purpose": "container_volume"
+    },
+    {
+     "name": "aed_cabinet_door_grip",
+     "link": "aed_cabinet_door",
+     "purpose": "grasp"
+    },
+    {
+     "name": "aed_cabinet_defibrillator_grip",
+     "link": "aed_cabinet_defibrillator",
+     "purpose": "grasp"
+    }
+   ],
+   "id": "201",
+   "category": "safety-equipment",
+   "added": "2026-12-22",
+   "fingerprint": {
+    "type": "aed cabinet",
+    "joints": {
+     "prismatic": 1,
+     "revolute": 1
+    },
+    "size_m": [
+     0.404,
+     0.207,
+     0.42
+    ]
+   },
+   "variant_of": null,
+   "folder": "safety-equipment/201-aed_cabinet"
   }
  ]
 }

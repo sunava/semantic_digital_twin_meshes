@@ -48,6 +48,7 @@ RAIL = 0.040                           # square rail section under the top and n
 FOOT_RAIL_Z = 0.100                    # centre height of the side foot rails
 
 SHEET = 0.0015                         # cabinet sheet steel
+SUPPORT_T = 0.006                      # collision thickness of sheets that carry items
 GAP = 0.003                            # gap around every front
 FRONT_T = 0.020                        # drawer fronts and door thickness
 CAB_W = 0.650                          # cabinet outer width = drawer width in the reference
@@ -92,6 +93,7 @@ class Box:
     centre: tuple            # (x, y, z) in the link frame
     size: tuple              # (x, y, z) full lengths
     material: str            # key of PALETTE
+    supports: bool = False   # items rest on it: collide SUPPORT_T thick below the same top
 
 
 @dataclass
@@ -159,7 +161,7 @@ def build_body():
         boxes.append(Box((x, cy, cz), (SHEET, CAB_D, cab_h), "steel"))
     inner_w = CAB_W - 2 * SHEET
     for z in (CAB_Z1 - SHEET / 2, CAB_Z0 + SHEET / 2, DIVIDER_Z):
-        boxes.append(Box((CAB_CX, cy, z), (inner_w, CAB_D, SHEET), "steel"))
+        boxes.append(Box((CAB_CX, cy, z), (inner_w, CAB_D, SHEET), "steel", supports=z < DIVIDER_Z))
     boxes.append(Box((CAB_CX, CAB_Y1 - SHEET / 2, cz), (inner_w, SHEET, cab_h - 2 * SHEET), "steel"))
 
     frames.append(Frame("worktop_surface", (-0.2, 0, H), "place_surface"))
@@ -193,7 +195,7 @@ def build_cupboard():
     # The shelf belongs to the body: it does not move. Returned as extra body boxes.
     shelf_z = (CAB_Z0 + SHEET + DIVIDER_Z) / 2
     shelf = Box((CAB_CX, (CAB_Y0 + CAB_Y1) / 2 + 0.02, shelf_z),
-                (INNER_X1 - INNER_X0 - 0.004, CAB_D - 0.06, SHEET), "steel")
+                (INNER_X1 - INNER_X0 - 0.004, CAB_D - 0.06, SHEET), "steel", supports=True)
     body_frames = [
         Frame("cupboard_shelf_surface", (CAB_CX, (CAB_Y0 + CAB_Y1) / 2, shelf_z + SHEET / 2), "place_surface"),
         Frame("cupboard_volume", (CAB_CX, (CAB_Y0 + CAB_Y1) / 2, (CAB_Z0 + DIVIDER_Z) / 2), "container_volume"),
@@ -229,7 +231,7 @@ def build_drawers():
         boxes = [Box((0, FRONT_T / 2, front_h / 2), (FRONT_W, FRONT_T, front_h), "steel")]
         # Open-top box behind the front: bottom, two sides, back
         y0 = FRONT_T
-        boxes.append(Box((0, y0 + box_d / 2, bz + SHEET / 2), (box_w, box_d, SHEET), "steel"))
+        boxes.append(Box((0, y0 + box_d / 2, bz + SHEET / 2), (box_w, box_d, SHEET), "steel", supports=True))
         for sx in (-1, 1):
             boxes.append(Box((sx * (box_w / 2 - SHEET / 2), y0 + box_d / 2, bz + box_h / 2),
                              (SHEET, box_d, box_h), "steel"))
@@ -395,8 +397,11 @@ def write_urdf(links):
                 f'<geometry><mesh filename="assets/{name}.glb"/></geometry></visual>']
         # One collision box per part, so the cabinet and drawers stay open inside.
         for b in link.boxes:
-            out.append(f'    <collision><origin xyz="{f3(b.centre)}" rpy="0 0 0"/>'
-                       f'<geometry><box size="{f3(b.size)}"/></geometry></collision>')
+            (x, y, z), (w, d, h) = b.centre, b.size
+            if b.supports:
+                z, h = z + (h - SUPPORT_T) / 2, SUPPORT_T
+            out.append(f'    <collision><origin xyz="{f3((x, y, z))}" rpy="0 0 0"/>'
+                       f'<geometry><box size="{f3((w, d, h))}"/></geometry></collision>')
         out.append("  </link>")
     for link in links:
         j = link.joint

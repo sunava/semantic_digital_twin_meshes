@@ -33,7 +33,7 @@
       "license": "BSD-3-Clause",
       "licensedOn": "2026-12-18",
       "covers": [
-        "objects/articulated #186-#190 (each folder has its own LICENSE.txt) with their build scripts scripts/build_<slug>.py, their entries in collection.json, the Safety Equipment category entry, and their rows in the catalogue READMEs"
+        "objects/articulated #186-#201 (each folder has its own LICENSE.txt) with their build scripts scripts/build_<slug>.py, their entries in collection.json, the Safety Equipment category entry, and their rows in the catalogue READMEs"
       ]
     }
   ]

@@ -14,6 +14,8 @@ Copy this entire folder, including its notices, for an authorized reuse.
 Coordinates are metres, Z up, front toward negative Y. Origin at floor level, centre of the footprint.
 Use a unique URDF parser prefix for each instance.
 Collision uses one box per panel, rail and leg (41 boxes), so both drawers and the cupboard stay open and reachable.
+The cupboard shelf, the cabinet floor and the drawer bottoms collide as 6 mm thick boxes under the same visible 1.5 mm
+surface, so items dropped on them do not fall through in a simulator.
 Masses/inertias are approximate model parameters from box volumes and typical densities (beech 700, steel 7,850 kg/m³;
 fronts treated as hollow), not manufacturer specifications. Uprights and rails are solid boxes, so the frame mass is on the high side.
 The drawer travel, 0.75 x inner depth, matches a 500 mm three-quarter-extension slide.

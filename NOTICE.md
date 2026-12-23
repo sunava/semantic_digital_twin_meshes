@@ -11,7 +11,7 @@
 
 - `environments/aicor_medical_lab/` and `objects/laboratory/` (including the centrifuge manuals): the AICOR laboratory
   assets and the manuals of the simulated centrifuge, except the devices #174–#185 named below.
-- `objects/articulated/`: objects #151 and later, except #170–#173 and #186–#190, and the entries and rows that
+- `objects/articulated/`: objects #151 and later, except #170–#173 and #186–#201, and the entries and rows that
   describe them in `collection.json` and the catalogue READMEs.
 - The repository's top-level `README.md`, `NOTICE.md` and `rights.json`.
 
@@ -52,6 +52,39 @@ Licensed under the BSD 3-Clause License, see [LICENSE.txt](LICENSE.txt) (SPDX: `
   with their build scripts `scripts/build_<slug>.py`, their entries in `collection.json`, the
   Safety Equipment category entry, and the rows that describe them in the catalogue READMEs. Each of
   these object folders carries its own `LICENSE.txt` and names its author in its `NOTICE.md` and `README.md`.
+- Object #191 in `objects/articulated/tools-workshop/191-bench_pillar_drill/` (2026-12-22), with its build script
+  `scripts/build_bench_pillar_drill.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #192 in `objects/articulated/robot-cell-equipment/192-machine_guard_fence_door/` (2026-12-22), with its build script
+  `scripts/build_machine_guard_fence_door.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #193 in `objects/articulated/material-handling/193-counterbalance_forklift/` (2026-12-22), with its build script
+  `scripts/build_counterbalance_forklift.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #194 in `objects/articulated/robot-cell-equipment/194-vertical_cnc_machining_centre/` (2026-12-22), with its build script
+  `scripts/build_vertical_cnc_machining_centre.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #195 in `objects/articulated/safety-equipment/195-ceiling_smoke_detector/` (2026-12-22), with its build script
+  `scripts/build_ceiling_smoke_detector.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #196 in `objects/articulated/safety-equipment/196-manual_call_point/` (2026-12-22), with its build script
+  `scripts/build_manual_call_point.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #197 in `objects/articulated/safety-equipment/197-first_aid_cabinet/` (2026-12-22), with its build script
+  `scripts/build_first_aid_cabinet.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #198 in `objects/articulated/safety-equipment/198-emergency_stop_station/` (2026-12-22), with its build script
+  `scripts/build_emergency_stop_station.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #199 in `objects/articulated/safety-equipment/199-eyewash_station/` (2026-12-22), with its build script
+  `scripts/build_eyewash_station.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #200 in `objects/articulated/safety-equipment/200-fire_hose_reel_cabinet/` (2026-12-22), with its build script
+  `scripts/build_fire_hose_reel_cabinet.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
+- Object #201 in `objects/articulated/safety-equipment/201-aed_cabinet/` (2026-12-22), with its build script
+  `scripts/build_aed_cabinet.py`, its entry in `collection.json`, its row in the catalogue READMEs and its own
+  `LICENSE.txt`.
 - #189 is composed from #144 and #163, and #188's `model.blend` shows copies of #163: the parts
   taken from those objects stay with the copyright holders named in their folders.
 

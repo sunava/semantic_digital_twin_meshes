@@ -2,7 +2,7 @@
 
 Power tools and workshop machines: drills, saws, grinders, vacuums, compressors and pumps, plus welding, soldering, joining and adhesive equipment.
 
-54 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
+55 objects. Each folder holds `model.blend`, `model.urdf`, `assets/*.glb`, the model's `README.md` and `NOTICE.md`, and two renders (`renders/rest.webp` closed, `renders/open.webp` with the moving parts open).
 
 | Closed | Open | Object | Size W × D × H (cm) | Moving joints | Interaction frames |
 | --- | --- | --- | --- | --- | --- |
@@ -60,5 +60,6 @@ Power tools and workshop machines: drills, saws, grinders, vacuums, compressors 
 | <img src="./097-electrode_drying_oven/renders/rest.webp" width="160"> | <img src="./097-electrode_drying_oven/renders/open.webp" width="160"> | **[#097 Portable Electrode Oven](./097-electrode_drying_oven/)**<br>Cylindrical holding oven for welding electrodes with a hinged lid and a bail handle that swings up over the top. | 25 × 33 × 44 | 2× hinges | 3 |
 | <img src="./098-welding_positioner/renders/rest.webp" width="160"> | <img src="./098-welding_positioner/renders/open.webp" width="160"> | **[#098 Tilting Welding Positioner](./098-welding_positioner/)**<br>Benchtop positioner whose slotted turntable rotates and tilts forward on trunnions, with a speed knob on the base. | 50 × 47 × 50 | 2× hinges, 1× spins/rolls | 3 |
 | <img src="./099-arbor_press/renders/rest.webp" width="160"> | <img src="./099-arbor_press/renders/open.webp" width="160"> | **[#099 Manual Arbor Press](./099-arbor_press/)**<br>Bench press for pressing bearings and pins: pulling the lever drives the rack ram down onto an indexable anvil plate. | 26 × 30 × 83 | 2× hinges, 1× slides | 4 |
+| <img src="./191-bench_pillar_drill/renders/rest.webp" width="160"> | <img src="./191-bench_pillar_drill/renders/open.webp" width="160"> | **[#191 Bench Pillar Drill](./191-bench_pillar_drill/)**<br>Belt-driven bench drill: a three-rod feed handle lowers the quill, the T-slot table swings and cranks up the column, and a clear guard and belt cover hinge open. | 37 × 58 × 105 | 6× slides, 5× hinges, 3× spins/rolls | 15 |
 
 [← All categories](../)

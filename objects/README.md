@@ -5,7 +5,7 @@ including its meshes, documentation and notices.
 
 | Collection | Contents | Entry point |
 | --- | --- | --- |
-| [Articulated objects](articulated/README.md) | 173 furniture, appliance, workshop, storage and safety models, grouped into 14 categories | `<category>/<id>-<slug>/model.urdf` or `model.blend` |
+| [Articulated objects](articulated/README.md) | 184 furniture, appliance, workshop, storage and safety models, grouped into 14 categories | `<category>/<id>-<slug>/model.urdf` or `model.blend` |
 | [Laboratory devices](laboratory/README.md) | 17 devices and consumables: instruments, pipettes and tips, syringes, bottles and cups | `<device>/model.urdf`, for #174–#185 also `model.blend` |
 | [Fruits and vegetables](produce/README.md) | Avocado with skin, flesh and pit as separate, painted glTF parts | `<produce>/model.urdf` or `model.blend` |
 

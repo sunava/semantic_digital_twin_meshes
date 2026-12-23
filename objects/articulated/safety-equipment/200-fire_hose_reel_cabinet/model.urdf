@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<robot name="fire_hose_reel_cabinet">
+  <link name="fire_hose_reel_cabinet_body">
+    <inertial><origin xyz="0.006543 -0.072487 0.331336" rpy="0 0 0"/><mass value="13.043"/><inertia ixx="0.839502" ixy="-0.000530706" ixz="0.0291378" iyy="1.48241" iyz="-0.00544999" izz="0.795098"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_body.glb"/></geometry></visual>
+    <collision><origin xyz="-0.31925 -0.115 0.34" rpy="0 0 0"/><geometry><box size="0.0015 0.23 0.68"/></geometry></collision>
+    <collision><origin xyz="0.31925 -0.115 0.34" rpy="0 0 0"/><geometry><box size="0.0015 0.23 0.68"/></geometry></collision>
+    <collision><origin xyz="0 -0.115 0.00075" rpy="0 0 0"/><geometry><box size="0.637 0.23 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 -0.115 0.67925" rpy="0 0 0"/><geometry><box size="0.637 0.23 0.0015"/></geometry></collision>
+    <collision><origin xyz="0 -0.00075 0.34" rpy="0 0 0"/><geometry><box size="0.637 0.0015 0.677"/></geometry></collision>
+    <collision><origin xyz="-0.29575 -0.205 0.2415" rpy="0 0 0"/><geometry><box size="0.0455 0.024 0.012"/></geometry></collision>
+    <collision><origin xyz="-0.29575 -0.205 0.5385" rpy="0 0 0"/><geometry><box size="0.0455 0.024 0.012"/></geometry></collision>
+    <collision><origin xyz="0.25925 -0.12 0.15" rpy="0 1.5708 0"/><geometry><cylinder radius="0.016" length="0.1185"/></geometry></collision>
+    <collision><origin xyz="0.22 -0.14 0.15" rpy="1.5708 0 0"/><geometry><cylinder radius="0.01" length="0.02"/></geometry></collision>
+    <collision><origin xyz="0.275 -0.12 0.171" rpy="0 0 0"/><geometry><cylinder radius="0.006" length="0.02"/></geometry></collision>
+    <collision><origin xyz="0.275 -0.12 0.203" rpy="1.5708 0 0"/><geometry><cylinder radius="0.026" length="0.02"/></geometry></collision>
+    <collision><origin xyz="0 -0.15 0.0245" rpy="0 0 0"/><geometry><box size="0.016 0.05 0.046"/></geometry></collision>
+    <collision><origin xyz="0 -0.128 0.06175" rpy="0 0 0"/><geometry><box size="0.016 0.006 0.0285"/></geometry></collision>
+    <collision><origin xyz="0.14 -0.15 0.026" rpy="0 0 0"/><geometry><box size="0.016 0.05 0.049"/></geometry></collision>
+    <collision><origin xyz="0.14 -0.128 0.06325" rpy="0 0 0"/><geometry><box size="0.016 0.006 0.0255"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_door">
+    <inertial><origin xyz="-0.321344 -0.015799 0.32334" rpy="0 0 0"/><mass value="4.1224"/><inertia ixx="0.205263" ixy="-0.00011433" ixz="0.000194294" iyy="0.395684" iyz="-0.000178541" izz="0.19054"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_door.glb"/></geometry></visual>
+    <collision><origin xyz="-0.585 -0.01725 0.34" rpy="0 0 0"/><geometry><box size="0.11 0.0015 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.055 -0.01725 0.34" rpy="0 0 0"/><geometry><box size="0.11 0.0015 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.32 -0.01725 0.075" rpy="0 0 0"/><geometry><box size="0.42 0.0015 0.15"/></geometry></collision>
+    <collision><origin xyz="-0.32 -0.01725 0.65" rpy="0 0 0"/><geometry><box size="0.42 0.0015 0.06"/></geometry></collision>
+    <collision><origin xyz="-0.63925 -0.00825 0.34" rpy="0 0 0"/><geometry><box size="0.0015 0.0165 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.00075 -0.00825 0.34" rpy="0 0 0"/><geometry><box size="0.0015 0.0165 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.32 -0.00825 0.00075" rpy="0 0 0"/><geometry><box size="0.637 0.0165 0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.32 -0.00825 0.67925" rpy="0 0 0"/><geometry><box size="0.637 0.0165 0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.32 -0.015 0.385" rpy="0 0 0"/><geometry><box size="0.444 0.003 0.494"/></geometry></collision>
+    <collision><origin xyz="-0.585 -0.02 0.43" rpy="1.5708 0 0"/><geometry><cylinder radius="0.018" length="0.004"/></geometry></collision>
+    <collision><origin xyz="-0.585 -0.044 0.34" rpy="0 0 0"/><geometry><cylinder radius="0.006" length="0.104"/></geometry></collision>
+    <collision><origin xyz="-0.585 -0.031 0.3" rpy="1.5708 0 0"/><geometry><cylinder radius="0.005" length="0.026"/></geometry></collision>
+    <collision><origin xyz="-0.585 -0.031 0.38" rpy="1.5708 0 0"/><geometry><cylinder radius="0.005" length="0.026"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_latch">
+    <inertial><origin xyz="0 -0.010715 0" rpy="0 0 0"/><mass value="0.012345"/><inertia ixx="1.69416e-06" ixy="0" ixz="0" iyy="1.46661e-06" iyz="1.14929e-14" izz="9.59158e-07"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_latch.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.005 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.014" length="0.01"/></geometry></collision>
+    <collision><origin xyz="0 -0.017 0" rpy="0 0 0"/><geometry><box size="0.01 0.014 0.04"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_swing_arm">
+    <inertial><origin xyz="0.091247 0.121064 0" rpy="0 0 0"/><mass value="3.4004"/><inertia ixx="0.0255326" ixy="-0.0180568" ixz="0" iyy="0.0481141" iyz="5.42731e-13" izz="0.0614885"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_swing_arm.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><cylinder radius="0.01" length="0.284"/></geometry></collision>
+    <collision><origin xyz="0 0.0965 0" rpy="0 0 0"/><geometry><box size="0.008 0.177 0.08"/></geometry></collision>
+    <collision><origin xyz="0.1605 0.181 0" rpy="0 0 0"/><geometry><box size="0.329 0.008 0.08"/></geometry></collision>
+    <collision><origin xyz="0.285 0.169 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.02" length="0.016"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_reel">
+    <inertial><origin xyz="0 -0.00086 0.000115" rpy="0 0 0"/><mass value="17.727"/><inertia ixx="0.292958" ixy="-2.10639e-12" ixz="1.12308e-12" iyy="0.449154" iyz="0.000176158" izz="0.292539"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_reel.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.075 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.25" length="0.003"/></geometry></collision>
+    <collision><origin xyz="0 0.075 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.25" length="0.003"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.195" length="0.147"/></geometry></collision>
+    <collision><origin xyz="0 -0.081 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.05" length="0.009"/></geometry></collision>
+    <collision><origin xyz="0 -0.087 0.205" rpy="1.5708 0 0"/><geometry><cylinder radius="0.012" length="0.021"/></geometry></collision>
+    <collision><origin xyz="0 -0.0658 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 -0.0518 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 -0.0364 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 -0.0224 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 -0.007 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 0.007 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 0.0224 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 0.0364 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 0.0518 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+    <collision><origin xyz="0 0.0658 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.215" length="0.014"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_valve_lever">
+    <inertial><origin xyz="0 -0.004637 -0.02866" rpy="0 0 0"/><mass value="0.014244"/><inertia ixx="1.31058e-05" ixy="0" ixz="0" iyy="1.34947e-05" iyz="-1.48238e-07" izz="5.05075e-07"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_valve_lever.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.004 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.014" length="0.008"/></geometry></collision>
+    <collision><origin xyz="0 -0.005 -0.045" rpy="0 0 0"/><geometry><box size="0.016 0.006 0.09"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_nozzle">
+    <inertial><origin xyz="-0.043251 0 0" rpy="0 0 0"/><mass value="0.15519"/><inertia ixx="1.89072e-05" ixy="0" ixz="1.7116e-12" iyy="0.000537204" iyz="0" izz="0.000537204"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_nozzle.glb"/></geometry></visual>
+    <collision><origin xyz="-0.115 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0165" length="0.03"/></geometry></collision>
+    <collision><origin xyz="-0.06 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.017" length="0.08"/></geometry></collision>
+    <collision><origin xyz="-0.0105 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.015" length="0.019"/></geometry></collision>
+    <collision><origin xyz="0.065 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.014" length="0.039"/></geometry></collision>
+  </link>
+  <link name="fire_hose_reel_cabinet_nozzle_collar">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="0.057436"/><inertia ixx="1.13882e-05" ixy="0" ixz="1.62803e-13" iyy="1.48194e-05" iyz="6.63178e-15" izz="1.48194e-05"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/fire_hose_reel_cabinet_nozzle_collar.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.019" length="0.044"/></geometry></collision>
+    <collision><origin xyz="0 0.0195 0" rpy="0 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 0.013789 0.013789" rpy="0.785398 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 0 0.0195" rpy="1.5708 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 -0.013789 0.013789" rpy="2.35619 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 -0.0195 0" rpy="3.14159 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 -0.013789 -0.013789" rpy="3.92699 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.0195" rpy="4.71239 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+    <collision><origin xyz="0 0.013789 -0.013789" rpy="5.49779 0 0"/><geometry><box size="0.04 0.003 0.005"/></geometry></collision>
+  </link>
+  <joint name="fire_hose_reel_cabinet_door_joint" type="revolute">
+    <parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_door"/>
+    <origin xyz="0.32 -0.232 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="1.92" effort="20" velocity="1"/>
+  </joint>
+  <joint name="fire_hose_reel_cabinet_latch_joint" type="revolute">
+    <parent link="fire_hose_reel_cabinet_door"/><child link="fire_hose_reel_cabinet_latch"/>
+    <origin xyz="-0.585 -0.022 0.43" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="1.57" effort="5" velocity="1"/>
+  </joint>
+  <joint name="fire_hose_reel_cabinet_swing_arm_joint" type="revolute">
+    <parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_swing_arm"/>
+    <origin xyz="-0.285 -0.205 0.39" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="1.57" effort="100" velocity="1"/>
+  </joint>
+  <joint name="fire_hose_reel_cabinet_reel_joint" type="continuous">
+    <parent link="fire_hose_reel_cabinet_swing_arm"/><child link="fire_hose_reel_cabinet_reel"/>
+    <origin xyz="0.285 0.083 0" rpy="0 0 0"/><axis xyz="0 1 0"/>
+  </joint>
+  <joint name="fire_hose_reel_cabinet_valve_lever_joint" type="revolute">
+    <parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_valve_lever"/>
+    <origin xyz="0.22 -0.15 0.15" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="1.57" effort="20" velocity="1"/>
+  </joint>
+  <joint name="fire_hose_reel_cabinet_nozzle_joint" type="prismatic">
+    <parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_nozzle"/>
+    <origin xyz="0.08 -0.15 0.065" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.15" effort="20" velocity="1"/>
+  </joint>
+  <joint name="fire_hose_reel_cabinet_nozzle_collar_joint" type="revolute">
+    <parent link="fire_hose_reel_cabinet_nozzle"/><child link="fire_hose_reel_cabinet_nozzle_collar"/>
+    <origin xyz="0.0225 0 0" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.57" effort="5" velocity="1"/>
+  </joint>
+  <link name="fire_hose_reel_cabinet_wall_anchor"/>
+  <joint name="fire_hose_reel_cabinet_wall_anchor_joint" type="fixed"><parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_wall_anchor"/><origin xyz="0 0 0.64" rpy="0 0 0"/></joint>
+  <link name="fire_hose_reel_cabinet_water_inlet"/>
+  <joint name="fire_hose_reel_cabinet_water_inlet_joint" type="fixed"><parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_water_inlet"/><origin xyz="0.32 -0.12 0.15" rpy="0 0 0"/></joint>
+  <link name="fire_hose_reel_cabinet_cabinet_volume"/>
+  <joint name="fire_hose_reel_cabinet_cabinet_volume_joint" type="fixed"><parent link="fire_hose_reel_cabinet_body"/><child link="fire_hose_reel_cabinet_cabinet_volume"/><origin xyz="0 -0.115 0.34" rpy="0 0 0"/></joint>
+  <link name="fire_hose_reel_cabinet_door_grip"/>
+  <joint name="fire_hose_reel_cabinet_door_grip_joint" type="fixed"><parent link="fire_hose_reel_cabinet_door"/><child link="fire_hose_reel_cabinet_door_grip"/><origin xyz="-0.585 -0.044 0.34" rpy="0 1.5708 0"/></joint>
+  <link name="fire_hose_reel_cabinet_latch_control"/>
+  <joint name="fire_hose_reel_cabinet_latch_control_joint" type="fixed"><parent link="fire_hose_reel_cabinet_latch"/><child link="fire_hose_reel_cabinet_latch_control"/><origin xyz="0 -0.017 0" rpy="0 1.5708 0"/></joint>
+  <link name="fire_hose_reel_cabinet_reel_grip"/>
+  <joint name="fire_hose_reel_cabinet_reel_grip_joint" type="fixed"><parent link="fire_hose_reel_cabinet_reel"/><child link="fire_hose_reel_cabinet_reel_grip"/><origin xyz="0 -0.089 0.205" rpy="0 0 0"/></joint>
+  <link name="fire_hose_reel_cabinet_valve_lever_control"/>
+  <joint name="fire_hose_reel_cabinet_valve_lever_control_joint" type="fixed"><parent link="fire_hose_reel_cabinet_valve_lever"/><child link="fire_hose_reel_cabinet_valve_lever_control"/><origin xyz="0 -0.005 -0.07" rpy="0 1.5708 0"/></joint>
+  <link name="fire_hose_reel_cabinet_nozzle_grip"/>
+  <joint name="fire_hose_reel_cabinet_nozzle_grip_joint" type="fixed"><parent link="fire_hose_reel_cabinet_nozzle"/><child link="fire_hose_reel_cabinet_nozzle_grip"/><origin xyz="-0.06 0 0" rpy="0 0 0"/></joint>
+  <link name="fire_hose_reel_cabinet_nozzle_outlet"/>
+  <joint name="fire_hose_reel_cabinet_nozzle_outlet_joint" type="fixed"><parent link="fire_hose_reel_cabinet_nozzle"/><child link="fire_hose_reel_cabinet_nozzle_outlet"/><origin xyz="0.0845 0 0" rpy="0 1.5708 0"/></joint>
+  <link name="fire_hose_reel_cabinet_nozzle_collar_control"/>
+  <joint name="fire_hose_reel_cabinet_nozzle_collar_control_joint" type="fixed"><parent link="fire_hose_reel_cabinet_nozzle_collar"/><child link="fire_hose_reel_cabinet_nozzle_collar_control"/><origin xyz="0 0 0" rpy="0 0 0"/></joint>
+</robot>

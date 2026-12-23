@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<robot name="aed_cabinet">
+  <link name="aed_cabinet_body">
+    <inertial><origin xyz="0.00092 -0.052348 0.194493" rpy="0 0 0"/><mass value="5.9331"/><inertia ixx="0.152652" ixy="0.000538563" ixz="-5.31183e-05" iyy="0.256179" iyz="-0.00276496" izz="0.135608"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/aed_cabinet_body.glb"/></geometry></visual>
+    <collision><origin xyz="-0.19925 -0.08 0.21" rpy="0 0 0"/><geometry><box size="0.0015 0.16 0.42"/></geometry></collision>
+    <collision><origin xyz="0.19925 -0.08 0.21" rpy="0 0 0"/><geometry><box size="0.0015 0.16 0.42"/></geometry></collision>
+    <collision><origin xyz="0 -0.08 -0.0015" rpy="0 0 0"/><geometry><box size="0.397 0.16 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.08 0.417" rpy="0 0 0"/><geometry><box size="0.397 0.16 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.00075 0.21" rpy="0 0 0"/><geometry><box size="0.397 0.0015 0.417"/></geometry></collision>
+    <collision><origin xyz="0 -0.07075 0.057" rpy="0 0 0"/><geometry><box size="0.397 0.1385 0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.02575 0.39925" rpy="0 0 0"/><geometry><box size="0.1 0.0485 0.0385"/></geometry></collision>
+    <collision><origin xyz="0.18925 -0.1525 0.205" rpy="0 0 0"/><geometry><box size="0.0185 0.015 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.119 -0.0775 0.0675" rpy="0 0 0"/><geometry><box size="0.004 0.115 0.015"/></geometry></collision>
+    <collision><origin xyz="0.119 -0.0775 0.0675" rpy="0 0 0"/><geometry><box size="0.004 0.115 0.015"/></geometry></collision>
+  </link>
+  <link name="aed_cabinet_door">
+    <inertial><origin xyz="0.201123 -0.015352 0.214152" rpy="0 0 0"/><mass value="1.7451"/><inertia ixx="0.0354304" ixy="4.39083e-05" ixz="2.77347e-05" iyy="0.0669684" iyz="2.0437e-05" izz="0.0316056"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/aed_cabinet_door.glb"/></geometry></visual>
+    <collision><origin xyz="0.0275 -0.01725 0.21" rpy="0 0 0"/><geometry><box size="0.055 0.0015 0.42"/></geometry></collision>
+    <collision><origin xyz="0.3725 -0.01725 0.21" rpy="0 0 0"/><geometry><box size="0.055 0.0015 0.42"/></geometry></collision>
+    <collision><origin xyz="0.2 -0.01725 0.035" rpy="0 0 0"/><geometry><box size="0.29 0.0015 0.07"/></geometry></collision>
+    <collision><origin xyz="0.2 -0.01725 0.3725" rpy="0 0 0"/><geometry><box size="0.29 0.0015 0.095"/></geometry></collision>
+    <collision><origin xyz="0.00075 -0.00825 0.21" rpy="0 0 0"/><geometry><box size="0.0015 0.0165 0.42"/></geometry></collision>
+    <collision><origin xyz="0.39925 -0.00825 0.21" rpy="0 0 0"/><geometry><box size="0.0015 0.0165 0.42"/></geometry></collision>
+    <collision><origin xyz="0.2 -0.00825 0.00075" rpy="0 0 0"/><geometry><box size="0.397 0.0165 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.2 -0.00825 0.41925" rpy="0 0 0"/><geometry><box size="0.397 0.0165 0.0015"/></geometry></collision>
+    <collision><origin xyz="0.2 -0.015 0.1975" rpy="0 0 0"/><geometry><box size="0.31 0.003 0.275"/></geometry></collision>
+    <collision><origin xyz="0.372 -0.04 0.2" rpy="0 0 0"/><geometry><cylinder radius="0.005" length="0.11"/></geometry></collision>
+    <collision><origin xyz="0.372 -0.029 0.155" rpy="1.5708 0 0"/><geometry><cylinder radius="0.004" length="0.022"/></geometry></collision>
+    <collision><origin xyz="0.372 -0.029 0.245" rpy="1.5708 0 0"/><geometry><cylinder radius="0.004" length="0.022"/></geometry></collision>
+  </link>
+  <link name="aed_cabinet_defibrillator">
+    <inertial><origin xyz="0 -0.001497 0.108829" rpy="0 0 0"/><mass value="2.1801"/><inertia ixx="0.0100465" ixy="-3.99864e-15" ixz="1.4279e-12" iyy="0.017997" iyz="-1.1488e-05" izz="0.010695"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/aed_cabinet_defibrillator.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.10525" rpy="0 0 0"/><geometry><box size="0.23 0.085 0.2095"/></geometry></collision>
+    <collision><origin xyz="0 -0.0435 0.105" rpy="0 0 0"/><geometry><box size="0.184 0.002 0.16"/></geometry></collision>
+    <collision><origin xyz="0 0 0.245" rpy="0 1.5708 0"/><geometry><cylinder radius="0.01" length="0.13"/></geometry></collision>
+    <collision><origin xyz="-0.055 0 0.2275" rpy="0 0 0"/><geometry><cylinder radius="0.008" length="0.035"/></geometry></collision>
+    <collision><origin xyz="0.055 0 0.2275" rpy="0 0 0"/><geometry><cylinder radius="0.008" length="0.035"/></geometry></collision>
+  </link>
+  <joint name="aed_cabinet_door_joint" type="revolute">
+    <parent link="aed_cabinet_body"/><child link="aed_cabinet_door"/>
+    <origin xyz="-0.2 -0.162 0" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="1.92" effort="20" velocity="1"/>
+  </joint>
+  <joint name="aed_cabinet_defibrillator_joint" type="prismatic">
+    <parent link="aed_cabinet_body"/><child link="aed_cabinet_defibrillator"/>
+    <origin xyz="0 -0.08 0.06" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.2" effort="50" velocity="1"/>
+  </joint>
+  <link name="aed_cabinet_wall_anchor"/>
+  <joint name="aed_cabinet_wall_anchor_joint" type="fixed"><parent link="aed_cabinet_body"/><child link="aed_cabinet_wall_anchor"/><origin xyz="0 0 0.36" rpy="0 0 0"/></joint>
+  <link name="aed_cabinet_top_surface"/>
+  <joint name="aed_cabinet_top_surface_joint" type="fixed"><parent link="aed_cabinet_body"/><child link="aed_cabinet_top_surface"/><origin xyz="0 -0.08 0.42" rpy="0 0 0"/></joint>
+  <link name="aed_cabinet_shelf_surface"/>
+  <joint name="aed_cabinet_shelf_surface_joint" type="fixed"><parent link="aed_cabinet_body"/><child link="aed_cabinet_shelf_surface"/><origin xyz="0 -0.08 0.06" rpy="0 0 0"/></joint>
+  <link name="aed_cabinet_cabinet_volume"/>
+  <joint name="aed_cabinet_cabinet_volume_joint" type="fixed"><parent link="aed_cabinet_body"/><child link="aed_cabinet_cabinet_volume"/><origin xyz="0 -0.08 0.24" rpy="0 0 0"/></joint>
+  <link name="aed_cabinet_door_grip"/>
+  <joint name="aed_cabinet_door_grip_joint" type="fixed"><parent link="aed_cabinet_door"/><child link="aed_cabinet_door_grip"/><origin xyz="0.372 -0.04 0.2" rpy="0 1.5708 0"/></joint>
+  <link name="aed_cabinet_defibrillator_grip"/>
+  <joint name="aed_cabinet_defibrillator_grip_joint" type="fixed"><parent link="aed_cabinet_defibrillator"/><child link="aed_cabinet_defibrillator_grip"/><origin xyz="0 0 0.245" rpy="0 0 0"/></joint>
+</robot>

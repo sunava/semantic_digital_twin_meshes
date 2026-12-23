@@ -1,0 +1,54 @@
+{
+ "generator": "scripts/annotate_semantics.py",
+ "urdf": "model.urdf",
+ "object": {
+  "id": "196",
+  "name": "Manual Fire Alarm Call Point",
+  "type": "manual call point",
+  "category": "safety-equipment",
+  "category_title": "Safety Equipment",
+  "group": "Other"
+ },
+ "annotation_classes": {
+  "Door": "semantic_digital_twin.semantic_annotations.semantic_annotations.Door",
+  "Handle": "semantic_digital_twin.semantic_annotations.semantic_annotations.Handle",
+  "NaturalLanguageDescription": "semantic_digital_twin.semantic_annotations.natural_language.NaturalLanguageDescription",
+  "NaturalLanguageWithTypeDescription": "semantic_digital_twin.semantic_annotations.natural_language.NaturalLanguageWithTypeDescription"
+ },
+ "annotations": [
+  {
+   "link": "manual_call_point_body",
+   "annotation": "NaturalLanguageWithTypeDescription",
+   "description": "Manual Fire Alarm Call Point",
+   "type_description": "manual call point",
+   "attached_to": null,
+   "part_of": null
+  },
+  {
+   "link": "manual_call_point_press_element",
+   "annotation": "NaturalLanguageDescription",
+   "description": "press element",
+   "attached_to": "manual_call_point_body",
+   "part_of": null
+  },
+  {
+   "link": "manual_call_point_cover",
+   "annotation": "Door",
+   "attached_to": "manual_call_point_body",
+   "part_of": null
+  },
+  {
+   "link": "manual_call_point_reset_key",
+   "annotation": "NaturalLanguageDescription",
+   "description": "reset key",
+   "attached_to": "manual_call_point_body",
+   "part_of": null
+  },
+  {
+   "link": "manual_call_point_cover_grip",
+   "annotation": "Handle",
+   "attached_to": "manual_call_point_cover",
+   "part_of": "manual_call_point_cover"
+  }
+ ]
+}

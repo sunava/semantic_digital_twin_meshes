@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot name="co2_fire_extinguisher_5kg">
   <link name="co2_fire_extinguisher_5kg_body">
-    <inertial><origin xyz="-0.000582 -0.000523 0.31419" rpy="0 0 0"/><mass value="14.907"/><inertia ixx="0.546585" ixy="0.000005" ixz="0.002142" iyy="0.546740" iyz="0.001868" izz="0.033431"/></inertial>
+    <inertial><origin xyz="-0.000582 -0.000523 0.31419" rpy="0 0 0"/><mass value="14.907"/><inertia ixx="0.546585" ixy="4.53988e-06" ixz="0.00214233" iyy="0.54674" iyz="0.00186789" izz="0.0334312"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_body.glb"/></geometry></visual>
     <collision><origin xyz="0 0 0.015" rpy="0 0 0"/><geometry><cylinder radius="0.072" length="0.03"/></geometry></collision>
     <collision><origin xyz="0 0 0.265" rpy="0 0 0"/><geometry><cylinder radius="0.07" length="0.51"/></geometry></collision>
@@ -17,18 +17,18 @@
     <collision><origin xyz="0 0.0475 0.59" rpy="0 0 0"/><geometry><box size="0.02 0.055 0.008"/></geometry></collision>
   </link>
   <link name="co2_fire_extinguisher_5kg_squeeze_lever">
-    <inertial><origin xyz="0 -0.070246 0.017937" rpy="0 0 0"/><mass value="0.205"/><inertia ixx="0.000360" ixy="0.000000" ixz="0.000000" iyy="0.000038" iyz="0.000086" izz="0.000352"/></inertial>
+    <inertial><origin xyz="0 -0.070246 0.017937" rpy="0 0 0"/><mass value="0.20488"/><inertia ixx="0.00035959" ixy="0" ixz="0" iyy="3.79158e-05" iyz="8.59037e-05" izz="0.000352407"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_squeeze_lever.glb"/></geometry></visual>
     <collision><origin xyz="0 -0.070246 0.017937" rpy="-0.25 0 0"/><geometry><box size="0.03 0.145 0.006"/></geometry></collision>
   </link>
   <link name="co2_fire_extinguisher_5kg_safety_pin">
-    <inertial><origin xyz="-0.004348 0 0" rpy="0 0 0"/><mass value="0.007"/><inertia ixx="0.000000" ixy="0.000000" ixz="0.000000" iyy="0.000002" iyz="0.000000" izz="0.000002"/></inertial>
+    <inertial><origin xyz="-0.004348 0 0" rpy="0 0 0"/><mass value="0.0074489"/><inertia ixx="8.82748e-08" ixy="0" ixz="2.58161e-14" iyy="2.01859e-06" iyz="2.87918e-15" izz="1.95272e-06"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_safety_pin.glb"/></geometry></visual>
     <collision><origin xyz="-0.012 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.0025" length="0.036"/></geometry></collision>
     <collision><origin xyz="0.018 0 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.012" length="0.004"/></geometry></collision>
   </link>
   <link name="co2_fire_extinguisher_5kg_horn">
-    <inertial><origin xyz="0 0 -0.140853" rpy="0 0 0"/><mass value="0.414"/><inertia ixx="0.006211" ixy="0.000000" ixz="0.000000" iyy="0.006213" iyz="0.000000" izz="0.000121"/></inertial>
+    <inertial><origin xyz="0 0 -0.140853" rpy="0 0 0"/><mass value="0.41366"/><inertia ixx="0.00621142" ixy="0" ixz="6.67082e-14" iyy="0.00621295" iyz="0" izz="0.000121451"/></inertial>
     <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/co2_fire_extinguisher_5kg_horn.glb"/></geometry></visual>
     <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.013" length="0.026"/></geometry></collision>
     <collision><origin xyz="0 0 -0.0375" rpy="0 0 0"/><geometry><cylinder radius="0.008" length="0.065"/></geometry></collision>

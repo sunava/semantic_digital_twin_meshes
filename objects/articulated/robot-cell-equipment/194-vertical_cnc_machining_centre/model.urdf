@@ -1,0 +1,362 @@
+<?xml version="1.0"?>
+<robot name="vertical_cnc_machining_centre">
+  <link name="vertical_cnc_machining_centre_body">
+    <inertial><origin xyz="-0.002019 0.178814 0.928213" rpy="0 0 0"/><mass value="3059.971"/><inertia ixx="2056.708984" ixy="6.173039" ixz="4.185365" iyy="1907.072510" iyz="-349.636871" izz="1103.898071"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.35 0.11" rpy="0 0 0"/><geometry><box size="2.4 1.16 0.04"/></geometry></collision>
+    <collision><origin xyz="-1.1 -0.83 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="-1.1 0.15 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="0 -0.83 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="0 0.15 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="1.1 -0.83 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="1.1 0.15 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="-0.28 0.69 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="0.28 0.69 0.045" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.09"/></geometry></collision>
+    <collision><origin xyz="-0.8 -0.915 0.465" rpy="0 0 0"/><geometry><box size="0.8 0.03 0.67"/></geometry></collision>
+    <collision><origin xyz="0.8 -0.915 0.465" rpy="0 0 0"/><geometry><box size="0.8 0.03 0.67"/></geometry></collision>
+    <collision><origin xyz="0 -0.915 0.145" rpy="0 0 0"/><geometry><box size="0.8 0.03 0.03"/></geometry></collision>
+    <collision><origin xyz="0 -0.915 0.62" rpy="0 0 0"/><geometry><box size="0.8 0.03 0.36"/></geometry></collision>
+    <collision><origin xyz="-0.8825 -0.915 1.35" rpy="0 0 0"/><geometry><box size="0.635 0.03 1.1"/></geometry></collision>
+    <collision><origin xyz="0.8825 -0.915 1.35" rpy="0 0 0"/><geometry><box size="0.635 0.03 1.1"/></geometry></collision>
+    <collision><origin xyz="0 -0.915 0.82" rpy="0 0 0"/><geometry><box size="1.13 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="0 -0.915 1.85" rpy="0 0 0"/><geometry><box size="1.13 0.03 0.1"/></geometry></collision>
+    <collision><origin xyz="-1.185 -0.8 1.015" rpy="0 0 0"/><geometry><box size="0.03 0.2 1.77"/></geometry></collision>
+    <collision><origin xyz="-1.185 0.05 1.015" rpy="0 0 0"/><geometry><box size="0.03 0.3 1.77"/></geometry></collision>
+    <collision><origin xyz="-1.185 -0.4 0.54" rpy="0 0 0"/><geometry><box size="0.03 0.6 0.82"/></geometry></collision>
+    <collision><origin xyz="-1.185 -0.4 1.75" rpy="0 0 0"/><geometry><box size="0.03 0.6 0.3"/></geometry></collision>
+    <collision><origin xyz="-1.185 -0.4 1.275" rpy="0 0 0"/><geometry><box size="0.008 0.6 0.65"/></geometry></collision>
+    <collision><origin xyz="-0.76 0.215 1.015" rpy="0 0 0"/><geometry><box size="0.88 0.03 1.77"/></geometry></collision>
+    <collision><origin xyz="1.185 -0.8 1.015" rpy="0 0 0"/><geometry><box size="0.03 0.2 1.77"/></geometry></collision>
+    <collision><origin xyz="1.185 0.05 1.015" rpy="0 0 0"/><geometry><box size="0.03 0.3 1.77"/></geometry></collision>
+    <collision><origin xyz="1.185 -0.4 0.54" rpy="0 0 0"/><geometry><box size="0.03 0.6 0.82"/></geometry></collision>
+    <collision><origin xyz="1.185 -0.4 1.75" rpy="0 0 0"/><geometry><box size="0.03 0.6 0.3"/></geometry></collision>
+    <collision><origin xyz="1.185 -0.4 1.275" rpy="0 0 0"/><geometry><box size="0.008 0.6 0.65"/></geometry></collision>
+    <collision><origin xyz="0.76 0.215 1.015" rpy="0 0 0"/><geometry><box size="0.88 0.03 1.77"/></geometry></collision>
+    <collision><origin xyz="-0.995 -0.35 1.885" rpy="0 0 0"/><geometry><box size="0.35 1.1 0.03"/></geometry></collision>
+    <collision><origin xyz="0.735 -0.35 1.885" rpy="0 0 0"/><geometry><box size="0.87 1.1 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.26 -0.77 1.885" rpy="0 0 0"/><geometry><box size="1.12 0.26 0.03"/></geometry></collision>
+    <collision><origin xyz="0 -0.95 0.81" rpy="0 0 0"/><geometry><box size="2.36 0.04 0.016"/></geometry></collision>
+    <collision><origin xyz="0 -0.95 1.822" rpy="0 0 0"/><geometry><box size="2.36 0.04 0.016"/></geometry></collision>
+    <collision><origin xyz="1.05 -0.7 1.96" rpy="0 0 0"/><geometry><cylinder radius="0.015" length="0.12"/></geometry></collision>
+    <collision><origin xyz="1.05 -0.7 2.06" rpy="0 0 0"/><geometry><cylinder radius="0.032" length="0.08"/></geometry></collision>
+    <collision><origin xyz="1.05 -0.7 2.14" rpy="0 0 0"/><geometry><cylinder radius="0.032" length="0.08"/></geometry></collision>
+    <collision><origin xyz="1.05 -0.7 2.19" rpy="0 0 0"/><geometry><cylinder radius="0.034" length="0.02"/></geometry></collision>
+    <collision><origin xyz="1.1 -0.955 1.9225" rpy="0 0 0"/><geometry><box size="0.12 0.17 0.045"/></geometry></collision>
+    <collision><origin xyz="0 -0.23 0.56" rpy="0 0 0"/><geometry><box size="0.9 0.86 0.16"/></geometry></collision>
+    <collision><origin xyz="0 -0.04 0.305" rpy="0 0 0"/><geometry><box size="0.9 0.48 0.35"/></geometry></collision>
+    <collision><origin xyz="0 0.505 0.11" rpy="0 0 0"/><geometry><box size="0.8 0.55 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.5 1.29" rpy="0 0 0"/><geometry><box size="0.64 0.5 2.32"/></geometry></collision>
+    <collision><origin xyz="0 0.2275 1.27" rpy="0 0 0"/><geometry><box size="0.638 0.045 1.26"/></geometry></collision>
+    <collision><origin xyz="-0.25 -0.235 0.665" rpy="0 0 0"/><geometry><box size="0.05 0.81 0.05"/></geometry></collision>
+    <collision><origin xyz="-0.14 0.2075 1.74" rpy="0 0 0"/><geometry><box size="0.044 0.085 1.38"/></geometry></collision>
+    <collision><origin xyz="-0.81 -0.35 0.64" rpy="0 0.218669 0"/><geometry><box size="0.737564 1.08 0.004"/></geometry></collision>
+    <collision><origin xyz="0.25 -0.235 0.665" rpy="0 0 0"/><geometry><box size="0.05 0.81 0.05"/></geometry></collision>
+    <collision><origin xyz="0.14 0.2075 1.74" rpy="0 0 0"/><geometry><box size="0.044 0.085 1.38"/></geometry></collision>
+    <collision><origin xyz="0.81 -0.35 0.64" rpy="0 -0.218669 0"/><geometry><box size="0.737564 1.08 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.27 -0.25 1.72" rpy="0 0 0"/><geometry><cylinder radius="0.03" length="0.46"/></geometry></collision>
+    <collision><origin xyz="-0.27 -0.03 2" rpy="0 0 0"/><geometry><box size="0.1 0.56 0.1"/></geometry></collision>
+    <collision><origin xyz="-0.75 0.025 2" rpy="0 0 0"/><geometry><box size="0.06 0.65 0.08"/></geometry></collision>
+    <collision><origin xyz="-0.55 0.32 2" rpy="0 0 0"/><geometry><box size="0.46 0.06 0.08"/></geometry></collision>
+    <collision><origin xyz="0 0.782 1.15" rpy="0 0 0"/><geometry><box size="0.9 0.004 1.5"/></geometry></collision>
+    <collision><origin xyz="0 0.965 0.402" rpy="0 0 0"/><geometry><box size="0.9 0.37 0.004"/></geometry></collision>
+    <collision><origin xyz="0 0.965 1.898" rpy="0 0 0"/><geometry><box size="0.9 0.37 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.448 0.965 1.15" rpy="0 0 0"/><geometry><box size="0.004 0.37 1.5"/></geometry></collision>
+    <collision><origin xyz="0.448 0.965 1.15" rpy="0 0 0"/><geometry><box size="0.004 0.37 1.5"/></geometry></collision>
+    <collision><origin xyz="0 0.812 1.15" rpy="0 0 0"/><geometry><box size="0.82 0.004 1.38"/></geometry></collision>
+    <collision><origin xyz="0 0.765 1.15" rpy="0 0 0"/><geometry><box size="0.56 0.03 1.1"/></geometry></collision>
+    <collision><origin xyz="-0.27 0.897 0.71" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="0 0.897 0.71" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="0.27 0.897 0.71" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="-0.27 0.897 1.1" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="0 0.897 1.1" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="-0.27 0.897 1.49" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="0 0.897 1.49" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+    <collision><origin xyz="0.27 0.897 1.49" rpy="0 0 0"/><geometry><box size="0.18 0.166 0.3"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_saddle">
+    <inertial><origin xyz="0 0 0.039336" rpy="0 0 0"/><mass value="59.783"/><inertia ixx="0.775978" ixy="0.000000" ixz="0.000000" iyy="2.336737" iyz="-0.000000" izz="3.046508"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_saddle.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.0325" rpy="0 0 0"/><geometry><box size="0.68 0.38 0.065"/></geometry></collision>
+    <collision><origin xyz="0 -0.12 0.076" rpy="0 0 0"/><geometry><box size="0.68 0.04 0.022"/></geometry></collision>
+    <collision><origin xyz="0 0.12 0.076" rpy="0 0 0"/><geometry><box size="0.68 0.04 0.022"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_table">
+    <inertial><origin xyz="0 0 0.041102" rpy="0 0 0"/><mass value="177.876"/><inertia ixx="2.502812" ixy="0.000000" ixz="0.000000" iyy="14.927872" iyz="0.000000" izz="17.220856"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_table.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.1665 0.077" rpy="0 0 0"/><geometry><box size="1 0.067 0.016"/></geometry></collision>
+    <collision><origin xyz="0 -0.0625 0.077" rpy="0 0 0"/><geometry><box size="1 0.109 0.016"/></geometry></collision>
+    <collision><origin xyz="0 0.0625 0.077" rpy="0 0 0"/><geometry><box size="1 0.109 0.016"/></geometry></collision>
+    <collision><origin xyz="0 0.1665 0.077" rpy="0 0 0"/><geometry><box size="1 0.067 0.016"/></geometry></collision>
+    <collision><origin xyz="0 -0.16925 0.0635" rpy="0 0 0"/><geometry><box size="1 0.0615 0.011"/></geometry></collision>
+    <collision><origin xyz="0 -0.0625 0.0635" rpy="0 0 0"/><geometry><box size="1 0.098 0.011"/></geometry></collision>
+    <collision><origin xyz="0 0.0625 0.0635" rpy="0 0 0"/><geometry><box size="1 0.098 0.011"/></geometry></collision>
+    <collision><origin xyz="0 0.16925 0.0635" rpy="0 0 0"/><geometry><box size="1 0.0615 0.011"/></geometry></collision>
+    <collision><origin xyz="0 0 0.029" rpy="0 0 0"/><geometry><box size="1 0.4 0.058"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_spindle_head">
+    <inertial><origin xyz="0.000495 0.094101 0.583419" rpy="0 0 0"/><mass value="458.075"/><inertia ixx="56.335907" ixy="0.021342" ixz="-0.096749" iyy="49.716553" iyz="4.457917" izz="16.720066"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_spindle_head.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.1175 0.48" rpy="0 0 0"/><geometry><box size="0.32 0.595 0.72"/></geometry></collision>
+    <collision><origin xyz="-0.18 0.1175 0.48" rpy="0 0 0"/><geometry><box size="0.04 0.515 0.72"/></geometry></collision>
+    <collision><origin xyz="0.18 0.1175 0.48" rpy="0 0 0"/><geometry><box size="0.04 0.515 0.72"/></geometry></collision>
+    <collision><origin xyz="0 0 0.1" rpy="0 0 0"/><geometry><cylinder radius="0.095" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0 0 1.05" rpy="0 0 0"/><geometry><cylinder radius="0.12" length="0.42"/></geometry></collision>
+    <collision><origin xyz="0 0 1.28" rpy="0 0 0"/><geometry><cylinder radius="0.128" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.15 0 1.01" rpy="0 0 0"/><geometry><box size="0.06 0.12 0.14"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_spindle">
+    <inertial><origin xyz="0 0 0.040811" rpy="0 0 0"/><mass value="6.955"/><inertia ixx="0.009734" ixy="0.000000" ixz="0.000000" iyy="0.009794" iyz="0.000000" izz="0.012392"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_spindle.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.042" rpy="0 0 0"/><geometry><cylinder radius="0.06" length="0.076"/></geometry></collision>
+    <collision><origin xyz="0 0 0.002" rpy="0 0 0"/><geometry><cylinder radius="0.045" length="0.004"/></geometry></collision>
+    <collision><origin xyz="-0.05 0 0.003" rpy="0 0 0"/><geometry><box size="0.016 0.016 0.006"/></geometry></collision>
+    <collision><origin xyz="0.05 0 0.003" rpy="0 0 0"/><geometry><box size="0.016 0.016 0.006"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_tool_magazine">
+    <inertial><origin xyz="0.010298 0 0" rpy="0 0 0"/><mass value="38.770"/><inertia ixx="1.756930" ixy="0.000000" ixz="-0.000000" iyy="0.939138" iyz="-0.000000" izz="0.939138"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_tool_magazine.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.25" length="0.05"/></geometry></collision>
+    <collision><origin xyz="-0.04 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.06" length="0.08"/></geometry></collision>
+    <collision><origin xyz="0 0.27 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.27 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.27 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.249447 0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.249447 0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.249447 0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.190919 0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.190919 0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.190919 0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.103325 0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.103325 0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.103325 0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0 0.27" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0 0.27" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0 0.27" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.103325 0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.103325 0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.103325 0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.190919 0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.190919 0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.190919 0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.249447 0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.249447 0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.249447 0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.27 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.27 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.27 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.249447 -0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.249447 -0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.249447 -0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.190919 -0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.190919 -0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.190919 -0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.103325 -0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 -0.103325 -0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 -0.103325 -0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.27" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0 -0.27" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0 -0.27" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.103325 -0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.103325 -0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.103325 -0.249447" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.190919 -0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.190919 -0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.190919 -0.190919" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.249447 -0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.036" length="0.07"/></geometry></collision>
+    <collision><origin xyz="0.055 0.249447 -0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.024" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.1 0.249447 -0.103325" rpy="0 1.5708 0"/><geometry><cylinder radius="0.009" length="0.05"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_tool_arm">
+    <inertial><origin xyz="0 0 0.005426" rpy="0 0 0"/><mass value="7.503"/><inertia ixx="0.114549" ixy="0.000000" ixz="0.000000" iyy="0.004983" iyz="0.000000" izz="0.116686"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_tool_arm.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.05" length="0.06"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 0 0"/><geometry><box size="0.044 0.45 0.02"/></geometry></collision>
+    <collision><origin xyz="-0.034 -0.255 0" rpy="0 0 0"/><geometry><box size="0.014 0.07 0.02"/></geometry></collision>
+    <collision><origin xyz="0.034 -0.255 0" rpy="0 0 0"/><geometry><box size="0.014 0.07 0.02"/></geometry></collision>
+    <collision><origin xyz="0 -0.2175 0" rpy="0 0 0"/><geometry><box size="0.082 0.015 0.02"/></geometry></collision>
+    <collision><origin xyz="-0.034 0.255 0" rpy="0 0 0"/><geometry><box size="0.014 0.07 0.02"/></geometry></collision>
+    <collision><origin xyz="0.034 0.255 0" rpy="0 0 0"/><geometry><box size="0.014 0.07 0.02"/></geometry></collision>
+    <collision><origin xyz="0 0.2175 0" rpy="0 0 0"/><geometry><box size="0.082 0.015 0.02"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_left_door">
+    <inertial><origin xyz="-0.282207 -0.018888 0.476176" rpy="0 0 0"/><mass value="8.863"/><inertia ixx="0.810294" ixy="0.002919" ixz="0.002146" iyy="1.123682" iyz="-0.000691" izz="0.315918"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_left_door.glb"/></geometry></visual>
+    <collision><origin xyz="-0.55 -0.0175 0.485" rpy="0 0 0"/><geometry><box size="0.07 0.035 0.97"/></geometry></collision>
+    <collision><origin xyz="-0.0455 -0.0175 0.485" rpy="0 0 0"/><geometry><box size="0.089 0.035 0.97"/></geometry></collision>
+    <collision><origin xyz="-0.3025 -0.0175 0.06" rpy="0 0 0"/><geometry><box size="0.425 0.035 0.12"/></geometry></collision>
+    <collision><origin xyz="-0.3025 -0.0175 0.925" rpy="0 0 0"/><geometry><box size="0.425 0.035 0.09"/></geometry></collision>
+    <collision><origin xyz="-0.3025 -0.0175 0.5" rpy="0 0 0"/><geometry><box size="0.425 0.008 0.76"/></geometry></collision>
+    <collision><origin xyz="-0.045 -0.075 0.42" rpy="0 0 0"/><geometry><cylinder radius="0.012" length="0.42"/></geometry></collision>
+    <collision><origin xyz="-0.045 -0.053 0.24" rpy="1.5708 0 0"/><geometry><cylinder radius="0.009" length="0.044"/></geometry></collision>
+    <collision><origin xyz="-0.045 -0.053 0.6" rpy="1.5708 0 0"/><geometry><cylinder radius="0.009" length="0.044"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_right_door">
+    <inertial><origin xyz="0.282207 -0.018888 0.476176" rpy="0 0 0"/><mass value="8.863"/><inertia ixx="0.810294" ixy="-0.002919" ixz="-0.002146" iyy="1.123682" iyz="-0.000691" izz="0.315918"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_right_door.glb"/></geometry></visual>
+    <collision><origin xyz="0.0455 -0.0175 0.485" rpy="0 0 0"/><geometry><box size="0.089 0.035 0.97"/></geometry></collision>
+    <collision><origin xyz="0.55 -0.0175 0.485" rpy="0 0 0"/><geometry><box size="0.07 0.035 0.97"/></geometry></collision>
+    <collision><origin xyz="0.3025 -0.0175 0.06" rpy="0 0 0"/><geometry><box size="0.425 0.035 0.12"/></geometry></collision>
+    <collision><origin xyz="0.3025 -0.0175 0.925" rpy="0 0 0"/><geometry><box size="0.425 0.035 0.09"/></geometry></collision>
+    <collision><origin xyz="0.3025 -0.0175 0.5" rpy="0 0 0"/><geometry><box size="0.425 0.008 0.76"/></geometry></collision>
+    <collision><origin xyz="0.045 -0.075 0.42" rpy="0 0 0"/><geometry><cylinder radius="0.012" length="0.42"/></geometry></collision>
+    <collision><origin xyz="0.045 -0.053 0.24" rpy="1.5708 0 0"/><geometry><cylinder radius="0.009" length="0.044"/></geometry></collision>
+    <collision><origin xyz="0.045 -0.053 0.6" rpy="1.5708 0 0"/><geometry><cylinder radius="0.009" length="0.044"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_chip_drawer">
+    <inertial><origin xyz="0 0.306751 0.078063" rpy="0 0 0"/><mass value="30.027"/><inertia ixx="1.356285" ixy="-0.000000" ixz="0.000000" iyy="2.448192" iyz="-0.002026" izz="3.440318"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_chip_drawer.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.013 0.14" rpy="0 0 0"/><geometry><box size="0.792 0.026 0.272"/></geometry></collision>
+    <collision><origin xyz="0 0.293 0.012" rpy="0 0 0"/><geometry><box size="0.776 0.534 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.386 0.293 0.125" rpy="0 0 0"/><geometry><box size="0.004 0.534 0.23"/></geometry></collision>
+    <collision><origin xyz="0.386 0.293 0.125" rpy="0 0 0"/><geometry><box size="0.004 0.534 0.23"/></geometry></collision>
+    <collision><origin xyz="0 0.558 0.125" rpy="0 0 0"/><geometry><box size="0.768 0.004 0.23"/></geometry></collision>
+    <collision><origin xyz="0 -0.036 0.18" rpy="0 1.5708 0"/><geometry><cylinder radius="0.01" length="0.3"/></geometry></collision>
+    <collision><origin xyz="-0.13 -0.017 0.18" rpy="1.5708 0 0"/><geometry><cylinder radius="0.008" length="0.038"/></geometry></collision>
+    <collision><origin xyz="0.13 -0.017 0.18" rpy="1.5708 0 0"/><geometry><cylinder radius="0.008" length="0.038"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_cabinet_door">
+    <inertial><origin xyz="0.450862 0.012559 0.75" rpy="0 0 0"/><mass value="21.986"/><inertia ixx="4.114572" ixy="-0.000502" ixz="-0.000000" iyy="5.601546" iyz="0.000000" izz="1.489331"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_cabinet_door.glb"/></geometry></visual>
+    <collision><origin xyz="0.45 0.0125 0.75" rpy="0 0 0"/><geometry><box size="0.9 0.025 1.5"/></geometry></collision>
+    <collision><origin xyz="0.84 0.04 0.75" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.16"/></geometry></collision>
+    <collision><origin xyz="0.84 0.032 0.69" rpy="1.5708 0 0"/><geometry><cylinder radius="0.007" length="0.018"/></geometry></collision>
+    <collision><origin xyz="0.84 0.032 0.81" rpy="1.5708 0 0"/><geometry><cylinder radius="0.007" length="0.018"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_pendant">
+    <inertial><origin xyz="-0.184028 -0.137967 -0.390989" rpy="0 0 0"/><mass value="16.857"/><inertia ixx="1.107220" ixy="-0.035451" ixz="-0.153575" iyy="1.338167" iyz="-0.108875" izz="0.316608"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_pendant.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.005" rpy="0 0 0"/><geometry><cylinder radius="0.026" length="0.06"/></geometry></collision>
+    <collision><origin xyz="0 -0.055 -0.035" rpy="0 0 0"/><geometry><box size="0.05 0.15 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.1075 -0.135 -0.035" rpy="0 0 0"/><geometry><box size="0.265 0.05 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.21 -0.135 -0.08" rpy="0 0 0"/><geometry><box size="0.06 0.05 0.06"/></geometry></collision>
+    <collision><origin xyz="-0.21 -0.14 -0.435" rpy="0 0 0"/><geometry><box size="0.42 0.1 0.65"/></geometry></collision>
+    <collision><origin xyz="-0.21 -0.2 -0.777" rpy="0 0 0"/><geometry><box size="0.42 0.1 0.026"/></geometry></collision>
+    <collision><origin xyz="-0.455 -0.14 -0.44" rpy="0 0 0"/><geometry><cylinder radius="0.011" length="0.26"/></geometry></collision>
+    <collision><origin xyz="-0.437 -0.14 -0.55" rpy="0 1.5708 0"/><geometry><cylinder radius="0.008" length="0.04"/></geometry></collision>
+    <collision><origin xyz="-0.437 -0.14 -0.33" rpy="0 1.5708 0"/><geometry><cylinder radius="0.008" length="0.04"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_emergency_stop_button">
+    <inertial><origin xyz="0 -0.011844 0" rpy="0 0 0"/><mass value="0.100"/><inertia ixx="0.000014" ixy="0.000000" ixz="0.000000" iyy="0.000015" iyz="0.000000" izz="0.000014"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_emergency_stop_button.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.008 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0143" length="0.016"/></geometry></collision>
+    <collision><origin xyz="0 -0.023 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.026" length="0.014"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_cycle_start_button">
+    <inertial><origin xyz="0 -0.006 0" rpy="0 0 0"/><mass value="0.009"/><inertia ixx="0.000001" ixy="0.000000" ixz="0.000000" iyy="0.000001" iyz="0.000000" izz="0.000001"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_cycle_start_button.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.006 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.015" length="0.012"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_feed_hold_button">
+    <inertial><origin xyz="0 -0.006 0" rpy="0 0 0"/><mass value="0.009"/><inertia ixx="0.000001" ixy="0.000000" ixz="0.000000" iyy="0.000001" iyz="0.000000" izz="0.000001"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_feed_hold_button.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.006 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.015" length="0.012"/></geometry></collision>
+  </link>
+  <link name="vertical_cnc_machining_centre_jog_wheel">
+    <inertial><origin xyz="0.000724 -0.010592 0" rpy="0 0 0"/><mass value="0.088"/><inertia ixx="0.000032" ixy="0.000001" ixz="0.000000" iyy="0.000057" iyz="0.000000" izz="0.000033"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/vertical_cnc_machining_centre_jog_wheel.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.01 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.036" length="0.02"/></geometry></collision>
+    <collision><origin xyz="0.022 -0.028 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.007" length="0.018"/></geometry></collision>
+  </link>
+  <joint name="vertical_cnc_machining_centre_saddle_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_saddle"/>
+    <origin xyz="0 -0.25 0.69" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-0.203" upper="0.203" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_table_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_saddle"/><child link="vertical_cnc_machining_centre_table"/>
+    <origin xyz="0 0 0.087" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-0.381" upper="0.381" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_spindle_head_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_spindle_head"/>
+    <origin xyz="0 -0.25 1.472" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="0.508" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_spindle_joint" type="continuous">
+    <parent link="vertical_cnc_machining_centre_spindle_head"/><child link="vertical_cnc_machining_centre_spindle"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_tool_magazine_joint" type="continuous">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_tool_magazine"/>
+    <origin xyz="-0.64 -0.25 2" rpy="0 0 0"/><axis xyz="1 0 0"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_tool_arm_joint" type="revolute">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_tool_arm"/>
+    <origin xyz="-0.27 -0.25 1.452" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="3.14" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_left_door_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_left_door"/>
+    <origin xyz="0 -0.935 0.835" rpy="0 0 0"/><axis xyz="-1 0 0"/>
+    <limit lower="0" upper="0.565" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_right_door_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_right_door"/>
+    <origin xyz="0 -0.935 0.835" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="0.565" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_chip_drawer_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_chip_drawer"/>
+    <origin xyz="0 -0.93 0.16" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.3975" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_cabinet_door_joint" type="revolute">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_cabinet_door"/>
+    <origin xyz="-0.45 1.15 0.4" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="1.92" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_pendant_joint" type="revolute">
+    <parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_pendant"/>
+    <origin xyz="1.1 -0.99 1.88" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="1.57" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_emergency_stop_button_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_pendant"/><child link="vertical_cnc_machining_centre_emergency_stop_button"/>
+    <origin xyz="-0.33 -0.197 -0.46" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.006" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_cycle_start_button_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_pendant"/><child link="vertical_cnc_machining_centre_cycle_start_button"/>
+    <origin xyz="-0.19 -0.195 -0.46" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.004" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_feed_hold_button_joint" type="prismatic">
+    <parent link="vertical_cnc_machining_centre_pendant"/><child link="vertical_cnc_machining_centre_feed_hold_button"/>
+    <origin xyz="-0.12 -0.195 -0.46" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.004" effort="200" velocity="1"/>
+  </joint>
+  <joint name="vertical_cnc_machining_centre_jog_wheel_joint" type="continuous">
+    <parent link="vertical_cnc_machining_centre_pendant"/><child link="vertical_cnc_machining_centre_jog_wheel"/>
+    <origin xyz="-0.33 -0.193 -0.67" rpy="0 0 0"/><axis xyz="0 1 0"/>
+  </joint>
+  <link name="vertical_cnc_machining_centre_work_area_volume"/>
+  <joint name="vertical_cnc_machining_centre_work_area_volume_joint" type="fixed"><parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_work_area_volume"/><origin xyz="0 -0.25 1.2" rpy="0 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_floor_anchor"/>
+  <joint name="vertical_cnc_machining_centre_floor_anchor_joint" type="fixed"><parent link="vertical_cnc_machining_centre_body"/><child link="vertical_cnc_machining_centre_floor_anchor"/><origin xyz="1.1 -0.83 0" rpy="0 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_table_surface"/>
+  <joint name="vertical_cnc_machining_centre_table_surface_joint" type="fixed"><parent link="vertical_cnc_machining_centre_table"/><child link="vertical_cnc_machining_centre_table_surface"/><origin xyz="0 0 0.085" rpy="0 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_table_vice_position"/>
+  <joint name="vertical_cnc_machining_centre_table_vice_position_joint" type="fixed"><parent link="vertical_cnc_machining_centre_table"/><child link="vertical_cnc_machining_centre_table_vice_position"/><origin xyz="-0.25 0 0.085" rpy="0 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_spindle_nose"/>
+  <joint name="vertical_cnc_machining_centre_spindle_nose_joint" type="fixed"><parent link="vertical_cnc_machining_centre_spindle"/><child link="vertical_cnc_machining_centre_spindle_nose"/><origin xyz="0 0 0" rpy="3.14159 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_left_door_grip"/>
+  <joint name="vertical_cnc_machining_centre_left_door_grip_joint" type="fixed"><parent link="vertical_cnc_machining_centre_left_door"/><child link="vertical_cnc_machining_centre_left_door_grip"/><origin xyz="-0.045 -0.075 0.42" rpy="0 1.5708 0"/></joint>
+  <link name="vertical_cnc_machining_centre_right_door_grip"/>
+  <joint name="vertical_cnc_machining_centre_right_door_grip_joint" type="fixed"><parent link="vertical_cnc_machining_centre_right_door"/><child link="vertical_cnc_machining_centre_right_door_grip"/><origin xyz="0.045 -0.075 0.42" rpy="0 1.5708 0"/></joint>
+  <link name="vertical_cnc_machining_centre_chip_drawer_grip"/>
+  <joint name="vertical_cnc_machining_centre_chip_drawer_grip_joint" type="fixed"><parent link="vertical_cnc_machining_centre_chip_drawer"/><child link="vertical_cnc_machining_centre_chip_drawer_grip"/><origin xyz="0 -0.036 0.18" rpy="0 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_chip_drawer_volume"/>
+  <joint name="vertical_cnc_machining_centre_chip_drawer_volume_joint" type="fixed"><parent link="vertical_cnc_machining_centre_chip_drawer"/><child link="vertical_cnc_machining_centre_chip_drawer_volume"/><origin xyz="0 0.293 0.125" rpy="0 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_cabinet_door_grip"/>
+  <joint name="vertical_cnc_machining_centre_cabinet_door_grip_joint" type="fixed"><parent link="vertical_cnc_machining_centre_cabinet_door"/><child link="vertical_cnc_machining_centre_cabinet_door_grip"/><origin xyz="0.84 0.04 0.75" rpy="0 1.5708 0"/></joint>
+  <link name="vertical_cnc_machining_centre_pendant_grip"/>
+  <joint name="vertical_cnc_machining_centre_pendant_grip_joint" type="fixed"><parent link="vertical_cnc_machining_centre_pendant"/><child link="vertical_cnc_machining_centre_pendant_grip"/><origin xyz="-0.455 -0.14 -0.44" rpy="0 1.5708 0"/></joint>
+  <link name="vertical_cnc_machining_centre_emergency_stop_button_contact"/>
+  <joint name="vertical_cnc_machining_centre_emergency_stop_button_contact_joint" type="fixed"><parent link="vertical_cnc_machining_centre_emergency_stop_button"/><child link="vertical_cnc_machining_centre_emergency_stop_button_contact"/><origin xyz="0 -0.03 0" rpy="1.5708 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_cycle_start_button_contact"/>
+  <joint name="vertical_cnc_machining_centre_cycle_start_button_contact_joint" type="fixed"><parent link="vertical_cnc_machining_centre_cycle_start_button"/><child link="vertical_cnc_machining_centre_cycle_start_button_contact"/><origin xyz="0 -0.012 0" rpy="1.5708 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_feed_hold_button_contact"/>
+  <joint name="vertical_cnc_machining_centre_feed_hold_button_contact_joint" type="fixed"><parent link="vertical_cnc_machining_centre_feed_hold_button"/><child link="vertical_cnc_machining_centre_feed_hold_button_contact"/><origin xyz="0 -0.012 0" rpy="1.5708 0 0"/></joint>
+  <link name="vertical_cnc_machining_centre_jog_wheel_knob"/>
+  <joint name="vertical_cnc_machining_centre_jog_wheel_knob_joint" type="fixed"><parent link="vertical_cnc_machining_centre_jog_wheel"/><child link="vertical_cnc_machining_centre_jog_wheel_knob"/><origin xyz="0.022 -0.028 0" rpy="1.5708 0 0"/></joint>
+</robot>

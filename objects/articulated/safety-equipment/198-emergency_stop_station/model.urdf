@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<robot name="emergency_stop_station">
+  <link name="emergency_stop_station_body">
+    <inertial><origin xyz="0 -0.027522 0.038712" rpy="0 0 0"/><mass value="0.15673"/><inertia ixx="0.00011276" ixy="-3.07702e-15" ixz="1.6169e-14" iyy="0.000138694" iyz="-2.37876e-06" izz="0.000104971"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/emergency_stop_station_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.0145 0.0375" rpy="0 0 0"/><geometry><box size="0.059 0.029 0.075"/></geometry></collision>
+    <collision><origin xyz="-0.0335 -0.0145 0.0375" rpy="0 0 0"/><geometry><box size="0.008 0.029 0.059"/></geometry></collision>
+    <collision><origin xyz="0.0335 -0.0145 0.0375" rpy="0 0 0"/><geometry><box size="0.008 0.029 0.059"/></geometry></collision>
+    <collision><origin xyz="0 -0.0295 0.0375" rpy="0 0 0"/><geometry><box size="0.057 0.001 0.073"/></geometry></collision>
+    <collision><origin xyz="-0.0325 -0.0295 0.0375" rpy="0 0 0"/><geometry><box size="0.008 0.001 0.057"/></geometry></collision>
+    <collision><origin xyz="0.0325 -0.0295 0.0375" rpy="0 0 0"/><geometry><box size="0.008 0.001 0.057"/></geometry></collision>
+    <collision><origin xyz="0 -0.0415 0.0375" rpy="0 0 0"/><geometry><box size="0.059 0.023 0.075"/></geometry></collision>
+    <collision><origin xyz="-0.0335 -0.0415 0.0375" rpy="0 0 0"/><geometry><box size="0.008 0.023 0.059"/></geometry></collision>
+    <collision><origin xyz="0.0335 -0.0415 0.0375" rpy="0 0 0"/><geometry><box size="0.008 0.023 0.059"/></geometry></collision>
+    <collision><origin xyz="0 -0.05425 0.0375" rpy="1.5708 0 0"/><geometry><cylinder radius="0.028" length="0.0025"/></geometry></collision>
+    <collision><origin xyz="0 -0.015 0.078" rpy="0 0 0"/><geometry><cylinder radius="0.012" length="0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.015 0.084" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.006"/></geometry></collision>
+  </link>
+  <link name="emergency_stop_station_plunger">
+    <inertial><origin xyz="0 -0.0055 0" rpy="0 0 0"/><mass value="0.023675"/><inertia ixx="8.22708e-07" ixy="0" ixz="0" iyy="7.57601e-07" iyz="1.14482e-14" izz="8.22708e-07"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/emergency_stop_station_plunger.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.00975 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.008" length="0.0065"/></geometry></collision>
+  </link>
+  <link name="emergency_stop_station_button">
+    <inertial><origin xyz="0 -0.017337 6e-06" rpy="0 0 0"/><mass value="0.011494"/><inertia ixx="1.10462e-06" ixy="1.253e-16" ixz="4.27688e-16" iyy="2.05019e-06" iyz="3.47536e-10" izz="1.10408e-06"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/emergency_stop_station_button.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.016 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0185" length="0.006"/></geometry></collision>
+    <collision><origin xyz="0 -0.02075 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.0185" length="0.0035"/></geometry></collision>
+    <collision><origin xyz="0 -0.0165 0.017" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="0.012021 -0.0165 0.012021" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="0.017 -0.0165 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="0.012021 -0.0165 -0.012021" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="0 -0.0165 -0.017" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="-0.012021 -0.0165 -0.012021" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="-0.017 -0.0165 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+    <collision><origin xyz="-0.012021 -0.0165 0.012021" rpy="1.5708 0 0"/><geometry><cylinder radius="0.003" length="0.007"/></geometry></collision>
+  </link>
+  <joint name="emergency_stop_station_plunger_joint" type="prismatic">
+    <parent link="emergency_stop_station_body"/><child link="emergency_stop_station_plunger"/>
+    <origin xyz="0 -0.0555 0.0375" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.006" effort="50" velocity="1"/>
+  </joint>
+  <joint name="emergency_stop_station_button_joint" type="revolute">
+    <parent link="emergency_stop_station_plunger"/><child link="emergency_stop_station_button"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.785" effort="2" velocity="1"/>
+  </joint>
+  <link name="emergency_stop_station_wall_anchor"/>
+  <joint name="emergency_stop_station_wall_anchor_joint" type="fixed"><parent link="emergency_stop_station_body"/><child link="emergency_stop_station_wall_anchor"/><origin xyz="0 0 0.0375" rpy="0 0 0"/></joint>
+  <link name="emergency_stop_station_cable_entry"/>
+  <joint name="emergency_stop_station_cable_entry_joint" type="fixed"><parent link="emergency_stop_station_body"/><child link="emergency_stop_station_cable_entry"/><origin xyz="0 -0.015 0.087" rpy="0 0 0"/></joint>
+  <link name="emergency_stop_station_button_press"/>
+  <joint name="emergency_stop_station_button_press_joint" type="fixed"><parent link="emergency_stop_station_button"/><child link="emergency_stop_station_button_press"/><origin xyz="0 -0.0225 0" rpy="0 0 0"/></joint>
+  <link name="emergency_stop_station_button_twist"/>
+  <joint name="emergency_stop_station_button_twist_joint" type="fixed"><parent link="emergency_stop_station_button"/><child link="emergency_stop_station_button_twist"/><origin xyz="0 -0.016 0" rpy="0 0 0"/></joint>
+</robot>

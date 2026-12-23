@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<robot name="manual_call_point">
+  <link name="manual_call_point_body">
+    <inertial><origin xyz="0 -0.023517 0.04909" rpy="0 0 0"/><mass value="0.20225"/><inertia ixx="0.000223091" ixy="2.07302e-13" ixz="-2.96352e-13" iyy="0.000353897" iyz="-2.65931e-06" izz="0.000203198"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/manual_call_point_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.015 0.05" rpy="0 0 0"/><geometry><box size="0.083 0.03 0.1"/></geometry></collision>
+    <collision><origin xyz="-0.0445 -0.015 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.03 0.088"/></geometry></collision>
+    <collision><origin xyz="0.0445 -0.015 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.03 0.088"/></geometry></collision>
+    <collision><origin xyz="0 -0.031 0.05" rpy="0 0 0"/><geometry><box size="0.08 0.002 0.097"/></geometry></collision>
+    <collision><origin xyz="-0.043 -0.031 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.002 0.085"/></geometry></collision>
+    <collision><origin xyz="0.043 -0.031 0.05" rpy="0 0 0"/><geometry><box size="0.006 0.002 0.085"/></geometry></collision>
+    <collision><origin xyz="0.045462 -0.0405 0.09439" rpy="0 -1.66897 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.045309 -0.0405 0.095156" rpy="0 -1.86532 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.045011 -0.0405 0.095877" rpy="0 -2.06167 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.044577 -0.0405 0.096525" rpy="0 -2.25802 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.044025 -0.0405 0.097077" rpy="0 -2.45437 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.043377 -0.0405 0.097511" rpy="0 -2.65072 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.042656 -0.0405 0.097809" rpy="0 -2.84707 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.04189 -0.0405 0.097962" rpy="0 -3.04342 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0 -0.0405 0.098" rpy="0 -3.14159 0"/><geometry><box size="0.083 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.04189 -0.0405 0.097962" rpy="0 3.04342 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.042656 -0.0405 0.097809" rpy="0 2.84707 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.043377 -0.0405 0.097511" rpy="0 2.65072 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.044025 -0.0405 0.097077" rpy="0 2.45437 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.044577 -0.0405 0.096525" rpy="0 2.25802 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.045011 -0.0405 0.095877" rpy="0 2.06167 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.045309 -0.0405 0.095156" rpy="0 1.86532 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.045462 -0.0405 0.09439" rpy="0 1.66897 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.0455 -0.0405 0.05" rpy="0 1.5708 0"/><geometry><box size="0.088 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.045462 -0.0405 0.00561" rpy="0 1.47262 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.045309 -0.0405 0.004844" rpy="0 1.27627 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.045011 -0.0405 0.004123" rpy="0 1.07992 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.044577 -0.0405 0.003475" rpy="0 0.883573 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.044025 -0.0405 0.002923" rpy="0 0.687223 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.043377 -0.0405 0.002489" rpy="0 0.490874 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.042656 -0.0405 0.002191" rpy="0 0.294524 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.04189 -0.0405 0.002038" rpy="0 0.098175 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0 -0.0405 0.002" rpy="0 0 0"/><geometry><box size="0.083 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.04189 -0.0405 0.002038" rpy="0 -0.098175 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.042656 -0.0405 0.002191" rpy="0 -0.294524 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.043377 -0.0405 0.002489" rpy="0 -0.490874 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.044025 -0.0405 0.002923" rpy="0 -0.687223 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.044577 -0.0405 0.003475" rpy="0 -0.883573 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.045011 -0.0405 0.004123" rpy="0 -1.07992 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.045309 -0.0405 0.004844" rpy="0 -1.27627 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.045462 -0.0405 0.00561" rpy="0 -1.47262 0"/><geometry><box size="0.000784 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="0.0455 -0.0405 0.05" rpy="0 -1.5708 0"/><geometry><box size="0.088 0.017 0.004"/></geometry></collision>
+    <collision><origin xyz="-0.03825 -0.039 0.05" rpy="0 0 0"/><geometry><box size="0.0105 0.014 0.092"/></geometry></collision>
+    <collision><origin xyz="0.03825 -0.039 0.05" rpy="0 0 0"/><geometry><box size="0.0105 0.014 0.092"/></geometry></collision>
+    <collision><origin xyz="0 -0.039 0.02" rpy="0 0 0"/><geometry><box size="0.066 0.014 0.032"/></geometry></collision>
+    <collision><origin xyz="0 -0.039 0.09" rpy="0 0 0"/><geometry><box size="0.066 0.014 0.012"/></geometry></collision>
+    <collision><origin xyz="0 -0.04675 0.013" rpy="1.5708 0 0"/><geometry><cylinder radius="0.007" length="0.0015"/></geometry></collision>
+    <collision><origin xyz="-0.0385 -0.0505 0.092" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.006"/></geometry></collision>
+    <collision><origin xyz="-0.0385 -0.04825 0.092" rpy="0 0 0"/><geometry><box size="0.006 0.0045 0.004"/></geometry></collision>
+    <collision><origin xyz="0.0385 -0.0505 0.092" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.006"/></geometry></collision>
+    <collision><origin xyz="0.0385 -0.04825 0.092" rpy="0 0 0"/><geometry><box size="0.006 0.0045 0.004"/></geometry></collision>
+  </link>
+  <link name="manual_call_point_press_element">
+    <inertial><origin xyz="0 0.001392 0" rpy="0 0 0"/><mass value="0.0095826"/><inertia ixx="1.54794e-06" ixy="8.36504e-17" ixz="0" iyy="4.70891e-06" iyz="2.82126e-16" izz="3.17865e-06"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/manual_call_point_press_element.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.0015 0" rpy="0 0 0"/><geometry><box size="0.064 0.003 0.045"/></geometry></collision>
+    <collision><origin xyz="0 -0.0006 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.009" length="0.0012"/></geometry></collision>
+  </link>
+  <link name="manual_call_point_cover">
+    <inertial><origin xyz="0 -0.00193 -0.030193" rpy="0 0 0"/><mass value="0.018731"/><inertia ixx="8.25715e-06" ixy="-1.48213e-15" ixz="3.24435e-14" iyy="1.78834e-05" iyz="-1.8483e-07" izz="9.70258e-06"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/manual_call_point_cover.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.003" length="0.068"/></geometry></collision>
+    <collision><origin xyz="0 -0.00225 -0.0325" rpy="0 0 0"/><geometry><box size="0.08 0.0025 0.055"/></geometry></collision>
+    <collision><origin xyz="0 -0.00225 -0.0025" rpy="0 0 0"/><geometry><box size="0.068 0.0025 0.005"/></geometry></collision>
+    <collision><origin xyz="0 -0.00325 -0.065" rpy="0 0 0"/><geometry><box size="0.028 0.0055 0.01"/></geometry></collision>
+    <collision><origin xyz="-0.03925 0.00125 -0.033" rpy="0 0 0"/><geometry><box size="0.0015 0.0045 0.054"/></geometry></collision>
+    <collision><origin xyz="0.03925 0.00125 -0.033" rpy="0 0 0"/><geometry><box size="0.0015 0.0045 0.054"/></geometry></collision>
+  </link>
+  <link name="manual_call_point_reset_key">
+    <inertial><origin xyz="0 -0.005594 0" rpy="0 0 0"/><mass value="0.00049854"/><inertia ixx="1.10206e-08" ixy="0" ixz="0" iyy="5.60424e-09" iyz="2.24936e-17" izz="7.19334e-09"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/manual_call_point_reset_key.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.0015 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.004" length="0.003"/></geometry></collision>
+    <collision><origin xyz="0 -0.0075 0" rpy="0 0 0"/><geometry><box size="0.003 0.009 0.012"/></geometry></collision>
+  </link>
+  <joint name="manual_call_point_press_element_joint" type="prismatic">
+    <parent link="manual_call_point_body"/><child link="manual_call_point_press_element"/>
+    <origin xyz="0 -0.043 0.06" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.004" effort="30" velocity="1"/>
+  </joint>
+  <joint name="manual_call_point_cover_joint" type="revolute">
+    <parent link="manual_call_point_body"/><child link="manual_call_point_cover"/>
+    <origin xyz="0 -0.0505 0.092" rpy="0 0 0"/><axis xyz="-1 0 0"/>
+    <limit lower="0" upper="1.57" effort="5" velocity="1"/>
+  </joint>
+  <joint name="manual_call_point_reset_key_joint" type="revolute">
+    <parent link="manual_call_point_body"/><child link="manual_call_point_reset_key"/>
+    <origin xyz="0 -0.0475 0.013" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="0" upper="1.57" effort="2" velocity="1"/>
+  </joint>
+  <link name="manual_call_point_wall_anchor"/>
+  <joint name="manual_call_point_wall_anchor_joint" type="fixed"><parent link="manual_call_point_body"/><child link="manual_call_point_wall_anchor"/><origin xyz="0 0 0.05" rpy="0 0 0"/></joint>
+  <link name="manual_call_point_press_contact"/>
+  <joint name="manual_call_point_press_contact_joint" type="fixed"><parent link="manual_call_point_press_element"/><child link="manual_call_point_press_contact"/><origin xyz="0 -0.0012 0" rpy="0 0 0"/></joint>
+  <link name="manual_call_point_cover_grip"/>
+  <joint name="manual_call_point_cover_grip_joint" type="fixed"><parent link="manual_call_point_cover"/><child link="manual_call_point_cover_grip"/><origin xyz="0 -0.0035 -0.066" rpy="0 0 0"/></joint>
+  <link name="manual_call_point_reset_key_grip"/>
+  <joint name="manual_call_point_reset_key_grip_joint" type="fixed"><parent link="manual_call_point_reset_key"/><child link="manual_call_point_reset_key_grip"/><origin xyz="0 -0.009 0" rpy="0 0 0"/></joint>
+</robot>

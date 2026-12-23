@@ -1,0 +1,344 @@
+<?xml version="1.0"?>
+<robot name="counterbalance_forklift">
+  <link name="counterbalance_forklift_body">
+    <inertial><origin xyz="0.000155 0.971078 0.624767" rpy="0 0 0"/><mass value="3545.670"/><inertia ixx="1108.674683" ixy="-0.477055" ixz="-0.143278" iyy="625.614075" iyz="-137.721497" izz="1056.458130"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_body.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.03 0.36" rpy="0 0 0"/><geometry><box size="0.72 0.34 0.48"/></geometry></collision>
+    <collision><origin xyz="0 0.29 0.51" rpy="0 0 0"/><geometry><box size="1.1 0.18 0.18"/></geometry></collision>
+    <collision><origin xyz="0 0.29 0.27" rpy="0 0 0"/><geometry><box size="0.72 0.18 0.3"/></geometry></collision>
+    <collision><origin xyz="0 0.75 0.535" rpy="0 0 0"/><geometry><box size="1.04 0.74 0.83"/></geometry></collision>
+    <collision><origin xyz="-0.535 0.75 0.535" rpy="0 0 0"/><geometry><box size="0.03 0.68 0.83"/></geometry></collision>
+    <collision><origin xyz="0.535 0.75 0.535" rpy="0 0 0"/><geometry><box size="0.03 0.68 0.83"/></geometry></collision>
+    <collision><origin xyz="0 0.1 0.604" rpy="0 0 0"/><geometry><box size="0.7 0.44 0.008"/></geometry></collision>
+    <collision><origin xyz="0 -0.105 0.29" rpy="0 1.5708 0"/><geometry><cylinder radius="0.06" length="0.732"/></geometry></collision>
+    <collision><origin xyz="0 -0.035 0.775" rpy="0 0 0"/><geometry><box size="0.48 0.17 0.35"/></geometry></collision>
+    <collision><origin xyz="-0.255 -0.035 0.775" rpy="0 0 0"/><geometry><box size="0.03 0.11 0.35"/></geometry></collision>
+    <collision><origin xyz="0.255 -0.035 0.775" rpy="0 0 0"/><geometry><box size="0.03 0.11 0.35"/></geometry></collision>
+    <collision><origin xyz="0 0.151 0.964" rpy="-0.502463 0 0"/><geometry><cylinder radius="0.024" length="0.460977"/></geometry></collision>
+    <collision><origin xyz="-0.465 -0.06 0.622" rpy="0 0 0"/><geometry><box size="0.17 0.48 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.465 0.195 0.622" rpy="0 0 0"/><geometry><box size="0.17 0.05 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.455 0.29 0.3" rpy="0 0 0"/><geometry><box size="0.19 0.16 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.368 0.29 0.3" rpy="0 0 0"/><geometry><box size="0.016 0.16 0.26"/></geometry></collision>
+    <collision><origin xyz="0.465 -0.06 0.622" rpy="0 0 0"/><geometry><box size="0.17 0.48 0.03"/></geometry></collision>
+    <collision><origin xyz="0.465 0.195 0.622" rpy="0 0 0"/><geometry><box size="0.17 0.05 0.03"/></geometry></collision>
+    <collision><origin xyz="0.455 0.29 0.3" rpy="0 0 0"/><geometry><box size="0.19 0.16 0.03"/></geometry></collision>
+    <collision><origin xyz="0.368 0.29 0.3" rpy="0 0 0"/><geometry><box size="0.016 0.16 0.26"/></geometry></collision>
+    <collision><origin xyz="0 1.4 0.8" rpy="0 0 0"/><geometry><box size="0.78 0.55 0.6"/></geometry></collision>
+    <collision><origin xyz="-0.47 1.4 0.8" rpy="0 0 0"/><geometry><box size="0.16 0.23 0.6"/></geometry></collision>
+    <collision><origin xyz="0.47 1.4 0.8" rpy="0 0 0"/><geometry><box size="0.16 0.23 0.6"/></geometry></collision>
+    <collision><origin xyz="0 1.4 0.325" rpy="0 0 0"/><geometry><box size="0.36 0.51 0.35"/></geometry></collision>
+    <collision><origin xyz="0 1.673 0.6" rpy="0 0 0"/><geometry><box size="0.14 0.004 0.12"/></geometry></collision>
+    <collision><origin xyz="0 1.2 1.115" rpy="0 0 0"/><geometry><box size="0.7 0.12 0.03"/></geometry></collision>
+    <collision><origin xyz="0 0.75 0.975" rpy="0 0 0"/><geometry><box size="0.42 0.42 0.05"/></geometry></collision>
+    <collision><origin xyz="0 0.75 1.035" rpy="0 0 0"/><geometry><box size="0.46 0.46 0.07"/></geometry></collision>
+    <collision><origin xyz="0 1.01 1.3" rpy="-0.12 0 0"/><geometry><box size="0.44 0.08 0.52"/></geometry></collision>
+    <collision><origin xyz="0.34 0.7 1.08" rpy="0 0 0"/><geometry><box size="0.06 0.06 0.26"/></geometry></collision>
+    <collision><origin xyz="0.34 0.69 1.225" rpy="0 0 0"/><geometry><box size="0.11 0.42 0.04"/></geometry></collision>
+    <collision><origin xyz="-0.48 0.005 1.375" rpy="-0.140951 0.026753 -0.001889"/><geometry><cylinder radius="0.028" length="1.49536"/></geometry></collision>
+    <collision><origin xyz="-0.47 1.2 1.605" rpy="0.193622 0.019239 0.001868"/><geometry><cylinder radius="0.028" length="1.03962"/></geometry></collision>
+    <collision><origin xyz="-0.465 0.605 2.115" rpy="0 0 0"/><geometry><box size="0.06 1.05 0.07"/></geometry></collision>
+    <collision><origin xyz="0.48 0.005 1.375" rpy="-0.140951 -0.026753 0.001889"/><geometry><cylinder radius="0.028" length="1.49536"/></geometry></collision>
+    <collision><origin xyz="0.47 1.2 1.605" rpy="0.193622 -0.019239 -0.001868"/><geometry><cylinder radius="0.028" length="1.03962"/></geometry></collision>
+    <collision><origin xyz="0.465 0.605 2.115" rpy="0 0 0"/><geometry><box size="0.06 1.05 0.07"/></geometry></collision>
+    <collision><origin xyz="0 0.11 2.115" rpy="0 0 0"/><geometry><box size="0.87 0.06 0.07"/></geometry></collision>
+    <collision><origin xyz="0 1.1 2.115" rpy="0 0 0"/><geometry><box size="0.87 0.06 0.07"/></geometry></collision>
+    <collision><origin xyz="0 0.272857 2.125" rpy="0 0 0"/><geometry><box size="0.87 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.405714 2.125" rpy="0 0 0"/><geometry><box size="0.87 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.538571 2.125" rpy="0 0 0"/><geometry><box size="0.87 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.671429 2.125" rpy="0 0 0"/><geometry><box size="0.87 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.804286 2.125" rpy="0 0 0"/><geometry><box size="0.87 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="0 0.937143 2.125" rpy="0 0 0"/><geometry><box size="0.87 0.03 0.04"/></geometry></collision>
+    <collision><origin xyz="-0.545 -0.02 1.3" rpy="-0.110657 0 0"/><geometry><cylinder radius="0.013" length="0.362215"/></geometry></collision>
+    <collision><origin xyz="-0.515743 -0.033 1.135" rpy="-1.5708 1.40153 -1.40153"/><geometry><cylinder radius="0.01" length="0.0593619"/></geometry></collision>
+    <collision><origin xyz="-0.511284 0.003 1.465" rpy="-1.5708 1.42357 -1.42357"/><geometry><cylinder radius="0.01" length="0.0681699"/></geometry></collision>
+    <collision><origin xyz="0.2 0.058 0.86" rpy="0 0 0"/><geometry><box size="0.07 0.016 0.07"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_mast">
+    <inertial><origin xyz="0 0.029169 0.862774" rpy="0 0 0"/><mass value="171.765"/><inertia ixx="59.318333" ixy="-0.000000" ixz="-0.000000" iyy="76.485168" iyz="0.464119" izz="18.338371"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_mast.glb"/></geometry></visual>
+    <collision><origin xyz="-0.353 0 0.9" rpy="0 0 0"/><geometry><box size="0.014 0.13 1.96"/></geometry></collision>
+    <collision><origin xyz="-0.325 -0.057 0.9" rpy="0 0 0"/><geometry><box size="0.07 0.016 1.96"/></geometry></collision>
+    <collision><origin xyz="-0.325 0.057 0.9" rpy="0 0 0"/><geometry><box size="0.07 0.016 1.96"/></geometry></collision>
+    <collision><origin xyz="-0.325 0.097 0.7" rpy="0 0 0"/><geometry><cylinder radius="0.026" length="1.5"/></geometry></collision>
+    <collision><origin xyz="-0.325 0.097 -0.06" rpy="0 0 0"/><geometry><cylinder radius="0.03" length="0.04"/></geometry></collision>
+    <collision><origin xyz="-0.325 0.081 1.455" rpy="0 0 0"/><geometry><box size="0.06 0.05 0.03"/></geometry></collision>
+    <collision><origin xyz="0.353 0 0.9" rpy="0 0 0"/><geometry><box size="0.014 0.13 1.96"/></geometry></collision>
+    <collision><origin xyz="0.325 -0.057 0.9" rpy="0 0 0"/><geometry><box size="0.07 0.016 1.96"/></geometry></collision>
+    <collision><origin xyz="0.325 0.057 0.9" rpy="0 0 0"/><geometry><box size="0.07 0.016 1.96"/></geometry></collision>
+    <collision><origin xyz="0.325 0.097 0.7" rpy="0 0 0"/><geometry><cylinder radius="0.026" length="1.5"/></geometry></collision>
+    <collision><origin xyz="0.325 0.097 -0.06" rpy="0 0 0"/><geometry><cylinder radius="0.03" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.325 0.081 1.455" rpy="0 0 0"/><geometry><box size="0.06 0.05 0.03"/></geometry></collision>
+    <collision><origin xyz="0 0.074 -0.03" rpy="0 0 0"/><geometry><box size="0.72 0.018 0.08"/></geometry></collision>
+    <collision><origin xyz="0 0.074 1" rpy="0 0 0"/><geometry><box size="0.72 0.018 0.08"/></geometry></collision>
+    <collision><origin xyz="0 0.074 1.84" rpy="0 0 0"/><geometry><box size="0.72 0.018 0.08"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_inner_mast">
+    <inertial><origin xyz="0 -0.001478 0.957779" rpy="0 0 0"/><mass value="147.557"/><inertia ixx="71.444595" ixy="0.000000" ixz="-0.000000" iyy="79.770607" iyz="0.025206" izz="8.922644"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_inner_mast.glb"/></geometry></visual>
+    <collision><origin xyz="-0.278 0 0.92" rpy="0 0 0"/><geometry><box size="0.014 0.13 1.98"/></geometry></collision>
+    <collision><origin xyz="-0.2525 -0.057 0.92" rpy="0 0 0"/><geometry><box size="0.065 0.016 1.98"/></geometry></collision>
+    <collision><origin xyz="-0.2525 0.057 0.92" rpy="0 0 0"/><geometry><box size="0.065 0.016 1.98"/></geometry></collision>
+    <collision><origin xyz="0.278 0 0.92" rpy="0 0 0"/><geometry><box size="0.014 0.13 1.98"/></geometry></collision>
+    <collision><origin xyz="0.2525 -0.057 0.92" rpy="0 0 0"/><geometry><box size="0.065 0.016 1.98"/></geometry></collision>
+    <collision><origin xyz="0.2525 0.057 0.92" rpy="0 0 0"/><geometry><box size="0.065 0.016 1.98"/></geometry></collision>
+    <collision><origin xyz="0 -0.006 -0.03" rpy="0 0 0"/><geometry><box size="0.44 0.1 0.05"/></geometry></collision>
+    <collision><origin xyz="0 -0.006 1.925" rpy="0 0 0"/><geometry><box size="0.57 0.1 0.05"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_fork_carriage">
+    <inertial><origin xyz="0 -0.121669 0.311085" rpy="0 0 0"/><mass value="91.638"/><inertia ixx="11.299334" ixy="0.000000" ixz="-0.000000" iyy="22.023241" iyz="0.058326" izz="10.762980"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_fork_carriage.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.125 -0.065" rpy="0 0 0"/><geometry><box size="1.1 0.04 0.08"/></geometry></collision>
+    <collision><origin xyz="0 -0.125 0.28" rpy="0 0 0"/><geometry><box size="1.1 0.04 0.08"/></geometry></collision>
+    <collision><origin xyz="-0.19 -0.089 0.12" rpy="0 0 0"/><geometry><box size="0.04 0.032 0.46"/></geometry></collision>
+    <collision><origin xyz="-0.53 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.03 0.03 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.53 -0.125 0.1075" rpy="0 0 0"/><geometry><box size="0.03 0.03 0.265"/></geometry></collision>
+    <collision><origin xyz="0.19 -0.089 0.12" rpy="0 0 0"/><geometry><box size="0.04 0.032 0.46"/></geometry></collision>
+    <collision><origin xyz="0.53 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.03 0.03 0.68"/></geometry></collision>
+    <collision><origin xyz="0.53 -0.125 0.1075" rpy="0 0 0"/><geometry><box size="0.03 0.03 0.265"/></geometry></collision>
+    <collision><origin xyz="0 -0.125 1.015" rpy="0 0 0"/><geometry><box size="1.09 0.03 0.03"/></geometry></collision>
+    <collision><origin xyz="-0.45 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.3 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+    <collision><origin xyz="-0.15 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+    <collision><origin xyz="0 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+    <collision><origin xyz="0.15 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+    <collision><origin xyz="0.3 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+    <collision><origin xyz="0.45 -0.125 0.66" rpy="0 0 0"/><geometry><box size="0.016 0.024 0.68"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_left_fork">
+    <inertial><origin xyz="0 -0.360547 0.094636" rpy="0 0 0"/><mass value="54.286"/><inertia ixx="8.305141" ixy="0.000000" ixz="0.000000" iyy="1.010791" iyz="-1.446822" izz="7.384487"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_left_fork.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.4275 0.0225" rpy="0 0 0"/><geometry><box size="0.1 0.945 0.045"/></geometry></collision>
+    <collision><origin xyz="0 -1.025 0.031" rpy="0 0 0"/><geometry><box size="0.1 0.25 0.028"/></geometry></collision>
+    <collision><origin xyz="0 0.0215 0.27" rpy="0 0 0"/><geometry><box size="0.1 0.043 0.45"/></geometry></collision>
+    <collision><origin xyz="0 0.018 0.512" rpy="0 0 0"/><geometry><cylinder radius="0.011" length="0.036"/></geometry></collision>
+    <collision><origin xyz="0 0.018 0.534" rpy="0 0 0"/><geometry><cylinder radius="0.018" length="0.014"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_right_fork">
+    <inertial><origin xyz="0 -0.360547 0.094636" rpy="0 0 0"/><mass value="54.286"/><inertia ixx="8.305141" ixy="0.000000" ixz="0.000000" iyy="1.010791" iyz="-1.446822" izz="7.384487"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_right_fork.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.4275 0.0225" rpy="0 0 0"/><geometry><box size="0.1 0.945 0.045"/></geometry></collision>
+    <collision><origin xyz="0 -1.025 0.031" rpy="0 0 0"/><geometry><box size="0.1 0.25 0.028"/></geometry></collision>
+    <collision><origin xyz="0 0.0215 0.27" rpy="0 0 0"/><geometry><box size="0.1 0.043 0.45"/></geometry></collision>
+    <collision><origin xyz="0 0.018 0.512" rpy="0 0 0"/><geometry><cylinder radius="0.011" length="0.036"/></geometry></collision>
+    <collision><origin xyz="0 0.018 0.534" rpy="0 0 0"/><geometry><cylinder radius="0.018" length="0.014"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_front_left_wheel">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="106.383"/><inertia ixx="3.115275" ixy="-0.000000" ixz="-0.000000" iyy="1.987913" iyz="0.000000" izz="1.987913"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_front_left_wheel.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.29" length="0.17"/></geometry></collision>
+    <collision><origin xyz="0.0975 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.29" length="0.025"/></geometry></collision>
+    <collision><origin xyz="-0.0975 0 0" rpy="0 -1.5708 0"/><geometry><cylinder radius="0.29" length="0.025"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.155" length="0.224"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.06975" length="0.228"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_front_right_wheel">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="106.383"/><inertia ixx="3.115275" ixy="-0.000000" ixz="-0.000000" iyy="1.987913" iyz="0.000000" izz="1.987913"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_front_right_wheel.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.29" length="0.17"/></geometry></collision>
+    <collision><origin xyz="0.0975 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.29" length="0.025"/></geometry></collision>
+    <collision><origin xyz="-0.0975 0 0" rpy="0 -1.5708 0"/><geometry><cylinder radius="0.29" length="0.025"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.155" length="0.224"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.06975" length="0.228"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_rear_left_steer">
+    <inertial><origin xyz="0.077809 0 0.169445" rpy="0 0 0"/><mass value="4.690"/><inertia ixx="0.045456" ixy="0.000000" ixz="0.013548" iyy="0.053627" iyz="0.000000" izz="0.011990"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_rear_left_steer.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.264" rpy="0 0 0"/><geometry><cylinder radius="0.04" length="0.016"/></geometry></collision>
+    <collision><origin xyz="0.055 0 0.246" rpy="0 0 0"/><geometry><box size="0.13 0.07 0.024"/></geometry></collision>
+    <collision><origin xyz="0.112 0 0.097" rpy="0 0 0"/><geometry><box size="0.018 0.07 0.274"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_rear_right_steer">
+    <inertial><origin xyz="-0.077809 0 0.169445" rpy="0 0 0"/><mass value="4.690"/><inertia ixx="0.045456" ixy="0.000000" ixz="-0.013548" iyy="0.053627" iyz="0.000000" izz="0.011990"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_rear_right_steer.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.264" rpy="0 0 0"/><geometry><cylinder radius="0.04" length="0.016"/></geometry></collision>
+    <collision><origin xyz="-0.055 0 0.246" rpy="0 0 0"/><geometry><box size="0.13 0.07 0.024"/></geometry></collision>
+    <collision><origin xyz="-0.112 0 0.097" rpy="0 0 0"/><geometry><box size="0.018 0.07 0.274"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_rear_left_wheel">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="56.841"/><inertia ixx="0.981168" ixy="-0.000000" ixz="-0.000000" iyy="0.662446" iyz="0.000000" izz="0.662446"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_rear_left_wheel.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.225" length="0.14"/></geometry></collision>
+    <collision><origin xyz="0.0825 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.225" length="0.025"/></geometry></collision>
+    <collision><origin xyz="-0.0825 0 0" rpy="0 -1.5708 0"/><geometry><cylinder radius="0.225" length="0.025"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.125" length="0.194"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.05625" length="0.198"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_rear_right_wheel">
+    <inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="56.841"/><inertia ixx="0.981168" ixy="-0.000000" ixz="-0.000000" iyy="0.662446" iyz="0.000000" izz="0.662446"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_rear_right_wheel.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.225" length="0.14"/></geometry></collision>
+    <collision><origin xyz="0.0825 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.225" length="0.025"/></geometry></collision>
+    <collision><origin xyz="-0.0825 0 0" rpy="0 -1.5708 0"/><geometry><cylinder radius="0.225" length="0.025"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.125" length="0.194"/></geometry></collision>
+    <collision><origin xyz="0 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.05625" length="0.198"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_steering_wheel">
+    <inertial><origin xyz="-0.002921 0 -0.002644" rpy="0 0 0"/><mass value="2.089"/><inertia ixx="0.009448" ixy="-0.000000" ixz="0.000199" iyy="0.010406" iyz="-0.000000" izz="0.019545"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_steering_wheel.glb"/></geometry></visual>
+    <collision><origin xyz="0.157274 0.020706 0" rpy="-1.5708 -0.130899 0.130899"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.146556 0.060706 0" rpy="-1.5708 -0.392699 0.392699"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.125851 0.096569 0" rpy="-1.5708 -0.654498 0.654498"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.096569 0.125851 0" rpy="-1.5708 -0.916298 0.916298"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.060706 0.146556 0" rpy="-1.5708 -1.1781 1.1781"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.020706 0.157274 0" rpy="-1.5708 -1.4399 1.4399"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.020706 0.157274 0" rpy="1.5708 -1.4399 -1.4399"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.060706 0.146556 0" rpy="1.5708 -1.1781 -1.1781"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.096569 0.125851 0" rpy="1.5708 -0.916298 -0.916298"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.125851 0.096569 0" rpy="1.5708 -0.654498 -0.654498"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.146556 0.060706 0" rpy="1.5708 -0.392699 -0.392699"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.157274 0.020706 0" rpy="1.5708 -0.130899 -0.130899"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.157274 -0.020706 0" rpy="1.5708 0.130899 0.130899"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.146556 -0.060706 0" rpy="1.5708 0.392699 0.392699"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.125851 -0.096569 0" rpy="1.5708 0.654498 0.654498"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.096569 -0.125851 0" rpy="1.5708 0.916298 0.916298"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.060706 -0.146556 0" rpy="1.5708 1.1781 1.1781"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="-0.020706 -0.157274 0" rpy="1.5708 1.4399 1.4399"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.020706 -0.157274 0" rpy="-1.5708 1.4399 -1.4399"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.060706 -0.146556 0" rpy="-1.5708 1.1781 -1.1781"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.096569 -0.125851 0" rpy="-1.5708 0.916298 -0.916298"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.125851 -0.096569 0" rpy="-1.5708 0.654498 -0.654498"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.146556 -0.060706 0" rpy="-1.5708 0.392699 -0.392699"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0.157274 -0.020706 0" rpy="-1.5708 0.130899 -0.130899"/><geometry><cylinder radius="0.012" length="0.0417684"/></geometry></collision>
+    <collision><origin xyz="0 0 -0.006" rpy="0 0 0"/><geometry><cylinder radius="0.036" length="0.03"/></geometry></collision>
+    <collision><origin xyz="0 0.08 -0.002" rpy="-1.5458 0 0"/><geometry><cylinder radius="0.008" length="0.16005"/></geometry></collision>
+    <collision><origin xyz="-0.069282 -0.04 -0.002" rpy="1.52084 -1.04666 -1.00394"/><geometry><cylinder radius="0.008" length="0.16005"/></geometry></collision>
+    <collision><origin xyz="0.069282 -0.04 -0.002" rpy="1.52084 1.04666 1.00394"/><geometry><cylinder radius="0.008" length="0.16005"/></geometry></collision>
+    <collision><origin xyz="-0.16 0 0.03" rpy="0 0 0"/><geometry><cylinder radius="0.017" length="0.04"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_lift_lever">
+    <inertial><origin xyz="0 0 0.05465" rpy="0 0 0"/><mass value="0.070"/><inertia ixx="0.000066" ixy="0.000000" ixz="0.000000" iyy="0.000066" iyz="0.000000" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_lift_lever.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.04" rpy="0 0 0"/><geometry><cylinder radius="0.005" length="0.08"/></geometry></collision>
+    <collision><origin xyz="0 0 0.09" rpy="0 0 0"/><geometry><cylinder radius="0.015" length="0.034"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_tilt_lever">
+    <inertial><origin xyz="0 0 0.05465" rpy="0 0 0"/><mass value="0.070"/><inertia ixx="0.000066" ixy="0.000000" ixz="0.000000" iyy="0.000066" iyz="0.000000" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_tilt_lever.glb"/></geometry></visual>
+    <collision><origin xyz="0 0 0.04" rpy="0 0 0"/><geometry><cylinder radius="0.005" length="0.08"/></geometry></collision>
+    <collision><origin xyz="0 0 0.09" rpy="0 0 0"/><geometry><cylinder radius="0.015" length="0.034"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_accelerator_pedal">
+    <inertial><origin xyz="0 -0.045891 0.038653" rpy="0 0 0"/><mass value="0.227"/><inertia ixx="0.000274" ixy="0.000000" ixz="0.000000" iyy="0.000207" iyz="0.000133" izz="0.000253"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_accelerator_pedal.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.045891 0.038653" rpy="-0.7 0 0"/><geometry><box size="0.07 0.12 0.01"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_brake_pedal">
+    <inertial><origin xyz="0 -0.045891 0.038653" rpy="0 0 0"/><mass value="0.324"/><inertia ixx="0.000392" ixy="0.000000" ixz="0.000000" iyy="0.000433" iyz="0.000190" izz="0.000499"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_brake_pedal.glb"/></geometry></visual>
+    <collision><origin xyz="0 -0.045891 0.038653" rpy="-0.7 0 0"/><geometry><box size="0.1 0.12 0.01"/></geometry></collision>
+  </link>
+  <link name="counterbalance_forklift_emergency_stop_button">
+    <inertial><origin xyz="0 0.015851 0" rpy="0 0 0"/><mass value="0.040"/><inertia ixx="0.000003" ixy="0.000000" ixz="0.000000" iyy="0.000003" iyz="-0.000000" izz="0.000003"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/counterbalance_forklift_emergency_stop_button.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.012 0" rpy="-1.5708 0 0"/><geometry><cylinder radius="0.01" length="0.012"/></geometry></collision>
+    <collision><origin xyz="0 0.024 0" rpy="-1.5708 0 0"/><geometry><cylinder radius="0.02" length="0.012"/></geometry></collision>
+  </link>
+  <joint name="counterbalance_forklift_mast_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_mast"/>
+    <origin xyz="0 -0.335 0.2" rpy="0 0 0"/><axis xyz="-1 0 0"/>
+    <limit lower="-0.0873" upper="0.1396" effort="60000" velocity="0.1"/>
+  </joint>
+  <joint name="counterbalance_forklift_inner_mast_joint" type="prismatic">
+    <parent link="counterbalance_forklift_mast"/><child link="counterbalance_forklift_inner_mast"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="1.5" effort="60000" velocity="0.26"/>
+  </joint>
+  <joint name="counterbalance_forklift_fork_carriage_joint" type="prismatic">
+    <parent link="counterbalance_forklift_inner_mast"/><child link="counterbalance_forklift_fork_carriage"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="0" upper="1.5" effort="60000" velocity="0.26"/>
+  </joint>
+  <joint name="counterbalance_forklift_left_fork_joint" type="prismatic">
+    <parent link="counterbalance_forklift_fork_carriage"/><child link="counterbalance_forklift_left_fork"/>
+    <origin xyz="-0.186 -0.19 -0.165" rpy="0 0 0"/><axis xyz="-1 0 0"/>
+    <limit lower="0" upper="0.25" effort="500" velocity="0.1"/>
+  </joint>
+  <joint name="counterbalance_forklift_right_fork_joint" type="prismatic">
+    <parent link="counterbalance_forklift_fork_carriage"/><child link="counterbalance_forklift_right_fork"/>
+    <origin xyz="0.186 -0.19 -0.165" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="0.25" effort="500" velocity="0.1"/>
+  </joint>
+  <joint name="counterbalance_forklift_front_left_wheel_joint" type="continuous">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_front_left_wheel"/>
+    <origin xyz="-0.48 -0.105 0.29" rpy="0 0 0"/><axis xyz="1 0 0"/>
+  </joint>
+  <joint name="counterbalance_forklift_front_right_wheel_joint" type="continuous">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_front_right_wheel"/>
+    <origin xyz="0.48 -0.105 0.29" rpy="0 0 0"/><axis xyz="1 0 0"/>
+  </joint>
+  <joint name="counterbalance_forklift_rear_left_steer_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_rear_left_steer"/>
+    <origin xyz="-0.45 1.445 0.225" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-1.3" upper="1.3" effort="2000" velocity="1"/>
+  </joint>
+  <joint name="counterbalance_forklift_rear_right_steer_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_rear_right_steer"/>
+    <origin xyz="0.45 1.445 0.225" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-1.3" upper="1.3" effort="2000" velocity="1"/>
+  </joint>
+  <joint name="counterbalance_forklift_rear_left_wheel_joint" type="continuous">
+    <parent link="counterbalance_forklift_rear_left_steer"/><child link="counterbalance_forklift_rear_left_wheel"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="1 0 0"/>
+  </joint>
+  <joint name="counterbalance_forklift_rear_right_wheel_joint" type="continuous">
+    <parent link="counterbalance_forklift_rear_right_steer"/><child link="counterbalance_forklift_rear_right_wheel"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="1 0 0"/>
+  </joint>
+  <joint name="counterbalance_forklift_steering_wheel_joint" type="continuous">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_steering_wheel"/>
+    <origin xyz="0 0.28 1.2" rpy="-0.5 0 0"/><axis xyz="0 0 1"/>
+  </joint>
+  <joint name="counterbalance_forklift_lift_lever_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_lift_lever"/>
+    <origin xyz="0.318 0.53 1.243" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-0.3" upper="0.3" effort="20" velocity="1"/>
+  </joint>
+  <joint name="counterbalance_forklift_tilt_lever_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_tilt_lever"/>
+    <origin xyz="0.362 0.53 1.243" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-0.3" upper="0.3" effort="20" velocity="1"/>
+  </joint>
+  <joint name="counterbalance_forklift_accelerator_pedal_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_accelerator_pedal"/>
+    <origin xyz="0.17 0.18 0.618" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="0.35" effort="100" velocity="1"/>
+  </joint>
+  <joint name="counterbalance_forklift_brake_pedal_joint" type="revolute">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_brake_pedal"/>
+    <origin xyz="0.04 0.18 0.618" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="0" upper="0.35" effort="100" velocity="1"/>
+  </joint>
+  <joint name="counterbalance_forklift_emergency_stop_button_joint" type="prismatic">
+    <parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_emergency_stop_button"/>
+    <origin xyz="0.2 0.067 0.86" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.006" effort="60" velocity="1"/>
+  </joint>
+  <link name="counterbalance_forklift_seat_surface"/>
+  <joint name="counterbalance_forklift_seat_surface_joint" type="fixed"><parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_seat_surface"/><origin xyz="0 0.75 1.07" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_entry_grab_grip"/>
+  <joint name="counterbalance_forklift_entry_grab_grip_joint" type="fixed"><parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_entry_grab_grip"/><origin xyz="-0.545 -0.02 1.3" rpy="0 -1.5708 0"/></joint>
+  <link name="counterbalance_forklift_tow_coupling"/>
+  <joint name="counterbalance_forklift_tow_coupling_joint" type="fixed"><parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_tow_coupling"/><origin xyz="0 1.675 0.6" rpy="0 0 1.5708"/></joint>
+  <link name="counterbalance_forklift_tether_anchor"/>
+  <joint name="counterbalance_forklift_tether_anchor_joint" type="fixed"><parent link="counterbalance_forklift_body"/><child link="counterbalance_forklift_tether_anchor"/><origin xyz="0 1.675 1.05" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_fork_surface"/>
+  <joint name="counterbalance_forklift_fork_surface_joint" type="fixed"><parent link="counterbalance_forklift_fork_carriage"/><child link="counterbalance_forklift_fork_surface"/><origin xyz="0 -0.765 -0.12" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_pallet_position"/>
+  <joint name="counterbalance_forklift_pallet_position_joint" type="fixed"><parent link="counterbalance_forklift_fork_carriage"/><child link="counterbalance_forklift_pallet_position"/><origin xyz="0 -0.79 -0.22" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_left_fork_pin_grip"/>
+  <joint name="counterbalance_forklift_left_fork_pin_grip_joint" type="fixed"><parent link="counterbalance_forklift_left_fork"/><child link="counterbalance_forklift_left_fork_pin_grip"/><origin xyz="0 0.018 0.534" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_right_fork_pin_grip"/>
+  <joint name="counterbalance_forklift_right_fork_pin_grip_joint" type="fixed"><parent link="counterbalance_forklift_right_fork"/><child link="counterbalance_forklift_right_fork_pin_grip"/><origin xyz="0 0.018 0.534" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_steering_wheel_knob_grip"/>
+  <joint name="counterbalance_forklift_steering_wheel_knob_grip_joint" type="fixed"><parent link="counterbalance_forklift_steering_wheel"/><child link="counterbalance_forklift_steering_wheel_knob_grip"/><origin xyz="-0.16 0 0.03" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_lift_lever_grip"/>
+  <joint name="counterbalance_forklift_lift_lever_grip_joint" type="fixed"><parent link="counterbalance_forklift_lift_lever"/><child link="counterbalance_forklift_lift_lever_grip"/><origin xyz="0 0 0.09" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_tilt_lever_grip"/>
+  <joint name="counterbalance_forklift_tilt_lever_grip_joint" type="fixed"><parent link="counterbalance_forklift_tilt_lever"/><child link="counterbalance_forklift_tilt_lever_grip"/><origin xyz="0 0 0.09" rpy="0 0 0"/></joint>
+  <link name="counterbalance_forklift_accelerator_pedal_contact"/>
+  <joint name="counterbalance_forklift_accelerator_pedal_contact_joint" type="fixed"><parent link="counterbalance_forklift_accelerator_pedal"/><child link="counterbalance_forklift_accelerator_pedal_contact"/><origin xyz="0 -0.045891 0.044653" rpy="-0.7 0 0"/></joint>
+  <link name="counterbalance_forklift_brake_pedal_contact"/>
+  <joint name="counterbalance_forklift_brake_pedal_contact_joint" type="fixed"><parent link="counterbalance_forklift_brake_pedal"/><child link="counterbalance_forklift_brake_pedal_contact"/><origin xyz="0 -0.045891 0.044653" rpy="-0.7 0 0"/></joint>
+  <link name="counterbalance_forklift_emergency_stop_button_contact"/>
+  <joint name="counterbalance_forklift_emergency_stop_button_contact_joint" type="fixed"><parent link="counterbalance_forklift_emergency_stop_button"/><child link="counterbalance_forklift_emergency_stop_button_contact"/><origin xyz="0 0.03 0" rpy="-1.5708 0 0"/></joint>
+</robot>

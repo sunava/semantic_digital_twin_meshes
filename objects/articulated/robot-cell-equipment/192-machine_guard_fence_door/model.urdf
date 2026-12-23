@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<robot name="machine_guard_fence_door">
+  <link name="machine_guard_fence_door_body">
+    <inertial><origin xyz="0.000194 -0.000186 1.13455" rpy="0 0 0"/><mass value="68.216"/><inertia ixx="34.253399" ixy="0.001086" ixz="0.008515" iyy="129.272034" iyz="0.000190" izz="95.037964"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/machine_guard_fence_door_body.glb"/></geometry></visual>
+    <collision><origin xyz="-1.62 0 1.154" rpy="0 0 0"/><geometry><box size="0.06 0.04 2.292"/></geometry></collision>
+    <collision><origin xyz="-1.62 0 0.004" rpy="0 0 0"/><geometry><box size="0.06 0.14 0.008"/></geometry></collision>
+    <collision><origin xyz="-1.62 -0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="-1.62 0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="-0.54 0 1.154" rpy="0 0 0"/><geometry><box size="0.06 0.04 2.292"/></geometry></collision>
+    <collision><origin xyz="-0.54 0 0.004" rpy="0 0 0"/><geometry><box size="0.06 0.14 0.008"/></geometry></collision>
+    <collision><origin xyz="-0.54 -0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="-0.54 0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="0.54 0 1.154" rpy="0 0 0"/><geometry><box size="0.06 0.04 2.292"/></geometry></collision>
+    <collision><origin xyz="0.54 0 0.004" rpy="0 0 0"/><geometry><box size="0.06 0.14 0.008"/></geometry></collision>
+    <collision><origin xyz="0.54 -0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="0.54 0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="1.62 0 1.154" rpy="0 0 0"/><geometry><box size="0.06 0.04 2.292"/></geometry></collision>
+    <collision><origin xyz="1.62 0 0.004" rpy="0 0 0"/><geometry><box size="0.06 0.14 0.008"/></geometry></collision>
+    <collision><origin xyz="1.62 -0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="1.62 0.05 0.012" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.008"/></geometry></collision>
+    <collision><origin xyz="-1.08 0 0.1125" rpy="0 0 0"/><geometry><box size="1 0.02 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.08 0 2.2875" rpy="0 0 0"/><geometry><box size="1 0.02 0.025"/></geometry></collision>
+    <collision><origin xyz="-1.5675 0 1.2" rpy="0 0 0"/><geometry><box size="0.025 0.02 2.15"/></geometry></collision>
+    <collision><origin xyz="-0.5925 0 1.2" rpy="0 0 0"/><geometry><box size="0.025 0.02 2.15"/></geometry></collision>
+    <collision><origin xyz="-1.08 0 1.2" rpy="0 0 0"/><geometry><box size="0.95 0.006 2.15"/></geometry></collision>
+    <collision><origin xyz="-1.585 0 0.3" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="-0.575 0 0.3" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="-1.585 0 2.1" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="-0.575 0 2.1" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="1.08 0 0.1125" rpy="0 0 0"/><geometry><box size="1 0.02 0.025"/></geometry></collision>
+    <collision><origin xyz="1.08 0 2.2875" rpy="0 0 0"/><geometry><box size="1 0.02 0.025"/></geometry></collision>
+    <collision><origin xyz="0.5925 0 1.2" rpy="0 0 0"/><geometry><box size="0.025 0.02 2.15"/></geometry></collision>
+    <collision><origin xyz="1.5675 0 1.2" rpy="0 0 0"/><geometry><box size="0.025 0.02 2.15"/></geometry></collision>
+    <collision><origin xyz="1.08 0 1.2" rpy="0 0 0"/><geometry><box size="0.95 0.006 2.15"/></geometry></collision>
+    <collision><origin xyz="0.575 0 0.3" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="1.585 0 0.3" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="0.575 0 2.1" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="1.585 0 2.1" rpy="0 0 0"/><geometry><box size="0.01 0.018 0.04"/></geometry></collision>
+    <collision><origin xyz="0.532 -0.045 1.05" rpy="0 0 0"/><geometry><box size="0.026 0.004 0.044"/></geometry></collision>
+    <collision><origin xyz="0.532 -0.0325 1.032" rpy="0 0 0"/><geometry><box size="0.026 0.025 0.008"/></geometry></collision>
+    <collision><origin xyz="0.532 -0.0325 1.068" rpy="0 0 0"/><geometry><box size="0.026 0.025 0.008"/></geometry></collision>
+    <collision><origin xyz="-0.51 -0.024 0.33" rpy="0 0 0"/><geometry><cylinder radius="0.007" length="0.04"/></geometry></collision>
+    <collision><origin xyz="-0.51 -0.024 2.07" rpy="0 0 0"/><geometry><cylinder radius="0.007" length="0.04"/></geometry></collision>
+  </link>
+  <link name="machine_guard_fence_door_door">
+    <inertial><origin xyz="0.572439 0.016532 0.942436" rpy="0 0 0"/><mass value="20.078"/><inertia ixx="9.428370" ixy="0.020095" ixz="-0.034596" iyy="12.163834" iyz="0.009084" izz="2.742281"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/machine_guard_fence_door_door.glb"/></geometry></visual>
+    <collision><origin xyz="0.51 0.02 0.0125" rpy="0 0 0"/><geometry><box size="1 0.02 0.025"/></geometry></collision>
+    <collision><origin xyz="0.51 0.02 2.1875" rpy="0 0 0"/><geometry><box size="1 0.02 0.025"/></geometry></collision>
+    <collision><origin xyz="0.0225 0.02 1.1" rpy="0 0 0"/><geometry><box size="0.025 0.02 2.15"/></geometry></collision>
+    <collision><origin xyz="0.9975 0.02 1.1" rpy="0 0 0"/><geometry><box size="0.025 0.02 2.15"/></geometry></collision>
+    <collision><origin xyz="0.51 0.02 0.1625" rpy="0 0 0"/><geometry><box size="0.95 0.0015 0.275"/></geometry></collision>
+    <collision><origin xyz="0.51 0.02 0.3" rpy="0 0 0"/><geometry><box size="0.95 0.02 0.02"/></geometry></collision>
+    <collision><origin xyz="0.51 0.02 1.2375" rpy="0 0 0"/><geometry><box size="0.95 0.006 1.875"/></geometry></collision>
+    <collision><origin xyz="0 -0.004 0.275" rpy="0 0 0"/><geometry><cylinder radius="0.007" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.02 0.003 0.275" rpy="0 0 0"/><geometry><box size="0.036 0.014 0.036"/></geometry></collision>
+    <collision><origin xyz="0 -0.004 2.015" rpy="0 0 0"/><geometry><cylinder radius="0.007" length="0.04"/></geometry></collision>
+    <collision><origin xyz="0.02 0.003 2.015" rpy="0 0 0"/><geometry><box size="0.036 0.014 0.036"/></geometry></collision>
+    <collision><origin xyz="0.963 -0.01 0.95" rpy="0 0 0"/><geometry><box size="0.09 0.04 0.18"/></geometry></collision>
+    <collision><origin xyz="0.963 0.034 0.95" rpy="0 0 0"/><geometry><box size="0.09 0.008 0.18"/></geometry></collision>
+    <collision><origin xyz="0.9975 -0.035 1.2" rpy="0 0 0"/><geometry><cylinder radius="0.009" length="0.2"/></geometry></collision>
+    <collision><origin xyz="0.9975 -0.0125 1.115" rpy="1.5708 0 0"/><geometry><cylinder radius="0.007" length="0.045"/></geometry></collision>
+    <collision><origin xyz="0.9975 -0.0125 1.285" rpy="1.5708 0 0"/><geometry><cylinder radius="0.007" length="0.045"/></geometry></collision>
+  </link>
+  <link name="machine_guard_fence_door_door_lever">
+    <inertial><origin xyz="-0.025284 0.014 0" rpy="0 0 0"/><mass value="0.403"/><inertia ixx="0.001241" ixy="-0.000000" ixz="0.000000" iyy="0.000578" iyz="-0.000000" izz="0.001798"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/machine_guard_fence_door_door_lever.glb"/></geometry></visual>
+    <collision><origin xyz="0 0.014 0" rpy="1.5708 0 0"/><geometry><cylinder radius="0.008" length="0.138"/></geometry></collision>
+    <collision><origin xyz="-0.055 -0.055 0" rpy="0 0 0"/><geometry><box size="0.13 0.012 0.022"/></geometry></collision>
+    <collision><origin xyz="-0.055 0.083 0" rpy="0 0 0"/><geometry><box size="0.13 0.012 0.022"/></geometry></collision>
+  </link>
+  <link name="machine_guard_fence_door_latch_bolt">
+    <inertial><origin xyz="-0.005 0 0" rpy="0 0 0"/><mass value="0.080"/><inertia ixx="0.000001" ixy="0.000000" ixz="0.000000" iyy="0.000055" iyz="0.000000" izz="0.000055"/></inertial>
+    <visual><origin xyz="0 0 0" rpy="1.5707963 0 0"/><geometry><mesh filename="assets/machine_guard_fence_door_latch_bolt.glb"/></geometry></visual>
+    <collision><origin xyz="-0.005 0 0" rpy="0 1.5708 0"/><geometry><cylinder radius="0.006" length="0.09"/></geometry></collision>
+  </link>
+  <joint name="machine_guard_fence_door_door_joint" type="revolute">
+    <parent link="machine_guard_fence_door_body"/><child link="machine_guard_fence_door_door"/>
+    <origin xyz="-0.51 -0.02 0.1" rpy="0 0 0"/><axis xyz="0 0 -1"/>
+    <limit lower="0" upper="1.92" effort="50" velocity="1.0"/>
+  </joint>
+  <joint name="machine_guard_fence_door_door_lever_joint" type="revolute">
+    <parent link="machine_guard_fence_door_door"/><child link="machine_guard_fence_door_door_lever"/>
+    <origin xyz="0.965 -0.01 0.905" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.78" effort="50" velocity="1.0"/>
+  </joint>
+  <joint name="machine_guard_fence_door_latch_bolt_joint" type="prismatic">
+    <parent link="machine_guard_fence_door_door"/><child link="machine_guard_fence_door_latch_bolt"/>
+    <origin xyz="1.01 -0.012 0.95" rpy="0 0 0"/><axis xyz="-1 0 0"/>
+    <limit lower="0" upper="0.045" effort="200" velocity="0.1"/>
+  </joint>
+  <link name="machine_guard_fence_door_left_connection"/>
+  <joint name="machine_guard_fence_door_left_connection_joint" type="fixed"><parent link="machine_guard_fence_door_body"/><child link="machine_guard_fence_door_left_connection"/><origin xyz="-1.65 0 0" rpy="0 0 3.14159"/></joint>
+  <link name="machine_guard_fence_door_right_connection"/>
+  <joint name="machine_guard_fence_door_right_connection_joint" type="fixed"><parent link="machine_guard_fence_door_body"/><child link="machine_guard_fence_door_right_connection"/><origin xyz="1.65 0 0" rpy="0 0 0"/></joint>
+  <link name="machine_guard_fence_door_floor_anchor"/>
+  <joint name="machine_guard_fence_door_floor_anchor_joint" type="fixed"><parent link="machine_guard_fence_door_body"/><child link="machine_guard_fence_door_floor_anchor"/><origin xyz="-1.62 0 0" rpy="0 0 0"/></joint>
+  <link name="machine_guard_fence_door_door_pull_grip"/>
+  <joint name="machine_guard_fence_door_door_pull_grip_joint" type="fixed"><parent link="machine_guard_fence_door_door"/><child link="machine_guard_fence_door_door_pull_grip"/><origin xyz="0.9975 -0.035 1.2" rpy="0 1.5708 0"/></joint>
+  <link name="machine_guard_fence_door_door_lever_press"/>
+  <joint name="machine_guard_fence_door_door_lever_press_joint" type="fixed"><parent link="machine_guard_fence_door_door_lever"/><child link="machine_guard_fence_door_door_lever_press"/><origin xyz="-0.095 -0.055 0.011" rpy="0 0 0"/></joint>
+  <link name="machine_guard_fence_door_door_lever_inside_press"/>
+  <joint name="machine_guard_fence_door_door_lever_inside_press_joint" type="fixed"><parent link="machine_guard_fence_door_door_lever"/><child link="machine_guard_fence_door_door_lever_inside_press"/><origin xyz="-0.095 0.083 0.011" rpy="0 0 0"/></joint>
+</robot>
