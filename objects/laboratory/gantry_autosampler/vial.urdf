@@ -30,21 +30,21 @@
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/gantry_autosampler_vial_cap_lift.glb"/></geometry></visual>
   </link>
   <link name="gantry_autosampler_vial_cap">
-    <inertial><origin xyz="2.47118e-11 -8.87152e-11 0.00350274" rpy="0 0 0"/><mass value="0.000224635"/><inertia ixx="3.59633e-09" ixy="0" ixz="0" iyy="3.59633e-09" iyz="0" izz="5.5699e-09"/></inertial>
+    <inertial><origin xyz="1.48803e-10 1.17277e-10 0.00394271" rpy="0 0 0"/><mass value="0.00026412"/><inertia ixx="4.2274e-09" ixy="0" ixz="0" iyy="4.2274e-09" iyz="0" izz="6.24672e-09"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/gantry_autosampler_vial_cap.glb"/></geometry></visual>
-    <collision><origin xyz="0.00492622 0.00131998 0.0028" rpy="0 0 0.261799"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="0.00360624 0.00360624 0.0028" rpy="0 0 0.785398"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="0.00131998 0.00492622 0.0028" rpy="0 0 1.309"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="-0.00131998 0.00492622 0.0028" rpy="0 0 1.8326"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="-0.00360624 0.00360624 0.0028" rpy="0 0 2.35619"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="-0.00492622 0.00131998 0.0028" rpy="0 0 2.87979"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="-0.00492622 -0.00131998 0.0028" rpy="0 0 3.40339"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="-0.00360624 -0.00360624 0.0028" rpy="0 0 3.92699"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="-0.00131998 -0.00492622 0.0028" rpy="0 0 4.45059"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="0.00131998 -0.00492622 0.0028" rpy="0 0 4.97419"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="0.00360624 -0.00360624 0.0028" rpy="0 0 5.49779"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="0.00492622 -0.00131998 0.0028" rpy="0 0 6.02139"/><geometry><box size="0.001 0.00273308 0.0056"/></geometry></collision>
-    <collision><origin xyz="0 0 0.006" rpy="0 0 0"/><geometry><cylinder radius="0.0056" length="0.0006"/></geometry></collision>
+    <collision><origin xyz="0.00492622 0.00131998 0.00305" rpy="0 0 0.261799"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="0.00360624 0.00360624 0.00305" rpy="0 0 0.785398"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="0.00131998 0.00492622 0.00305" rpy="0 0 1.309"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="-0.00131998 0.00492622 0.00305" rpy="0 0 1.8326"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="-0.00360624 0.00360624 0.00305" rpy="0 0 2.35619"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="-0.00492622 0.00131998 0.00305" rpy="0 0 2.87979"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="-0.00492622 -0.00131998 0.00305" rpy="0 0 3.40339"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="-0.00360624 -0.00360624 0.00305" rpy="0 0 3.92699"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="-0.00131998 -0.00492622 0.00305" rpy="0 0 4.45059"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="0.00131998 -0.00492622 0.00305" rpy="0 0 4.97419"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="0.00360624 -0.00360624 0.00305" rpy="0 0 5.49779"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="0.00492622 -0.00131998 0.00305" rpy="0 0 6.02139"/><geometry><box size="0.001 0.00273308 0.0061"/></geometry></collision>
+    <collision><origin xyz="0 0 0.0065" rpy="0 0 0"/><geometry><cylinder radius="0.0056" length="0.0006"/></geometry></collision>
   </link>
   <joint name="gantry_autosampler_vial_cap_lift_joint" type="prismatic">
     <parent link="gantry_autosampler_vial_body"/><child link="gantry_autosampler_vial_cap_lift"/>

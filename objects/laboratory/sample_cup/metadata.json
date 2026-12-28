@@ -4,7 +4,6 @@
   "units": "metres",
   "upAxis": "Z",
   "joints": [
-    "sample_cup_cap_carriage_joint",
     "sample_cup_cap_joint"
   ],
   "assetRights": {

@@ -1,9 +1,10 @@
 # Adjustable Pipette, Single Channel
 
-Hand-held piston pipette for 100 to 1000 µl with a push button, a volume setting ring, a tip ejector and a fitted disposable tip.
+Hand-held piston pipette for 100 to 1000 µl with a push button, a volume ring with a four-digit display, a tip ejector and a loose disposable tip.
 
-Original concept model by Yannick Schröder.
-Typology drawn from a public product catalogue and instructions for use; not a replica of, or affiliated with, any manufacturer's product.
+Concept model by Yannick Schröder, with the Eppendorf Research plus, single channel, 100–1000 µl (order number 3123000063) as its reference.
+Outlines and dimensions come from its design patent, a section drawing, the data sheet, the adjustment table and photos.
+Brand names and logos are left off. The manufacturer has not made, checked or endorsed this model.
 
 `model.blend` is editable in Blender 5.2 or newer. Its timeline shows rest at frame 1,
 an inspection pose at frame 60, and rest again at frame 120.
@@ -12,40 +13,52 @@ Licensed under BSD-3-Clause (see LICENSE.txt and NOTICE.md); keep both with ever
 
 Coordinates are metres, Z up, front (volume display and ejector pad) toward negative Y. The pipette is upright and the origin is the outlet of the fitted tip, so a target point for the tip is a target pose for the root link. It does not stand on its own.
 Use a unique URDF parser prefix for each instance.
-Size: 300 mm long with the tip, 237 mm without; the tip is 71 mm long, holds 1000 µl below the cone and has rings at 100, 250, 500 and 750 µl.
+Size: 242 mm long without the tip, as in the data sheet, and 299 mm with it. The 71 mm tip has steps at 100, 500 and 1000 µl.
 Collision uses boxes and cylinders for the handle, cone and button, and rings of boxes for the tip, ejector sleeve and volume ring.
-Masses/inertias are approximate model parameters (89 g in total, tip 0.6 g), not manufacturer specifications.
+Masses/inertias are approximate model parameters, except that the pipette without tip weighs 80 g like the real one; the tip weighs 0.5 g.
 
 ## Moving parts
 
 | Joint | Motion | Range | Inspection position | Function |
 | --- | --- | --- | --- | --- |
-| `adjustable_pipette_button_joint` | prismatic | 0 to 0.01804 | 0.01429 | pushes the piston down; a spring returns it to 0 |
-| `adjustable_pipette_volume_ring_joint` | revolute | -28.274 to 0 | -1.57 | sets the volume; 0 is 1000 µl |
-| `adjustable_pipette_ejector_joint` | prismatic | 0 to 0.009 | 0.009 | pushes the sleeve down against the tip |
-| `adjustable_pipette_tip_joint` | prismatic | 0 to 0.03 | 0.016 | slides the disposable tip off the cone |
+| `adjustable_pipette_button_joint` | prismatic | 0 to 0.0167 | 0.0147 | pushes the piston down; a spring returns it |
+| `adjustable_pipette_volume_ring_joint` | revolute | -52.36 to 0 | -29.089 | sets the volume; 0 is 1000 µl, clockwise seen from above is less |
+| `adjustable_pipette_ejector_joint` | prismatic | 0 to 0.008 | 0.008 | pushes the sleeve down against the tip |
+| `adjustable_pipette_thousands_drum_joint` | revolute | -0.628 to 0 | -0.628 | first digit of the display |
+| `adjustable_pipette_hundreds_drum_joint` | continuous | unlimited | 3.142 | second digit |
+| `adjustable_pipette_tens_drum_joint` | continuous | unlimited | 0 | third digit |
+| `adjustable_pipette_units_drum_joint` | continuous | unlimited | -157.081 | fourth digit; follows `volume_ring` × 5.4 |
+| `adjustable_pipette_tip_joint` | floating | free | set apart | loose disposable tip, fitted at the origin |
 
-## Pipetting
+## Volume
 
-The piston has a diameter of 9.2 mm, so the button moves 0.01504 mm per microlitre. The volume ring changes the volume by 200 µl per turn; this ratio is a model parameter.
+The ring changes the volume by 108 µl per turn, the value of the manufacturer's adjustment table. Less volume also lowers the button: its first stop stays where it is and its upper stop comes down.
 
 | Quantity | Formula |
 | --- | --- |
-| Set volume in µl | 1000 + ring angle × 200 / 2π |
-| First stop: button position for the set volume | 0.00001504 × set volume |
-| Second stop: button position that empties the tip | first stop + 0.003 |
+| Set volume V in µl | 1000 + ring angle × 108 / 2π |
+| Upper stop of the button | 0.0147 × (1 − V / 1000) |
+| First stop: volume dispensed | 0.0147 |
+| Second stop: tip emptied | 0.0167 |
 
-The URDF only limits the button to the second stop at 1000 µl. A controller has to apply both stops for smaller volumes and return the button to 0. The digits on the display are printed and always read 1000. The inspection pose shows 950 µl, with the button at the first stop.
+The URDF only limits the button to the travel at 1000 µl. For smaller volumes a controller has to apply the upper stop.
+
+## Display
+
+The digits read from top to bottom. The last drum carries the even numbers and turns with the ring through a `<mimic>` element; an odd volume stands between two numbers. The other drums step like in a real counter, which a URDF cannot express, so a controller sets them:
+
+| Joint | Position for its digit d |
+| --- | --- |
+| `adjustable_pipette_thousands_drum_joint` | 0 shows 1, −0.628 shows 0 |
+| `adjustable_pipette_hundreds_drum_joint` | d × 0.6283 |
+| `adjustable_pipette_tens_drum_joint` | d × 0.6283 |
+
+All positions at 0 show 1000. The inspection pose shows 500 µl with the button at its first stop.
 
 ## Ejecting the tip
 
-| Step | Ejector | Tip |
-| --- | --- | --- |
-| Tip fitted | 0 | 0 |
-| Sleeve touches the tip | 0.0005 | 0 |
-| Tip clear of the cone | 0.009 | 0.0085 or more |
-
-Keep the tip position at least as far as the ejector position minus 0.0005, otherwise the sleeve runs into the tip. To drop the tip or fit another one, the consuming application has to detach or attach the tip link.
+The tip is a loose body: its joint is of the type `floating`, so it can be taken off and moved anywhere. The ejector sleeve reaches the fitted tip after 0.0008 and has pushed it 0.0072 down at its end position; the last part of the cone is slim enough for the tip to fall off.
+A program that has no `floating` joints must attach the tip at the origin of the body or leave it out. The tips of #177 fit too.
 
 ## Interaction frames
 
@@ -62,4 +75,4 @@ Keep the tip position at least as far as the ejector position minus 0.0005, othe
 
 The Z axes of `adjustable_pipette_tip_outlet` and `adjustable_pipette_tip_cone` point down, in the direction of flow. `adjustable_pipette_finger_hook` is the underside of the hook, where the pipette hangs on a holder.
 
-The URDF supplies geometry, articulation and frames. It does not model the liquid, the air cushion, the piston and springs inside the handle, the grip of the tip on the cone, or calibration.
+The URDF supplies geometry, articulation and frames. It does not model the liquid, the air cushion, the piston and springs inside the handle, the spring of the tip cone, the grip of the tip on the cone, or the adjustment behind the grey `ADJ` seal.

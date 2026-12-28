@@ -27,29 +27,35 @@ laboratory. The room, workbench and robot are not included.
 
 | ID | Directory | Model | Root frame |
 | --- | --- | --- | --- |
-| 174 | `bottle_top_dispenser` | Piston dispenser on a one-litre bottle: lifting head, volume slider, recirculation valve, tilting nozzle and closure cap | Bottle centre at the support surface |
-| 175 | `laboratory_bottle` | One-litre glass bottle with a screw cap that turns and lifts off, and a removable pouring ring | Bottle centre at the support surface |
-| 176 | `adjustable_pipette` | Hand-held 100–1000 µl pipette: push button, volume ring, tip ejector and disposable tip | Outlet of the fitted tip, pipette upright |
+| 174 | `bottle_top_dispenser` | Piston dispenser on a one-litre bottle: lifting head, volume slider, recirculation valve, bendable nozzle and closure cap; the dispenser comes off the bottle | Bottle centre at the support surface |
+| 175 | `laboratory_bottle` | One-litre glass bottle with a loose screw cap and a loose pouring ring | Bottle centre at the support surface |
+| 176 | `adjustable_pipette` | Hand-held 100–1000 µl pipette: push button, volume ring with a four-digit display, tip ejector and loose disposable tip | Outlet of the fitted tip, pipette upright |
 | 177 | `pipette_tip_rack` | Box with a hinged lid and 96 loose 1000 µl tips that fit #176 | Base centre at the support surface |
-| 178 | `refill_tip_rack` | Reusable base with a swappable insert and 96 loose 1250 µl tips | Base centre at the support surface |
-| 179 | `twist_button_pipette` | Hand-held 20–200 µl pipette: push button with volume dial and free cap, height-adjustable tip ejector and disposable tip | Outlet of the fitted tip, pipette upright |
-| 180 | `sample_cup` | Translucent 120 ml cup with a scale and a screw cap that turns and lifts off | Cup centre at the support surface |
-| 181 | `disposable_syringe` | Two-part 5 ml syringe with a Luer slip cone and a sliding plunger | Outlet of the Luer cone, syringe upright |
-| 182 | `syringe_filter` | Rigid 25 mm membrane filter whose inlet fits #181 | Outlet, filter upright |
+| 178 | `refill_tip_rack` | Reusable base with a loose, swappable rack and 96 loose 1250 µl tips | Base centre at the support surface |
+| 179 | `twist_button_pipette` | Hand-held 20–200 µl pipette: push button that sets the volume on a three-digit display, free cap, calibration lock, height-adjustable tip ejector and loose disposable tip | Outlet of the fitted tip, pipette upright |
+| 180 | `sample_cup` | Translucent 120 ml cup with a scale and a loose red screw cap | Cup centre at the support surface |
+| 181 | `disposable_syringe` | Two-part 5 ml syringe with a blue scale, a Luer slip cone and a sliding white plunger | Outlet of the Luer cone, syringe upright |
+| 182 | `syringe_filter` | Rigid 25 mm membrane filter with a clear inlet that fits #181 and a blue outlet half | Outlet, filter upright |
 | 183 | `autosampler_syringe` | Gas-tight 25 µl glass syringe with a fixed blunt needle and a sliding plunger | Tip of the needle, syringe upright |
-| 184 | `bench_meter` | pH and conductivity meter with touch keys, an arm with a level probe holder, three probes that lift out, and their cables | Housing centre at the support surface |
-| 185 | `gantry_autosampler` | Three-axis sampling gantry with the syringe #183, three drawers, two trays, four loose vials, a wash station, an injection valve, a hand terminal and the cables | Support surface below the middle of the beam |
+| 184 | `bench_meter` | pH and conductivity meter with touch keys, an arm with a level probe holder, and three loose probes with their cables | Housing centre at the support surface |
+| 185 | `gantry_autosampler` | Three-axis sampling gantry with a syringe adapter, three drawers, two loose trays, four loose vials, a wash station, an injection valve, a hand terminal and the cables; `with_syringe.urdf` has the syringe #183 in the adapter | Support surface below the middle of the beam |
 
 These devices are not placed in the assembled laboratory, so their `metadata.json`
 has no placement. The README in each folder describes its joints, frames and limits.
 
-- **Loose parts:** `contents.json` in #177, #178 and #185 lists the poses of tips or
-  vials that are not part of `model.urdf`. Spawn one `piece.urdf` per pose. The insert
-  of #178 is also available alone as `refill.urdf`, and a vial of #185 with a
-  removable cap as `vial.urdf`.
-- **Coupled joints:** #184 and #185 use URDF `<mimic>` joints, which keep the probe
-  holder level and let the cables follow. A loader that ignores `<mimic>` has to set
-  these joints itself.
+- **Loose parts:** parts that can be taken off and put down anywhere have `floating` joints: the
+  dispenser of #174, the cap and pouring ring of #175, the tips of #176 and #179, the rack of #178,
+  the cap of #180, the probes of #184 and the trays of #185. A loader without `floating` joints
+  must attach them at the frames that their README names.
+- **Contents:** `contents.json` in #177, #178 and #185 lists the poses of tips or vials that are
+  not part of `model.urdf`. Spawn one `piece.urdf` per pose. The rack of #178 is also available
+  alone as `refill.urdf`, and a vial of #185 with a removable cap as `vial.urdf`.
+- **Coupled joints:** #174, #176, #179, #184 and #185 use URDF `<mimic>` joints. They bend the
+  nozzle and the cap strap of #174, turn the last number drum of both pipettes, move the ejector
+  sleeve of #179 with its screw, keep the probe holder of #184 level, and move the upper needle
+  guide and the terminal cable of #185. A loader that ignores `<mimic>` has to set these joints itself.
+- **Syringe in the autosampler:** `gantry_autosampler/with_syringe.urdf` holds #183 in the adapter
+  of #185, with the plunger of the syringe following the plunger holder.
 
 ## Catalogue and previews
 

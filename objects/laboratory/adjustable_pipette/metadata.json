@@ -7,6 +7,10 @@
     "adjustable_pipette_button_joint",
     "adjustable_pipette_volume_ring_joint",
     "adjustable_pipette_ejector_joint",
+    "adjustable_pipette_thousands_drum_joint",
+    "adjustable_pipette_hundreds_drum_joint",
+    "adjustable_pipette_tens_drum_joint",
+    "adjustable_pipette_units_drum_joint",
     "adjustable_pipette_tip_joint"
   ],
   "assetRights": {

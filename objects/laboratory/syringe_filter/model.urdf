@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot name="syringe_filter">
   <link name="syringe_filter_housing">
-    <inertial><origin xyz="8.60326e-11 2.0089e-10 0.0140671" rpy="0 0 0"/><mass value="0.00400561"/><inertia ixx="2.57276e-07" ixy="0" ixz="0" iyy="2.57351e-07" iyz="0" izz="4.29559e-07"/></inertial>
+    <inertial><origin xyz="-4.33711e-10 6.47905e-10 0.0140671" rpy="0 0 0"/><mass value="0.00400561"/><inertia ixx="2.57285e-07" ixy="0" ixz="0" iyy="2.57359e-07" iyz="0" izz="4.29559e-07"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/syringe_filter_housing.glb"/></geometry></visual>
     <collision><origin xyz="0 0 0.004" rpy="0 0 0"/><geometry><cylinder radius="0.0021" length="0.008"/></geometry></collision>
     <collision><origin xyz="0 0 0.01" rpy="0 0 0"/><geometry><cylinder radius="0.013" length="0.004"/></geometry></collision>
