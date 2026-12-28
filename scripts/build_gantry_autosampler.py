@@ -25,7 +25,7 @@ from mathutils import Matrix, Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_autosampler_syringe as syringe  # noqa: E402
-from laboratory_model import (ALONG_NEG_Y, ROOT, Model, Pieces, bezier, box, build_scene, check_clearance, cut, cyl, export_glbs, extrude, finish,  # noqa: E402
+from laboratory_model import (ALONG_NEG_Y, PALETTE, ROOT, Model, Pieces, bezier, box, build_scene, check_clearance, cut, cyl, export_glbs, extrude, finish,  # noqa: E402
                               grid_bars, inspection, lathe, lettering, path_shapes, ring, rounded_box, run, set_pose, skin, spline, studio, thread, top_text, tube, urdf,
                               world_points)
 
@@ -285,17 +285,51 @@ def base_cables():
     return out + [("steel", lathe([(0, 0.0340), (0.0024, 0.0340), (0.0024, 0.0525), (0.0016, 0.0538), (0, 0.0538)], m @ Matrix.Translation((0, s * 0.0095, 0)), seg=20), True) for s in (-1, 1)]
 
 
+# The coil: distances along its axis from the pivot on the table (first turn, last turn, end inside the boot), radius and number of turns.
+COIL_SPAN, COIL_END, COIL_R, COIL_PITCH = (0.0400, 0.2580), COIL_L + 0.0220, 0.0077, 0.0056
+COIL_TURNS = round((COIL_SPAN[1] - COIL_SPAN[0]) / COIL_PITCH)
+
+
+def coil_axis():
+    """Direction of the coil from the pivot to the terminal."""
+    return (-COIL_D * math.cos(COIL_TILT) + Vector((0, 0, math.sin(COIL_TILT)))).normalized()
+
+
 def coil():
     """The part of the terminal cable that rises with the terminal: straight ends and a tight coil, from the pivot on."""
-    u = (-COIL_D * math.cos(COIL_TILT) + Vector((0, 0, math.sin(COIL_TILT)))).normalized()
-    v, r, (a, b), pitch, step = u.cross(Vector(Z)).normalized(), 0.0077, (0.0400, 0.2580), 0.0056, 16
-    w, n = u.cross(v), round((b - a) / pitch) * step
+    u = coil_axis()
+    v, r, (a, b), step = u.cross(Vector(Z)).normalized(), COIL_R, COIL_SPAN, 16
+    w, n = u.cross(v), COIL_TURNS * step
     path = [COIL_P + u * (a * i / 4) for i in range(4)]
     for i in range(n + 1):
         ramp, q = min(1, i / step, (n - i) / step), 2 * math.pi * i / step
         path.append(COIL_P + u * (a + (b - a) * i / n) + (v * math.sin(q) + w * math.cos(q)) * r * ramp)
-    end = (COIL_L + 0.0220) / math.cos(COIL_TILT)
+    end = COIL_END / math.cos(COIL_TILT)
     return [("coil", tube(path + [COIL_P + u * (b + (end - b) * i / 4) for i in range(1, 5)], 0.0025, 8), True)]
+
+
+# Real values of the cables. The parts lists of the instrument state the lengths of the spiral cable of the terminal (700 mm, 8 wires,
+# shielded), of the cable of the valve drive (760 mm), of the supply cable (2 m) and of the wash station (800 mm); the diameters were
+# measured in photos. The weight is that of LiYCY 8 x 0.14 from its data sheet (5.8 mm, 56 g/m), scaled to the diameter. The stiffnesses
+# are calculated from wires, insulation and sheath and hold to about a factor of 1.5.
+TERMINAL_WIRE = dict(length=0.7, mass_per_length=0.042, bending_stiffness=6.8e-4)
+CABLE_LENGTHS = {"valve": (0.76, 0.724), "wash": (0.8, 1.617), "power": (2.0, 0.471), "mains": (None, 0.151)}      # real and as drawn
+COIL_WIRE = 1.928                                                                                                  # wire in the loose part
+CABLE_ENDS = {"valve": "valve drive", "wash": "wash station", "power": "power supply", "mains": "power supply"}
+
+
+def cable_values():
+    """The cables of cables.json; only the coiled part of the terminal cable is loose."""
+    listed = {"length": "parts list", "diameter": "photo"}
+    loose = dict(anchor=f"{SLUG}_terminal_cable_anchor", outlet=f"{SLUG}_terminal_cable_outlet", length=round(COIL_END, 3),
+                 coil=dict(start=COIL_SPAN[0], end=COIL_SPAN[1], turns=COIL_TURNS, radius=COIL_R, stretch_stiffness=4.4, bending_stiffness=6.6e-5),
+                 color=[round(c, 3) for c in PALETTE["coil"]["color"]], replaces=[f"{SLUG}_terminal_cable"])
+    out = [dict(name=f"{SLUG}_terminal_cable", connects=[f"{SLUG}_terminal", "SER 3"], diameter=2 * CABLES["terminal"][1], **TERMINAL_WIRE,
+                sources=listed | {"mass_per_length": "similar cable", "bending_stiffness": "calculated"}, drawn_length=1.052, loose=loose)]
+    for name, (length, drawn) in CABLE_LENGTHS.items():
+        _, r, port, _ = CABLES[name]
+        out.append(dict(name=f"{SLUG}_{name}_cable", connects=[CABLE_ENDS[name], port or "mains plug"], diameter=2 * r, length=length, sources=listed if length else {"diameter": "photo"}, drawn_length=drawn))
+    return out
 
 
 def terminal_lead():
@@ -652,6 +686,11 @@ MIMIC = {"terminal_cable": ("terminal", COIL_FACTOR), "upper_guide": ("needle_gu
 CONTACTS = {frozenset(("terminal_cable", "terminal")), frozenset(("terminal_cable", "base"))}      # cable ends inside the boot and at the pivot
 
 
+def upright(direction):
+    """Roll, pitch and yaw that turn the Z axis into a direction."""
+    return tuple(direction.to_track_quat("Z", "Y").to_euler("XYZ"))
+
+
 def frames():
     """(name, link, position in the assembled object, rpy, purpose)"""
     down, front = (math.pi, 0, 0), (math.pi / 2, 0, 0)
@@ -665,6 +704,7 @@ def frames():
     out += [(f"tray_{k}_position_1", f"tray_{k}", (*hole(1, k), TRAY_Z + WELL_Z), (0, 0, 0), "sample_holder") for k in PLATE_Y]
     slope = (SLOPE, 0, 0)
     out += [("terminal_grip", "terminal", (TERMINAL[0] + T_SIZE[0] / 2, TERMINAL[1] + T_SIZE[1] / 2, 0.0110), (0, 0, 0), "grasp")] + [(k, "terminal", tuple(on_terminal(u + KEY_W / 2, (v0 + v1) / 2, 0.0002)), slope, "control") for k, (u, v0, v1) in KEYS.items()]
+    out += [("terminal_cable_anchor", "base", tuple(COIL_P), upright(coil_axis()), "cable_end"), ("terminal_cable_outlet", "terminal", tuple(BOOT + COIL_D * 0.0130), upright(COIL_D), "cable_end")]
     return out + [("jog_wheel_rim", "jog_wheel", tuple(on_terminal(*WHEEL, WHEEL_H / 2)), slope, "control"), ("select_button_top", "select_button", tuple(on_terminal(*WHEEL, WHEEL_H)), slope, "control")]
 
 
@@ -806,7 +846,7 @@ def build(with_syringe=False):
     located = [(n, link, tuple(a - b for a, b in zip(p, ORIGIN[link])), rpy, purpose) for n, link, p, rpy, purpose in frames()]
     vials = Pieces("2 ml screw vial with cap", vial_body() + vial_cap(), [cyl((0, 0, 0.0116), 0.0058, 0.0232), cyl((0, 0, 0.0247), 0.0042, 0.0030), cyl((0, 0, 0.0296), 0.0056, 0.0068)],
                    [[*hole(n, "front"), TRAY_Z + WELL_Z + 0.0002, 0, 0, 0, 1] for n in VIALS], [f"front_{n}" for n in VIALS], carrier="tray_front")
-    return Model(SLUG, parts, joints, located, shapes, poses, CONTACTS, vials, mimic)
+    return Model(SLUG, parts, joints, located, shapes, poses, CONTACTS, vials, mimic, cable_values(), {"terminal_cable": TERMINAL_WIRE["mass_per_length"] * COIL_WIRE})
 
 
 # ------------------------------------------------------------------------------------------ further files

@@ -4,6 +4,7 @@ A build script describes its object as a Model and calls run(model). That writes
 model.urdf, assets/*.glb and renders/{rest,open}.webp (rest only without joints) into objects/laboratory/<slug>/ and prints the
 size, joints and frames for objects/laboratory/collection.json on a line starting with ENTRY. Loose
 contents (Pieces) are separate bodies: piece.urdf is one of them, contents.json lists all their poses.
+cables.json lists the real values of the object's cables, for a program that lets the loose ones flex.
 
     blender --background --factory-startup --python scripts/<build script>.py -- [--no-render] [--out <folder>]
 """
@@ -49,6 +50,8 @@ class Model:
     contacts: set = field(default_factory=set)     # frozenset link pairs that touch by design
     pieces: Pieces | None = None
     mimic: dict = field(default_factory=dict)      # child link: (child link of the leading joint, multiplier)
+    cables: list = field(default_factory=list)     # one dict per cable, as cables.json lists them
+    weights: dict = field(default_factory=dict)    # link: mass that replaces the one of its solid parts
     show: Callable | None = None                   # show(objects, opened) hides and shows objects for the rest and the inspection
                                                    # position and returns them
 
@@ -709,6 +712,17 @@ def contents(model):
     return lines + ",\n".join("  " + json.dumps([round(v, 6) for v in q]) for q in p.poses) + "\n ]\n}\n"
 
 
+def cables(model):
+    """cables.json as text. Lengths and diameters are metres, masses kilograms per metre and bending stiffnesses N m^2."""
+    return json.dumps(dict(units="m, kg/m, N/m, N m^2", cables=model.cables), indent=1, ensure_ascii=False) + "\n"
+
+
+def weighed(mass, kilograms):
+    """Mass, centre and inertia of a link, scaled to a known mass."""
+    m, com, inr = mass
+    return kilograms, com, [[v * kilograms / m for v in row] for row in inr]
+
+
 def urdf(model, masses):
     out = ['<?xml version="1.0"?>', f'<robot name="{model.slug}">']
     for link, mass in masses.items():
@@ -786,6 +800,7 @@ def build_scene(model):
     scene = bpy.context.scene
     scene.unit_settings.system = "METRIC"
     masses = {link: inertia(p) for link, p in model.parts.items()}
+    masses |= {link: weighed(masses[link], kilograms) for link, kilograms in model.weights.items()}
     objs = {}
     for link, plist in model.parts.items():
         ob = bpy.data.objects.new(f"{model.slug}_{link}", link_mesh(f"{model.slug}_{link}", plist))
@@ -1031,6 +1046,8 @@ def run(model):
     if model.pieces:
         (folder / "piece.urdf").write_text(piece_urdf(model), encoding="utf-8")
         (folder / "contents.json").write_text(contents(model), encoding="utf-8")
+    if model.cables:
+        (folder / "cables.json").write_text(cables(model), encoding="utf-8")
     joints = [dict(name=f"{model.slug}_{k}_joint", type=j[1], lower=j[4], upper=j[5], inspect=None if j[1] == "floating" else inspection(model)[k]) for k, j in model.joints.items() if j[1] != "fixed"]
     frames = [dict(name=f"{model.slug}_{n}", link=f"{model.slug}_{p}", purpose=u) for n, p, _, _, u in model.frames]
     print("ENTRY " + json.dumps(dict(size=size, joints=joints, frames=frames, triangles=tris,

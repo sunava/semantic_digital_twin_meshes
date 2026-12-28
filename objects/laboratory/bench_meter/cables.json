@@ -1,0 +1,117 @@
+{
+ "units": "m, kg/m, N/m, N m^2",
+ "cables": [
+  {
+   "name": "bench_meter_ph_cable",
+   "connects": [
+    "bench_meter_ph_probe",
+    "bench_meter_ph_input"
+   ],
+   "diameter": 0.003,
+   "length": 1.0,
+   "mass_per_length": 0.0138,
+   "bending_stiffness": 0.00019,
+   "sources": {
+    "length": "maker",
+    "diameter": "maker",
+    "mass_per_length": "similar cable",
+    "bending_stiffness": "calculated"
+   },
+   "drawn_length": 0.997,
+   "loose": {
+    "anchor": "bench_meter_ph_cable_anchor",
+    "outlet": "bench_meter_ph_cable_outlet",
+    "length": 0.307,
+    "color": [
+     0.01,
+     0.01,
+     0.011
+    ],
+    "replaces": [
+     "bench_meter_ph_cable",
+     "bench_meter_ph_cable_middle",
+     "bench_meter_ph_cable_arm"
+    ]
+   }
+  },
+  {
+   "name": "bench_meter_ec_cable",
+   "connects": [
+    "bench_meter_ec_probe",
+    "bench_meter_ec_input"
+   ],
+   "diameter": 0.0038,
+   "length": 1.0,
+   "mass_per_length": 0.0229,
+   "bending_stiffness": 0.00022,
+   "sources": {
+    "length": "maker",
+    "diameter": "photo",
+    "mass_per_length": "similar cable",
+    "bending_stiffness": "calculated"
+   },
+   "drawn_length": 0.954,
+   "loose": {
+    "anchor": "bench_meter_ec_cable_anchor",
+    "outlet": "bench_meter_ec_cable_outlet",
+    "length": 0.366,
+    "color": [
+     0.01,
+     0.01,
+     0.011
+    ],
+    "replaces": [
+     "bench_meter_ec_cable",
+     "bench_meter_ec_cable_middle",
+     "bench_meter_ec_cable_arm"
+    ]
+   }
+  },
+  {
+   "name": "bench_meter_temperature_cable",
+   "connects": [
+    "bench_meter_temperature_probe",
+    "bench_meter_temperature_input"
+   ],
+   "diameter": 0.0022,
+   "length": 1.0,
+   "mass_per_length": 0.0064,
+   "bending_stiffness": 2.7e-05,
+   "sources": {
+    "length": "maker",
+    "diameter": "photo",
+    "mass_per_length": "similar cable",
+    "bending_stiffness": "calculated"
+   },
+   "drawn_length": 0.93,
+   "loose": {
+    "anchor": "bench_meter_temperature_cable_anchor",
+    "outlet": "bench_meter_temperature_cable_outlet",
+    "length": 0.329,
+    "color": [
+     0.76,
+     0.77,
+     0.77
+    ],
+    "replaces": [
+     "bench_meter_temperature_cable",
+     "bench_meter_temperature_cable_middle",
+     "bench_meter_temperature_cable_arm"
+    ]
+   }
+  },
+  {
+   "name": "bench_meter_power_cable",
+   "connects": [
+    "power adapter",
+    "bench_meter_power_input"
+   ],
+   "diameter": 0.003,
+   "length": null,
+   "sources": {
+    "diameter": "photo"
+   },
+   "drawn_length": 0.169
+  }
+ ]
+}

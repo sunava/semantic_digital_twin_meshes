@@ -69,7 +69,22 @@ On the instrument the upper needle guide only starts to move when the lower one 
 | Mains lead | power supply | mains plug, lying on the table |
 
 The cables are rigid and belong to the `gantry_autosampler_base` link, except for the coiled part, which is the link `gantry_autosampler_terminal_cable`. It turns about its far end on the table when the terminal is lifted, through a `<mimic>` element with the factor 3.428, and ends inside the cable boot of the terminal in every position. A loader that ignores `<mimic>` must set this joint itself.
-The cable therefore limits the terminal to the 0.1 of its joint. To carry the terminal further away, the consuming application has to detach it and hide or detach `gantry_autosampler_terminal_cable`.
+The cable therefore limits the terminal to the 0.1 of its joint. To carry the terminal further away, the consuming application has to detach it, hide `gantry_autosampler_terminal_cable` and let a flexible cable hang from `gantry_autosampler_terminal_cable_anchor` on the table to `gantry_autosampler_terminal_cable_outlet` in the cable boot. The Z axes of these frames point the way the cable leaves them.
+
+`cables.json` lists the values of the cables:
+
+| Cable | Real length | Drawn length | Diameter |
+| --- | --- | --- | --- |
+| Terminal cable, partly coiled | 0.70 m | 1.05 m | 5.0 mm |
+| Valve cable | 0.76 m | 0.72 m | 4.4 mm |
+| Wash station cable | 0.80 m | 1.62 m | 8.4 mm |
+| Supply cable | 2.00 m | 0.47 m | 4.4 mm |
+| Mains lead | not known | 0.15 m | 6.0 mm |
+
+- **Real length**: from the parts lists of the instrument. They do not say whether the 0.70 m of the spiral cable are relaxed or stretched. The cable of the wash station in the photos is coiled and longer than the listed one, and the model follows the photos. The supply cable and the mains lead are drawn shortened.
+- **Diameter**: measured in photos.
+- **Coil**: 39 turns with a radius of 7.7 mm, 0.218 m long at rest. Its wire weighs 42 g/m, scaled from the data sheet of LiYCY 8 × 0.14 mm², so the loose part weighs 81 g.
+- **Stiffness**: calculated from the wires, the insulation and the sheath, right to about a factor of 1.5: 6.8 × 10⁻⁴ N·m² for the wire, which makes 4.4 N/m for stretching the whole coil.
 The wiring of the moving axes runs inside the housings and is not modelled.
 
 ## Moving the needle
@@ -138,6 +153,8 @@ The vial is closed in the collision model of `piece.urdf`. To let the needle go 
 | `gantry_autosampler_f4_key` | `gantry_autosampler_terminal` | control |
 | `gantry_autosampler_esc_key` | `gantry_autosampler_terminal` | control |
 | `gantry_autosampler_stop_key` | `gantry_autosampler_terminal` | control |
+| `gantry_autosampler_terminal_cable_anchor` | `gantry_autosampler_base` | cable_end |
+| `gantry_autosampler_terminal_cable_outlet` | `gantry_autosampler_terminal` | cable_end |
 | `gantry_autosampler_jog_wheel_rim` | `gantry_autosampler_jog_wheel` | control |
 | `gantry_autosampler_select_button_top` | `gantry_autosampler_select_button` | control |
 

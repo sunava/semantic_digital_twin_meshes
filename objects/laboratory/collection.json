@@ -1831,6 +1831,16 @@
           "purpose": "control"
         },
         {
+          "name": "gantry_autosampler_terminal_cable_anchor",
+          "link": "gantry_autosampler_base",
+          "purpose": "cable_end"
+        },
+        {
+          "name": "gantry_autosampler_terminal_cable_outlet",
+          "link": "gantry_autosampler_terminal",
+          "purpose": "cable_end"
+        },
+        {
           "name": "gantry_autosampler_jog_wheel_rim",
           "link": "gantry_autosampler_jog_wheel",
           "purpose": "control"

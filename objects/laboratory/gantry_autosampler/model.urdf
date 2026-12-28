@@ -412,7 +412,7 @@
     <collision><origin xyz="-0.09645 -0.0882 0.0112" rpy="0 1.5708 2.2143"/><geometry><cylinder radius="0.0062" length="0.032"/></geometry></collision>
   </link>
   <link name="gantry_autosampler_terminal_cable">
-    <inertial><origin xyz="0.0896027 -0.11947 0.000301483" rpy="0 0 0"/><mass value="0.0402431"/><inertia ixx="0.000114146" ixy="8.38435e-05" ixz="-2.2451e-07" iyy="6.52345e-05" iyz="2.99351e-07" izz="0.000177025"/></inertial>
+    <inertial><origin xyz="0.0896027 -0.11947 0.000301483" rpy="0 0 0"/><mass value="0.080976"/><inertia ixx="0.000229681" ixy="0.000168707" ixz="-4.51752e-07" iyy="0.000131263" iyz="6.02346e-07" izz="0.000356204"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/gantry_autosampler_terminal_cable.glb"/></geometry></visual>
     <collision><origin xyz="0.0893998 -0.1192 0.000319284" rpy="0 1.56865 -0.927295"/><geometry><cylinder radius="0.0102" length="0.218"/></geometry></collision>
   </link>
@@ -575,6 +575,10 @@
   <joint name="gantry_autosampler_esc_key_fixed" type="fixed"><parent link="gantry_autosampler_terminal"/><child link="gantry_autosampler_esc_key"/><origin xyz="-0.03495 -0.0384204 0.0225533" rpy="0.023336 0 0"/></joint>
   <link name="gantry_autosampler_stop_key"><inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1e-06"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial></link>
   <joint name="gantry_autosampler_stop_key_fixed" type="fixed"><parent link="gantry_autosampler_terminal"/><child link="gantry_autosampler_stop_key"/><origin xyz="0.03395 -0.0376207 0.022572" rpy="0.023336 0 0"/></joint>
+  <link name="gantry_autosampler_terminal_cable_anchor"><inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1e-06"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial></link>
+  <joint name="gantry_autosampler_terminal_cable_anchor_fixed" type="fixed"><parent link="gantry_autosampler_base"/><child link="gantry_autosampler_terminal_cable_anchor"/><origin xyz="-0.426 -0.144 0.0106" rpy="1.56865 -1.32994e-08 0.643501"/></joint>
+  <link name="gantry_autosampler_terminal_cable_outlet"><inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1e-06"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial></link>
+  <joint name="gantry_autosampler_terminal_cable_outlet_fixed" type="fixed"><parent link="gantry_autosampler_terminal"/><child link="gantry_autosampler_terminal_cable_outlet"/><origin xyz="-0.09285 -0.093 0.0112" rpy="1.5708 1.26616e-07 -2.49809"/></joint>
   <link name="gantry_autosampler_jog_wheel_rim"><inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1e-06"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial></link>
   <joint name="gantry_autosampler_jog_wheel_rim_fixed" type="fixed"><parent link="gantry_autosampler_jog_wheel"/><child link="gantry_autosampler_jog_wheel_rim"/><origin xyz="0 -0.000151664 0.00649823" rpy="0.023336 0 0"/></joint>
   <link name="gantry_autosampler_select_button_top"><inertial><origin xyz="0 0 0" rpy="0 0 0"/><mass value="1e-06"/><inertia ixx="1e-12" ixy="0" ixz="0" iyy="1e-12" iyz="0" izz="1e-12"/></inertial></link>

@@ -139,39 +139,39 @@
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_elbow_cables.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_ph_cable">
-    <inertial><origin xyz="-0.0093 -0.0429017 0.0683958" rpy="0 0 0"/><mass value="0.000302027"/><inertia ixx="6.08224e-08" ixy="0" ixz="0" iyy="1.77761e-08" iyz="-2.69593e-08" izz="4.33708e-08"/></inertial>
+    <inertial><origin xyz="-0.0093 -0.0429017 0.0683958" rpy="0 0 0"/><mass value="0.000556819"/><inertia ixx="1.12132e-07" ixy="0" ixz="0" iyy="3.27721e-08" iyz="-4.97023e-08" izz="7.99586e-08"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ph_cable.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_ph_cable_middle">
-    <inertial><origin xyz="-0.00930007 -0.0237176 0.0775776" rpy="0 0 0"/><mass value="0.000244875"/><inertia ixx="3.53771e-08" ixy="0" ixz="0" iyy="3.37575e-09" iyz="-9.73829e-09" izz="3.2254e-08"/></inertial>
+    <inertial><origin xyz="-0.00930007 -0.0237176 0.0775776" rpy="0 0 0"/><mass value="0.000451453"/><inertia ixx="6.52214e-08" ixy="0" ixz="0" iyy="6.22355e-09" iyz="-1.79535e-08" izz="5.94637e-08"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ph_cable_middle.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_ph_cable_arm">
-    <inertial><origin xyz="-0.00706535 -0.11316 -0.0178523" rpy="0 0 0"/><mass value="0.000665722"/><inertia ixx="7.28495e-07" ixy="-5.01861e-08" ixz="1.71133e-08" iyy="7.30696e-08" iyz="1.94203e-07" izz="6.6527e-07"/></inertial>
+    <inertial><origin xyz="-0.00706535 -0.11316 -0.0178523" rpy="0 0 0"/><mass value="0.00122733"/><inertia ixx="1.34306e-06" ixy="-9.25234e-08" ixz="3.15502e-08" iyy="1.34711e-07" iyz="3.58033e-07" izz="1.2265e-06"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ph_cable_arm.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_ec_cable">
-    <inertial><origin xyz="0.0093 -0.0435064 0.067792" rpy="0 0 0"/><mass value="0.000502042"/><inertia ixx="1.07903e-07" ixy="0" ixz="0" iyy="3.38529e-08" iyz="-4.83383e-08" izz="7.49163e-08"/></inertial>
+    <inertial><origin xyz="0.0093 -0.0435064 0.067792" rpy="0 0 0"/><mass value="0.000945053"/><inertia ixx="2.03119e-07" ixy="1.01489e-12" ixz="0" iyy="6.37253e-08" iyz="-9.09931e-08" izz="1.41024e-07"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ec_cable.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_ec_cable_middle">
-    <inertial><origin xyz="0.00929999 -0.0237188 0.0775804" rpy="0 0 0"/><mass value="0.000396287"/><inertia ixx="5.73911e-08" ixy="0" ixz="0" iyy="5.7119e-09" iyz="-1.57269e-08" izz="5.23411e-08"/></inertial>
+    <inertial><origin xyz="0.00929999 -0.0237188 0.0775804" rpy="0 0 0"/><mass value="0.000745978"/><inertia ixx="1.08034e-07" ixy="0" ixz="0" iyy="1.07522e-08" iyz="-2.96046e-08" izz="9.8528e-08"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ec_cable_middle.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_ec_cable_arm">
-    <inertial><origin xyz="0.00686698 -0.113264 -0.0177289" rpy="0 0 0"/><mass value="0.0010846"/><inertia ixx="1.18094e-06" ixy="8.89223e-08" ixz="-3.00037e-08" iyy="1.18475e-07" iyz="3.11876e-07" izz="1.08199e-06"/></inertial>
+    <inertial><origin xyz="0.00686698 -0.113264 -0.0177289" rpy="0 0 0"/><mass value="0.00204167"/><inertia ixx="2.22302e-06" ixy="1.67389e-07" ixz="-5.64796e-08" iyy="2.2302e-07" iyz="5.87082e-07" izz="2.03676e-06"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_ec_cable_arm.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_temperature_cable">
-    <inertial><origin xyz="2.41618e-09 -0.0241709 0.043609" rpy="0 0 0"/><mass value="0.000107391"/><inertia ixx="9.08105e-09" ixy="0" ixz="0" iyy="2.61553e-09" iyz="-3.87078e-09" izz="6.52759e-09"/></inertial>
+    <inertial><origin xyz="2.41618e-09 -0.0241709 0.043609" rpy="0 0 0"/><mass value="0.000183616"/><inertia ixx="1.55266e-08" ixy="0" ixz="0" iyy="4.47199e-09" iyz="-6.61821e-09" izz="1.11608e-08"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_temperature_cable.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_temperature_cable_middle">
-    <inertial><origin xyz="-1.26634e-09 -0.0113499 0.0491619" rpy="0 0 0"/><mass value="8.06954e-05"/><inertia ixx="4.51636e-09" ixy="0" ixz="0" iyy="2.87577e-10" iyz="-9.71903e-10" izz="4.27292e-09"/></inertial>
+    <inertial><origin xyz="-1.26634e-09 -0.0113499 0.0491619" rpy="0 0 0"/><mass value="0.000137972"/><inertia ixx="7.72201e-09" ixy="0" ixz="0" iyy="4.91695e-10" iyz="-1.66174e-09" izz="7.30577e-09"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_temperature_cable_middle.glb"/></geometry></visual>
   </link>
   <link name="bench_meter_temperature_cable_arm">
-    <inertial><origin xyz="-0.00020338 -0.106972 -0.0385051" rpy="0 0 0"/><mass value="0.000291038"/><inertia ixx="2.30043e-07" ixy="1.60267e-09" ixz="1.53772e-10" iyy="4.43371e-09" iyz="-1.57977e-08" izz="2.25785e-07"/></inertial>
+    <inertial><origin xyz="-0.00020338 -0.106972 -0.0385051" rpy="0 0 0"/><mass value="0.000497613"/><inertia ixx="3.93324e-07" ixy="2.74022e-09" ixz="2.62916e-10" iyy="7.5807e-09" iyz="-2.70107e-08" izz="3.86043e-07"/></inertial>
     <visual><origin xyz="0 0 0" rpy="0 0 0"/><geometry><mesh filename="assets/bench_meter_temperature_cable_arm.glb"/></geometry></visual>
   </link>
   <joint name="bench_meter_power_button_joint" type="prismatic">

@@ -20,7 +20,7 @@ import bpy
 from mathutils import Matrix, Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from laboratory_model import Model, ball, box, curve, cut, cyl, finish, glyphs, lathe, material, rounded_box, run, skin, spline, tube  # noqa: E402
+from laboratory_model import PALETTE, Model, ball, box, curve, cut, cyl, finish, glyphs, inertia, lathe, material, rounded_box, run, skin, spline, tube  # noqa: E402
 
 X, NEG_X, Z = (1, 0, 0), (-1, 0, 0), (0, 0, 1)
 ALONG_X = Matrix.Rotation(math.pi / 2, 4, "Y")         # local Z -> +X
@@ -779,12 +779,51 @@ def show(objs, opened):
     return list(states)
 
 
+# ------------------------------------------------------------------------------------------ cable values
+# Real values of the cables. The makers of the probes and of the meter state the lengths and, for a cable with a BNC plug, 3.0 mm;
+# the other diameters were measured in photos. The weights are those of similar cables from data sheets, scaled to the diameter:
+# RG 174 (2.8 mm, 12 g/m), LiYCY 6 x 0.14 (4.9 mm, 38 g/m) and LiYCY 2 x 0.14 (3.9 mm, 20 g/m). The bending stiffnesses are sums
+# over wires, insulation and sheath and hold to about a factor of 1.5.
+CABLE_VALUES = {"ph_probe": dict(length=1.0, mass_per_length=0.0138, bending_stiffness=1.9e-4), "ec_probe": dict(length=1.0, mass_per_length=0.0229, bending_stiffness=2.2e-4),
+                "temperature_probe": dict(length=1.0, mass_per_length=0.0064, bending_stiffness=2.7e-5)}
+CABLE_SOURCES = {"length": "maker", "diameter": "maker", "mass_per_length": "similar cable", "bending_stiffness": "calculated"}
+# at zero, along the paths above: from the plug to the last clip of the arm, and from there to the probe
+ROUTED = {"ph_probe": (0.835, 0.162), "ec_probe": (0.791, 0.163), "temperature_probe": (0.802, 0.128)}
+POWER_ROUTED = 0.169
+
+
+def slack(k):
+    """Cable the turn around the foot gives when it is pulled out: it takes 300 degrees of the ring instead of the direct 60."""
+    return RING_R[k] * math.radians(300 - 60)
+
+
+def cable_values():
+    """The cables of cables.json; a loose one hangs from its anchor on the arm to its outlet on the probe."""
+    out = []
+    for k, name in CABLE.items():
+        values, (routed, free) = CABLE_VALUES[k], ROUTED[k]
+        out.append(dict(name=f"bench_meter_{name}", connects=[f"bench_meter_{k}", f"bench_meter_{k.replace('_probe', '_input')}"], diameter=2 * CABLE_R[k], **values,
+                        sources=CABLE_SOURCES | ({} if k == "ph_probe" else {"diameter": "photo"}), drawn_length=round(routed + free, 3),
+                        loose=dict(anchor=f"bench_meter_{name}_anchor", outlet=f"bench_meter_{name}_outlet", length=round(values["length"] - routed + slack(k), 3),
+                                   color=[round(c, 3) for c in PALETTE[CABLE_MAT[k]]["color"]], replaces=[f"bench_meter_{name}{piece}" for piece in ("", "_middle", "_arm")])))
+    return out + [dict(name="bench_meter_power_cable", connects=["power adapter", "bench_meter_power_input"], diameter=0.0030, length=None, sources=dict(diameter="photo"), drawn_length=POWER_ROUTED)]
+
+
+def cable_weights(model):
+    """Mass of the rigid pieces of each loose cable: together they weigh as much as the cable they stand for."""
+    out = {}
+    for k, name in CABLE.items():
+        solid = {link: inertia(model[link])[0] for link in (name, f"{name}_middle", f"{name}_arm")}
+        out |= {link: CABLE_VALUES[k]["mass_per_length"] * ROUTED[k][1] * m / sum(solid.values()) for link, m in solid.items()}
+    return out
+
+
 def main():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     with_cables = "--no-cables" not in sys.argv
     shapes = collisions()
     model = parts(with_cables)
-    more = dict(joints=JOINTS | CABLE_JOINTS, mimic=MIMIC | CABLE_MIMIC, contacts=CONTACTS, show=show) if with_cables else dict(joints=JOINTS, mimic=MIMIC, contacts=SPRINGS)
+    more = dict(joints=JOINTS | CABLE_JOINTS, mimic=MIMIC | CABLE_MIMIC, contacts=CONTACTS, show=show, cables=cable_values(), weights=cable_weights(model)) if with_cables else dict(joints=JOINTS, mimic=MIMIC, contacts=SPRINGS)
     run(Model("bench_meter", model, frames=FRAMES, collisions={link: shapes.get(link, []) for link in model}, sweeps=sweeps(), **more))
 
 

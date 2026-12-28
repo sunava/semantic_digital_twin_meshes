@@ -16,7 +16,7 @@ Use a unique URDF parser prefix for each instance.
 Size: the housing is 160 mm wide, 231 mm deep and 94 mm high. With the arm, the probes, the cables and the power adapter the meter is 259 mm wide, 378 mm deep and 272 mm high at zero joint positions.
 The dimensions of the housing come from the drawings in the manual. Those of the arm and the probes were measured in photos and are accurate to about 2 mm. The depth of the rear panel, the power adapter, the path of the cables and the limits of the joints are estimates.
 Collision uses boxes and cylinders. The hole and the two clips of the probe holder are open, with a ledge at the bottom that carries the probes. The collision cylinders of the pH electrode's cap and of the temperature probe's grip are 0.4 mm thinner than the parts, so that the probes slide out of the holder even when they are pulled at a slant. The rear connectors, the plugs, the springs and the cables have no collision shapes.
-Masses/inertias are approximate model parameters (housing with power adapter and rear cables 1.16 kg, arm with probes 0.23 kg), not manufacturer specifications.
+Masses/inertias are approximate model parameters (housing with power adapter and rear cables 1.16 kg, arm with probes 0.23 kg), not manufacturer specifications. The rigid pieces of the loose cables weigh as much as the real cable they stand for.
 
 ## Taking the probes out
 
@@ -24,7 +24,7 @@ The three probes are loose bodies: their joints are of the type `floating`, so a
 Lift the pH electrode or the conductivity probe by 60 mm, until its cap is above the clip; then its thin shaft fits through the open front of the clip. The temperature probe comes out of its hole straight up, by 160 mm.
 To put a probe back, place its link at the pose of its seat frame, for example `bench_meter_ph_probe_seat`. A program that has no `floating` joints must attach the probes at these frames.
 
-Between the arm and each probe the cable consists of three rigid pieces, for the pH electrode `bench_meter_ph_cable`, `bench_meter_ph_cable_middle` and `bench_meter_ph_cable_arm`. They belong to the seated probe. When the probe leaves its seat, hide them and draw a flexible cable from `bench_meter_ph_cable_anchor`, at the last clip of the arm, to `bench_meter_ph_cable_outlet` on the probe. It is about 0.2 m long when the probe is seated.
+Between the arm and each probe the cable consists of three rigid pieces, for the pH electrode `bench_meter_ph_cable`, `bench_meter_ph_cable_middle` and `bench_meter_ph_cable_arm`. They belong to the seated probe. When the probe leaves its seat, hide them and let a flexible cable hang from `bench_meter_ph_cable_anchor`, at the last clip of the arm, to `bench_meter_ph_cable_outlet` on the probe. `cables.json` has its length, weight and stiffness (see [Cables](#cables)).
 
 ## The level probe holder
 
@@ -73,6 +73,21 @@ Not every combination is free: with low arm positions the tips reach below the s
 
 Each probe has its own cable to its connector on the rear: pH electrode to `bench_meter_ph_input`, conductivity probe to `bench_meter_ec_input`, temperature probe to `bench_meter_temperature_input`. A fourth cable connects `bench_meter_power_input` with the power adapter, which lies on the table behind the housing and belongs to the `bench_meter_body` link.
 The cables run through three clips on the upper arm, over the elbow, down behind the lower arm and in one turn around the foot. They are rigid parts of the links and stay connected in every pose: where a cable crosses a pivot it runs in a circle around the axis, and the pieces slide along each other.
+
+`cables.json` lists the values of the cables for a program that lets the loose ones flex. The Z axes of the anchor and outlet frames point the way the cable leaves them.
+
+| Cable | Length | Diameter | Weight | Bending stiffness | Loose length |
+| --- | --- | --- | --- | --- | --- |
+| pH electrode | 1.0 m | 3.0 mm | 13.8 g/m | 1.9 × 10⁻⁴ N·m² | 0.307 m |
+| Conductivity probe | 1.0 m | 3.8 mm | 22.9 g/m | 2.2 × 10⁻⁴ N·m² | 0.366 m |
+| Temperature probe | 1.0 m | 2.2 mm | 6.4 g/m | 2.7 × 10⁻⁵ N·m² | 0.329 m |
+| Power adapter | not known | 3.0 mm | – | – | – |
+
+- **Length**: stated by the maker for each of the three probes. The model draws 1.00, 0.95 and 0.93 m of it.
+- **Diameter**: the maker states 3.0 mm for its cables with a BNC plug, and the photos agree. The other diameters were measured in photos.
+- **Weight**: taken from the data sheets of similar cables and scaled to the diameter: RG 174 for the pH electrode, LiYCY 6 × 0.14 mm² for the conductivity probe, LiYCY 2 × 0.14 mm² for the temperature probe.
+- **Bending stiffness**: calculated from the wires, the insulation and the sheath, right to about a factor of 1.5. No measured value was found.
+- **Loose length**: from the last clip to the probe once the turn around the foot is pulled out. With that turn in place only 0.17 to 0.21 m are left, and a probe hardly gets out of the holder.
 
 ## Interaction frames
 
