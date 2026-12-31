@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="large_sofa">
+  <link name="large_sofa">
+    <collision name="left_arm">
+      <origin xyz="-0.935 0 0.43995" rpy="0 0 0" />
+      <geometry>
+        <box size="0.17 0.7874 0.5679" />
+      </geometry>
+    </collision>
+    <collision name="left_front_blade">
+      <origin xyz="-0.8465 -0.3707 0.1345" rpy="0 0 0" />
+      <geometry>
+        <box size="0.007 0.04 0.261" />
+      </geometry>
+    </collision>
+    <collision name="left_front_glide">
+      <origin xyz="-0.8465 -0.3707 0.002" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.046 0.004" />
+      </geometry>
+    </collision>
+    <collision name="left_back_blade">
+      <origin xyz="-0.8465 0.3707 0.32" rpy="0 0 0" />
+      <geometry>
+        <box size="0.007 0.04 0.632" />
+      </geometry>
+    </collision>
+    <collision name="left_back_glide">
+      <origin xyz="-0.8465 0.3707 0.002" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.046 0.004" />
+      </geometry>
+    </collision>
+    <collision name="left_runner">
+      <origin xyz="-0.8465 0 0.168" rpy="0 0 0" />
+      <geometry>
+        <box size="0.007 0.7014 0.024" />
+      </geometry>
+    </collision>
+    <collision name="right_arm">
+      <origin xyz="0.935 0 0.43995" rpy="0 0 0" />
+      <geometry>
+        <box size="0.17 0.7874 0.5679" />
+      </geometry>
+    </collision>
+    <collision name="right_front_blade">
+      <origin xyz="0.8465 -0.3707 0.1345" rpy="0 0 0" />
+      <geometry>
+        <box size="0.007 0.04 0.261" />
+      </geometry>
+    </collision>
+    <collision name="right_front_glide">
+      <origin xyz="0.8465 -0.3707 0.002" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.046 0.004" />
+      </geometry>
+    </collision>
+    <collision name="right_back_blade">
+      <origin xyz="0.8465 0.3707 0.32" rpy="0 0 0" />
+      <geometry>
+        <box size="0.007 0.04 0.632" />
+      </geometry>
+    </collision>
+    <collision name="right_back_glide">
+      <origin xyz="0.8465 0.3707 0.002" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.046 0.004" />
+      </geometry>
+    </collision>
+    <collision name="right_runner">
+      <origin xyz="0.8465 0 0.168" rpy="0 0 0" />
+      <geometry>
+        <box size="0.007 0.7014 0.024" />
+      </geometry>
+    </collision>
+    <collision name="seat_1">
+      <origin xyz="-0.562 0 0.2885" rpy="0 0 0" />
+      <geometry>
+        <box size="0.562 0.7814 0.265" />
+      </geometry>
+    </collision>
+    <collision name="back_1">
+      <origin xyz="-0.562 0.2977 0.58395" rpy="0 0 0" />
+      <geometry>
+        <box size="0.562 0.18 0.2799" />
+      </geometry>
+    </collision>
+    <collision name="seat_2">
+      <origin xyz="0 0 0.2885" rpy="0 0 0" />
+      <geometry>
+        <box size="0.562 0.7814 0.265" />
+      </geometry>
+    </collision>
+    <collision name="back_2">
+      <origin xyz="0 0.2977 0.58395" rpy="0 0 0" />
+      <geometry>
+        <box size="0.562 0.18 0.2799" />
+      </geometry>
+    </collision>
+    <collision name="seat_3">
+      <origin xyz="0.562 0 0.2885" rpy="0 0 0" />
+      <geometry>
+        <box size="0.562 0.7814 0.265" />
+      </geometry>
+    </collision>
+    <collision name="back_3">
+      <origin xyz="0.562 0.2977 0.58395" rpy="0 0 0" />
+      <geometry>
+        <box size="0.562 0.18 0.2799" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0.04591090711 0.3643704036" rpy="0 0 0" />
+      <mass value="52.1862916" />
+      <inertia ixx="4.23892445" ixy="0" ixz="0" iyy="23.0243333" iyz="-0.493205961" izz="24.745181" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/large_sofa.glb" />
+      </geometry>
+    </visual>
+  </link>
+</robot>

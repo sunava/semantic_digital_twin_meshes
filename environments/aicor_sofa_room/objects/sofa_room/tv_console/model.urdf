@@ -1,0 +1,463 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="tv_console">
+  <link name="tv_console">
+    <collision name="side_0">
+      <origin xyz="-1.191 0.03 0.309" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.37 0.546" />
+      </geometry>
+    </collision>
+    <collision name="foot_0_0">
+      <origin xyz="-1.191 -0.133 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="foot_0_1">
+      <origin xyz="-1.191 0.193 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="side_1">
+      <origin xyz="-0.4 0.03 0.309" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.37 0.546" />
+      </geometry>
+    </collision>
+    <collision name="foot_1_0">
+      <origin xyz="-0.4 -0.133 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="foot_1_1">
+      <origin xyz="-0.4 0.193 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="side_2">
+      <origin xyz="0.4 0.03 0.309" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.37 0.546" />
+      </geometry>
+    </collision>
+    <collision name="foot_2_0">
+      <origin xyz="0.4 -0.133 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="foot_2_1">
+      <origin xyz="0.4 0.193 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="side_3">
+      <origin xyz="1.191 0.03 0.309" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.37 0.546" />
+      </geometry>
+    </collision>
+    <collision name="foot_3_0">
+      <origin xyz="1.191 -0.133 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="foot_3_1">
+      <origin xyz="1.191 0.193 0.018" rpy="0 0 0" />
+      <geometry>
+        <box size="0.018 0.023 0.036" />
+      </geometry>
+    </collision>
+    <collision name="board_0">
+      <origin xyz="0 0.03 0.045" rpy="0 0 0" />
+      <geometry>
+        <box size="2.4 0.37 0.018" />
+      </geometry>
+    </collision>
+    <collision name="board_1">
+      <origin xyz="0 0.03 0.403" rpy="0 0 0" />
+      <geometry>
+        <box size="2.4 0.37 0.018" />
+      </geometry>
+    </collision>
+    <collision name="board_2">
+      <origin xyz="0 0.03 0.59" rpy="0 0 0" />
+      <geometry>
+        <box size="2.4 0.37 0.018" />
+      </geometry>
+    </collision>
+    <collision name="back">
+      <origin xyz="0 0.208 0.313" rpy="0 0 0" />
+      <geometry>
+        <box size="2.364 0.014 0.536" />
+      </geometry>
+    </collision>
+    <collision name="centre_shelf">
+      <origin xyz="0 0.023 0.224" rpy="0 0 0" />
+      <geometry>
+        <box size="0.782 0.356 0.016" />
+      </geometry>
+    </collision>
+    <collision name="top_left">
+      <origin xyz="-0.8 0.03 0.5995" rpy="0 0 0" />
+      <geometry>
+        <box size="0.795 0.367 0.001" />
+      </geometry>
+    </collision>
+    <collision name="guide_left_left">
+      <origin xyz="-1.181 0.022 0.472" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.34 0.018" />
+      </geometry>
+    </collision>
+    <collision name="guide_left_right">
+      <origin xyz="-0.419 0.022 0.472" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.34 0.018" />
+      </geometry>
+    </collision>
+    <collision name="top_centre">
+      <origin xyz="0 0.03 0.5995" rpy="0 0 0" />
+      <geometry>
+        <box size="0.795 0.367 0.001" />
+      </geometry>
+    </collision>
+    <collision name="guide_centre_left">
+      <origin xyz="-0.381 0.022 0.472" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.34 0.018" />
+      </geometry>
+    </collision>
+    <collision name="guide_centre_right">
+      <origin xyz="0.381 0.022 0.472" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.34 0.018" />
+      </geometry>
+    </collision>
+    <collision name="top_right">
+      <origin xyz="0.8 0.03 0.5995" rpy="0 0 0" />
+      <geometry>
+        <box size="0.795 0.367 0.001" />
+      </geometry>
+    </collision>
+    <collision name="guide_right_left">
+      <origin xyz="0.419 0.022 0.472" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.34 0.018" />
+      </geometry>
+    </collision>
+    <collision name="guide_right_right">
+      <origin xyz="1.181 0.022 0.472" rpy="0 0 0" />
+      <geometry>
+        <box size="0.008 0.34 0.018" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="1.668775506e-17 0.06551489046 0.3291586347" rpy="0 0 0" />
+      <mass value="48.2336713" />
+      <inertia ixx="2.58759731" ixy="4.33680869e-18" ixz="0" iyy="26.3198137" iyz="0.0266507292" izz="25.1072665" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/tv_console.glb" />
+      </geometry>
+    </visual>
+  </link>
+  <link name="tv_console_left_drawer">
+    <collision name="tv_console_left_drawer_face">
+      <origin xyz="0 0.009 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.79 0.018 0.168" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_bottom">
+      <origin xyz="0 0.19 -0.068" rpy="0 0 0" />
+      <geometry>
+        <box size="0.752 0.344 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_back">
+      <origin xyz="0 0.356 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.752 0.012 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_left_wall">
+      <origin xyz="-0.37 0.184 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.332 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_right_wall">
+      <origin xyz="0.37 0.184 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.332 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_handle">
+      <origin xyz="0 -0.032 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.146 0.012 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_post_a">
+      <origin xyz="-0.064 -0.013 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_drawer_post_b">
+      <origin xyz="0.064 -0.013 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0.1454947244 -0.02433453128" rpy="0 0 0" />
+      <mass value="4.6211858" />
+      <inertia ixx="0.0979472843" ixy="0" ixz="0" iyy="0.285490184" iyz="0.00469375089" izz="0.361880979" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/tv_console_left_drawer.glb" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="tv_console_left_drawer_joint" type="prismatic">
+    <parent link="tv_console" />
+    <child link="tv_console_left_drawer" />
+    <origin xyz="-0.8 -0.177 0.497" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.32" effort="80" velocity="0.25" />
+    <dynamics damping="4" friction="0.15" />
+  </joint>
+  <link name="tv_console_left_flap">
+    <collision name="tv_console_left_flap_flap">
+      <origin xyz="0 0.009 0.171" rpy="0 0 0" />
+      <geometry>
+        <box size="0.79 0.018 0.342" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_flap_handle">
+      <origin xyz="0 -0.032 0.279" rpy="0 0 0" />
+      <geometry>
+        <box size="0.146 0.012 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_flap_post_a">
+      <origin xyz="-0.064 -0.013 0.279" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_left_flap_post_b">
+      <origin xyz="0.064 -0.013 0.279" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0.00839631125 0.1727802327" rpy="0 0 0" />
+      <mass value="3.0657434" />
+      <inertia ixx="0.030121975" ixy="0" ixz="0" iyy="0.186902413" iyz="0.000196586744" izz="0.157085301" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/tv_console_left_flap.glb" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="tv_console_left_flap_joint" type="revolute">
+    <parent link="tv_console" />
+    <child link="tv_console_left_flap" />
+    <origin xyz="-0.8 -0.177 0.055" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.570796327" effort="20" velocity="1" />
+    <dynamics damping="0.5" friction="0.15" />
+  </joint>
+  <link name="tv_console_centre_drawer">
+    <collision name="tv_console_centre_drawer_face">
+      <origin xyz="0 0.009 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.79 0.018 0.168" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_bottom">
+      <origin xyz="0 0.19 -0.068" rpy="0 0 0" />
+      <geometry>
+        <box size="0.752 0.344 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_back">
+      <origin xyz="0 0.356 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.752 0.012 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_left_wall">
+      <origin xyz="-0.37 0.184 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.332 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_right_wall">
+      <origin xyz="0.37 0.184 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.332 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_handle">
+      <origin xyz="0 -0.032 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.146 0.012 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_post_a">
+      <origin xyz="-0.064 -0.013 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_centre_drawer_post_b">
+      <origin xyz="0.064 -0.013 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0.1454947244 -0.02433453128" rpy="0 0 0" />
+      <mass value="4.6211858" />
+      <inertia ixx="0.0979472843" ixy="0" ixz="0" iyy="0.285490184" iyz="0.00469375089" izz="0.361880979" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/tv_console_centre_drawer.glb" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="tv_console_centre_drawer_joint" type="prismatic">
+    <parent link="tv_console" />
+    <child link="tv_console_centre_drawer" />
+    <origin xyz="0 -0.177 0.497" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.32" effort="80" velocity="0.25" />
+    <dynamics damping="4" friction="0.15" />
+  </joint>
+  <link name="tv_console_right_drawer">
+    <collision name="tv_console_right_drawer_face">
+      <origin xyz="0 0.009 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.79 0.018 0.168" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_bottom">
+      <origin xyz="0 0.19 -0.068" rpy="0 0 0" />
+      <geometry>
+        <box size="0.752 0.344 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_back">
+      <origin xyz="0 0.356 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.752 0.012 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_left_wall">
+      <origin xyz="-0.37 0.184 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.332 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_right_wall">
+      <origin xyz="0.37 0.184 0.003" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.332 0.13" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_handle">
+      <origin xyz="0 -0.032 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.146 0.012 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_post_a">
+      <origin xyz="-0.064 -0.013 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_drawer_post_b">
+      <origin xyz="0.064 -0.013 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0.1454947244 -0.02433453128" rpy="0 0 0" />
+      <mass value="4.6211858" />
+      <inertia ixx="0.0979472843" ixy="0" ixz="0" iyy="0.285490184" iyz="0.00469375089" izz="0.361880979" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/tv_console_right_drawer.glb" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="tv_console_right_drawer_joint" type="prismatic">
+    <parent link="tv_console" />
+    <child link="tv_console_right_drawer" />
+    <origin xyz="0.8 -0.177 0.497" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.32" effort="80" velocity="0.25" />
+    <dynamics damping="4" friction="0.15" />
+  </joint>
+  <link name="tv_console_right_flap">
+    <collision name="tv_console_right_flap_flap">
+      <origin xyz="0 0.009 0.171" rpy="0 0 0" />
+      <geometry>
+        <box size="0.79 0.018 0.342" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_flap_handle">
+      <origin xyz="0 -0.032 0.279" rpy="0 0 0" />
+      <geometry>
+        <box size="0.146 0.012 0.012" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_flap_post_a">
+      <origin xyz="-0.064 -0.013 0.279" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <collision name="tv_console_right_flap_post_b">
+      <origin xyz="0.064 -0.013 0.279" rpy="0 0 0" />
+      <geometry>
+        <box size="0.011 0.026 0.011" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0.00839631125 0.1727802327" rpy="0 0 0" />
+      <mass value="3.0657434" />
+      <inertia ixx="0.030121975" ixy="0" ixz="0" iyy="0.186902413" iyz="0.000196586744" izz="0.157085301" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/tv_console_right_flap.glb" />
+      </geometry>
+    </visual>
+  </link>
+  <joint name="tv_console_right_flap_joint" type="revolute">
+    <parent link="tv_console" />
+    <child link="tv_console_right_flap" />
+    <origin xyz="0.8 -0.177 0.055" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="1.570796327" effort="20" velocity="1" />
+    <dynamics damping="0.5" friction="0.15" />
+  </joint>
+</robot>

@@ -6,7 +6,9 @@ from pathlib import Path
 
 from build_site import local_path
 
-JSON_FILE_KEYS = {"mesh", "urdf", "trajectory", "asset", "doorAsset", "licenseFile", "noticeFile"}
+JSON_FILE_KEYS = {
+    "mesh", "urdf", "trajectory", "semantics", "asset", "doorAsset", "licenseFile", "noticeFile",
+}
 
 
 def json_references(value):

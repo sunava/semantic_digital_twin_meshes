@@ -1,0 +1,672 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "dimensions": [
+    3.05,
+    0.85,
+    1.81
+  ],
+  "notes": "Overall envelope includes the bench and closed pulls. Bay spacing, panel thickness and 90 degree swings estimated from long_self1\u20137. Lounge face points toward -Y.",
+  "surfaces": [
+    {
+      "name": "bench_seat_0",
+      "frame": "shelving_divider",
+      "height": 0.444,
+      "bounds": [
+        -1.51,
+        -0.9400000000000002,
+        0.06899999999999998,
+        0.40900000000000003
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "bench_seat_1",
+      "frame": "shelving_divider",
+      "height": 0.444,
+      "bounds": [
+        -0.91,
+        -0.14,
+        0.06899999999999998,
+        0.40900000000000003
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "bench_seat_2",
+      "frame": "shelving_divider",
+      "height": 0.444,
+      "bounds": [
+        -0.10999999999999999,
+        0.66,
+        0.06899999999999998,
+        0.40900000000000003
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "bench_cabinet_top",
+      "frame": "shelving_divider",
+      "height": 0.76,
+      "bounds": [
+        0.675,
+        1.5250000000000001,
+        0.0030000000000000027,
+        0.365
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "storage": [
+    {
+      "name": "lounge_0_0",
+      "center": [
+        -1.225,
+        -0.188,
+        0.199
+      ],
+      "size": [
+        0.5599999999999998,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_0_1",
+      "center": [
+        -1.225,
+        -0.188,
+        0.573
+      ],
+      "size": [
+        0.5599999999999998,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_0_2",
+      "center": [
+        -1.225,
+        -0.188,
+        0.947
+      ],
+      "size": [
+        0.5599999999999998,
+        0.35,
+        0.35399999999999987
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_1_0",
+      "center": [
+        -0.525,
+        -0.188,
+        0.199
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_1_1",
+      "center": [
+        -0.525,
+        -0.188,
+        0.573
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_1_3",
+      "center": [
+        -0.525,
+        -0.188,
+        1.2745
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.2610000000000001
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_2_0",
+      "center": [
+        0.275,
+        -0.188,
+        0.199
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_2_1",
+      "center": [
+        0.275,
+        -0.188,
+        0.573
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_2_2",
+      "center": [
+        0.275,
+        -0.188,
+        0.947
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.35399999999999987
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_3_0",
+      "center": [
+        0.8875000000000001,
+        -0.188,
+        0.199
+      ],
+      "size": [
+        0.38500000000000006,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_3_1",
+      "center": [
+        0.8875000000000001,
+        -0.188,
+        0.573
+      ],
+      "size": [
+        0.38500000000000006,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_3_2",
+      "center": [
+        0.8875000000000001,
+        -0.188,
+        0.947
+      ],
+      "size": [
+        0.38500000000000006,
+        0.35,
+        0.35399999999999987
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_3_3",
+      "center": [
+        0.8875000000000001,
+        -0.188,
+        1.2745
+      ],
+      "size": [
+        0.38500000000000006,
+        0.35,
+        0.2610000000000001
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_3_4",
+      "center": [
+        0.8875000000000001,
+        -0.188,
+        1.608
+      ],
+      "size": [
+        0.38500000000000006,
+        0.35,
+        0.3659999999999999
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_4_0",
+      "center": [
+        1.3125,
+        -0.188,
+        0.199
+      ],
+      "size": [
+        0.38499999999999984,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_4_1",
+      "center": [
+        1.3125,
+        -0.188,
+        0.573
+      ],
+      "size": [
+        0.38499999999999984,
+        0.35,
+        0.354
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_4_2",
+      "center": [
+        1.3125,
+        -0.188,
+        0.947
+      ],
+      "size": [
+        0.38499999999999984,
+        0.35,
+        0.35399999999999987
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_4_3",
+      "center": [
+        1.3125,
+        -0.188,
+        1.2745
+      ],
+      "size": [
+        0.38499999999999984,
+        0.35,
+        0.2610000000000001
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "lounge_4_4",
+      "center": [
+        1.3125,
+        -0.188,
+        1.608
+      ],
+      "size": [
+        0.38499999999999984,
+        0.35,
+        0.3659999999999999
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "bench_0_0",
+      "center": [
+        0.8875,
+        0.184,
+        0.199
+      ],
+      "size": [
+        0.385,
+        0.35,
+        0.356
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "bench_0_1",
+      "center": [
+        0.8875,
+        0.184,
+        0.479
+      ],
+      "size": [
+        0.385,
+        0.35,
+        0.16799999999999993
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "bench_0_2",
+      "center": [
+        0.8875,
+        0.184,
+        0.6595
+      ],
+      "size": [
+        0.385,
+        0.35,
+        0.16500000000000004
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "bench_1_0",
+      "center": [
+        1.3125,
+        0.184,
+        0.199
+      ],
+      "size": [
+        0.385,
+        0.35,
+        0.356
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "bench_1_1",
+      "center": [
+        1.3125,
+        0.184,
+        0.479
+      ],
+      "size": [
+        0.385,
+        0.35,
+        0.16799999999999993
+      ],
+      "frame": "shelving_divider"
+    },
+    {
+      "name": "bench_1_2",
+      "center": [
+        1.3125,
+        0.184,
+        0.6595
+      ],
+      "size": [
+        0.385,
+        0.35,
+        0.16500000000000004
+      ],
+      "frame": "shelving_divider"
+    }
+  ],
+  "joints": {
+    "shelving_divider_window_joint": {
+      "frame": "shelving_divider_window",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_window_handle",
+        "center": [
+          0.5359999999999998,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_lower_left_joint": {
+      "frame": "shelving_divider_lower_left",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_lower_left_handle",
+        "center": [
+          0.336,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_lower_right_joint": {
+      "frame": "shelving_divider_lower_right",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_lower_right_handle",
+        "center": [
+          -0.336,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_middle_left_joint": {
+      "frame": "shelving_divider_middle_left",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_middle_left_handle",
+        "center": [
+          0.336,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_middle_right_joint": {
+      "frame": "shelving_divider_middle_right",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_middle_right_handle",
+        "center": [
+          -0.336,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_upper_left_joint": {
+      "frame": "shelving_divider_upper_left",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_upper_left_handle",
+        "center": [
+          0.36100000000000004,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_upper_right_joint": {
+      "frame": "shelving_divider_upper_right",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_upper_right_handle",
+        "center": [
+          -0.3609999999999998,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_bench_left_joint": {
+      "frame": "shelving_divider_bench_left",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_bench_left_handle",
+        "center": [
+          0.36100000000000004,
+          0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_bench_right_joint": {
+      "frame": "shelving_divider_bench_right",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_bench_right_handle",
+        "center": [
+          -0.3609999999999998,
+          0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_aisle_grey_joint": {
+      "frame": "shelving_divider_aisle_grey",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_aisle_grey_handle",
+        "center": [
+          0.36100000000000004,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "shelving_divider_aisle_oak_joint": {
+      "frame": "shelving_divider_aisle_oak",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "shelving_divider_aisle_oak_handle",
+        "center": [
+          -0.3609999999999998,
+          -0.032,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  }
+}

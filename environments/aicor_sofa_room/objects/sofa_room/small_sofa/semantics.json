@@ -1,0 +1,37 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "dimensions": [
+    0.9398,
+    0.7874,
+    0.7239
+  ],
+  "notes": "Width is 37 inches, front-to-back depth is 31 inches and height is 28.5 inches. The seat height, arm thickness and blade profiles are estimates from four photographs.",
+  "surfaces": [
+    {
+      "name": "seat_1",
+      "frame": "small_sofa",
+      "height": 0.421,
+      "bounds": [
+        -0.2779,
+        0.2779,
+        -0.3762,
+        0.1862
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "collision": "seat_1"
+    }
+  ],
+  "storage": [],
+  "joints": {},
+  "body": "small_sofa",
+  "movable": true,
+  "physics": {
+    "massKilograms": 28.1100594,
+    "massEstimated": true
+  }
+}

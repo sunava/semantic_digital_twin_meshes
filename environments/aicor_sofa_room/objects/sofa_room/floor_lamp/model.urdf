@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="floor_lamp">
+  <link name="floor_lamp">
+    <collision name="foot_pad">
+      <origin xyz="0 0 0.0025" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.166" length="0.005" />
+      </geometry>
+    </collision>
+    <collision name="weighted_disc">
+      <origin xyz="0 0 0.0125" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.17" length="0.015" />
+      </geometry>
+    </collision>
+    <collision name="column">
+      <origin xyz="0 0 0.645" rpy="0 0 0" />
+      <geometry>
+        <box size="0.09 0.044 1.25" />
+      </geometry>
+    </collision>
+    <collision name="left_rod">
+      <origin xyz="-0.025 0 1.569" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.007" length="0.598" />
+      </geometry>
+    </collision>
+    <collision name="right_rod">
+      <origin xyz="0.025 0 1.569" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.007" length="0.598" />
+      </geometry>
+    </collision>
+    <collision name="uplight">
+      <origin xyz="0 0 1.904" rpy="0 0 0" />
+      <geometry>
+        <box size="0.62 0.36 0.072" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.5274392857" rpy="0 0 0" />
+      <mass value="14" />
+      <inertia ixx="8.179856657" ixy="0" ixz="0" iyy="8.236608623" iyz="0" izz="0.2361876167" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/floor_lamp.glb" />
+      </geometry>
+    </visual>
+  </link>
+</robot>

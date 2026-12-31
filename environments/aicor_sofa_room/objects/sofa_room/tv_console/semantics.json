@@ -1,0 +1,288 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "dimensions": [
+    2.4,
+    0.43,
+    0.6
+  ],
+  "notes": "240 \u00d7 43 cm footprint includes the closed pulls. Estimated height 60 cm, drawer extension 32 cm and flap rotation 90 degrees from TV_self1\u20136.",
+  "surfaces": [
+    {
+      "name": "top",
+      "frame": "tv_console",
+      "height": 0.6,
+      "bounds": [
+        -1.2,
+        1.2,
+        -0.155,
+        0.215
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "left_tray",
+      "frame": "tv_console_left_drawer",
+      "height": -0.062,
+      "bounds": [
+        -0.364,
+        0.364,
+        0.017999999999999988,
+        0.35
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "centre_tray",
+      "frame": "tv_console_centre_drawer",
+      "height": -0.062,
+      "bounds": [
+        -0.364,
+        0.364,
+        0.017999999999999988,
+        0.35
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "right_tray",
+      "frame": "tv_console_right_drawer",
+      "height": -0.062,
+      "bounds": [
+        -0.364,
+        0.364,
+        0.017999999999999988,
+        0.35
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "storage": [
+    {
+      "name": "centre_0",
+      "center": [
+        0,
+        0.023,
+        0.135
+      ],
+      "size": [
+        0.78,
+        0.35,
+        0.162
+      ],
+      "frame": "tv_console"
+    },
+    {
+      "name": "centre_1",
+      "center": [
+        0,
+        0.023,
+        0.313
+      ],
+      "size": [
+        0.78,
+        0.35,
+        0.162
+      ],
+      "frame": "tv_console"
+    },
+    {
+      "name": "left_drawer",
+      "center": [
+        0,
+        0.184,
+        0.003
+      ],
+      "size": [
+        0.728,
+        0.332,
+        0.13
+      ],
+      "frame": "tv_console_left_drawer"
+    },
+    {
+      "name": "left_cabinet",
+      "center": [
+        -0.8,
+        0.023,
+        0.224
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.34
+      ],
+      "frame": "tv_console"
+    },
+    {
+      "name": "centre_drawer",
+      "center": [
+        0,
+        0.184,
+        0.003
+      ],
+      "size": [
+        0.728,
+        0.332,
+        0.13
+      ],
+      "frame": "tv_console_centre_drawer"
+    },
+    {
+      "name": "right_drawer",
+      "center": [
+        0,
+        0.184,
+        0.003
+      ],
+      "size": [
+        0.728,
+        0.332,
+        0.13
+      ],
+      "frame": "tv_console_right_drawer"
+    },
+    {
+      "name": "right_cabinet",
+      "center": [
+        0.8,
+        0.023,
+        0.224
+      ],
+      "size": [
+        0.76,
+        0.35,
+        0.34
+      ],
+      "frame": "tv_console"
+    }
+  ],
+  "joints": {
+    "tv_console_left_drawer_joint": {
+      "frame": "tv_console_left_drawer",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "tv_console_left_drawer_handle",
+        "center": [
+          0,
+          -0.032,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "tv_console_left_flap_joint": {
+      "frame": "tv_console_left_flap",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "tv_console_left_flap_handle",
+        "center": [
+          0,
+          -0.032,
+          0.279
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "tv_console_centre_drawer_joint": {
+      "frame": "tv_console_centre_drawer",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "tv_console_centre_drawer_handle",
+        "center": [
+          0,
+          -0.032,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "tv_console_right_drawer_joint": {
+      "frame": "tv_console_right_drawer",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "tv_console_right_drawer_handle",
+        "center": [
+          0,
+          -0.032,
+          0
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "tv_console_right_flap_joint": {
+      "frame": "tv_console_right_flap",
+      "travelEstimated": true,
+      "handle": {
+        "collision": "tv_console_right_flap_handle",
+        "center": [
+          0,
+          -0.032,
+          0.279
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  }
+}

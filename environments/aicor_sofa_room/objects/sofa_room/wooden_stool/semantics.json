@@ -1,0 +1,52 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "dimensions": [
+    0.32,
+    0.32,
+    0.46
+  ],
+  "notes": "32 cm square, 46 cm high. The hollow underside is open. Wall thickness and strap size estimated.",
+  "surfaces": [
+    {
+      "name": "seat",
+      "frame": "wooden_stool",
+      "height": 0.46,
+      "bounds": [
+        -0.16,
+        0.16,
+        -0.16,
+        0.16
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "collision": "seat"
+    }
+  ],
+  "storage": [
+    {
+      "name": "underside",
+      "center": [
+        0,
+        0,
+        0.22
+      ],
+      "size": [
+        0.278,
+        0.278,
+        0.44
+      ],
+      "frame": "wooden_stool"
+    }
+  ],
+  "joints": {},
+  "body": "wooden_stool",
+  "movable": true,
+  "physics": {
+    "massKilograms": 8.650944,
+    "massEstimated": true
+  }
+}

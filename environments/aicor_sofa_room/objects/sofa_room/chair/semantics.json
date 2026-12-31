@@ -1,0 +1,36 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "chair": {
+    "body": "chair",
+    "type": "backless_stool",
+    "movable": true,
+    "dimensions": [0.4, 0.4, 0.5],
+    "dimensionsEstimated": true,
+    "origin": "Floor level at the centre of the four glides",
+    "seat": {
+      "meshNode": "Oak seat",
+      "collision": "seat",
+      "material": "oak",
+      "thickness": 0.02,
+      "surface": {
+        "frame": "chair",
+        "height": 0.5,
+        "bounds": [-0.2, 0.2, -0.2, 0.2],
+        "normal": [0, 0, 1]
+      }
+    },
+    "frame": {
+      "material": "chrome-plated steel",
+      "tubeWidth": 0.015,
+      "outerWidth": 0.394,
+      "outerDepth": 0.394,
+      "glideHeight": 0.004
+    }
+  },
+  "physics": {
+    "massKilograms": 4.387114,
+    "inertia": "Estimated from a solid oak seat, hollow steel tubes, underside strip and glides",
+    "collisionGeometry": "Separate boxes for the seat, underside strip, rails and uprights, plus four cylindrical glides"
+  }
+}

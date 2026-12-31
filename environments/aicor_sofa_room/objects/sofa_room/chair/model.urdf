@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="aicor_chair">
+  <link name="chair">
+    <visual>
+      <geometry>
+        <mesh filename="assets/chair.glb" />
+      </geometry>
+    </visual>
+    <collision name="seat">
+      <origin xyz="0 0 0.49" />
+      <geometry>
+        <box size="0.4 0.4 0.02" />
+      </geometry>
+    </collision>
+    <collision name="underside_strip">
+      <origin xyz="0 0 0.4785" />
+      <geometry>
+        <box size="0.31 0.022 0.003" />
+      </geometry>
+    </collision>
+    <collision name="upper_front">
+      <origin xyz="0 -0.1895 0.4725" />
+      <geometry>
+        <box size="0.394 0.015 0.015" />
+      </geometry>
+    </collision>
+    <collision name="upper_rear">
+      <origin xyz="0 0.1895 0.4725" />
+      <geometry>
+        <box size="0.394 0.015 0.015" />
+      </geometry>
+    </collision>
+    <collision name="upper_left">
+      <origin xyz="-0.1895 0 0.4725" />
+      <geometry>
+        <box size="0.015 0.364 0.015" />
+      </geometry>
+    </collision>
+    <collision name="upper_right">
+      <origin xyz="0.1895 0 0.4725" />
+      <geometry>
+        <box size="0.015 0.364 0.015" />
+      </geometry>
+    </collision>
+    <collision name="lower_front">
+      <origin xyz="0 -0.1895 0.0115" />
+      <geometry>
+        <box size="0.394 0.015 0.015" />
+      </geometry>
+    </collision>
+    <collision name="lower_rear">
+      <origin xyz="0 0.1895 0.0115" />
+      <geometry>
+        <box size="0.394 0.015 0.015" />
+      </geometry>
+    </collision>
+    <collision name="lower_left">
+      <origin xyz="-0.1895 0 0.0115" />
+      <geometry>
+        <box size="0.015 0.364 0.015" />
+      </geometry>
+    </collision>
+    <collision name="lower_right">
+      <origin xyz="0.1895 0 0.0115" />
+      <geometry>
+        <box size="0.015 0.364 0.015" />
+      </geometry>
+    </collision>
+    <collision name="upright_front_left">
+      <origin xyz="-0.1895 -0.1895 0.242" />
+      <geometry>
+        <box size="0.015 0.015 0.446" />
+      </geometry>
+    </collision>
+    <collision name="glide_front_left">
+      <origin xyz="-0.1895 -0.1895 0.002" />
+      <geometry>
+        <cylinder radius="0.0073" length="0.004" />
+      </geometry>
+    </collision>
+    <collision name="upright_rear_left">
+      <origin xyz="-0.1895 0.1895 0.242" />
+      <geometry>
+        <box size="0.015 0.015 0.446" />
+      </geometry>
+    </collision>
+    <collision name="glide_rear_left">
+      <origin xyz="-0.1895 0.1895 0.002" />
+      <geometry>
+        <cylinder radius="0.0073" length="0.004" />
+      </geometry>
+    </collision>
+    <collision name="upright_front_right">
+      <origin xyz="0.1895 -0.1895 0.242" />
+      <geometry>
+        <box size="0.015 0.015 0.446" />
+      </geometry>
+    </collision>
+    <collision name="glide_front_right">
+      <origin xyz="0.1895 -0.1895 0.002" />
+      <geometry>
+        <cylinder radius="0.0073" length="0.004" />
+      </geometry>
+    </collision>
+    <collision name="upright_rear_right">
+      <origin xyz="0.1895 0.1895 0.242" />
+      <geometry>
+        <box size="0.015 0.015 0.446" />
+      </geometry>
+    </collision>
+    <collision name="glide_rear_right">
+      <origin xyz="0.1895 0.1895 0.002" />
+      <geometry>
+        <cylinder radius="0.0073" length="0.004" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.3691565" />
+      <mass value="4.387114" />
+      <inertia ixx="0.24284710" iyy="0.24300571" izz="0.18092620" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+</robot>

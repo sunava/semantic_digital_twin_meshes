@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="wooden_stool">
+  <link name="wooden_stool">
+    <collision name="seat">
+      <origin xyz="0 0 0.45" rpy="0 0 0" />
+      <geometry>
+        <box size="0.32 0.32 0.02" />
+      </geometry>
+    </collision>
+    <collision name="left_panel">
+      <origin xyz="-0.149 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.318 0.44" />
+      </geometry>
+    </collision>
+    <collision name="front_panel">
+      <origin xyz="0 -0.149 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.44" />
+      </geometry>
+    </collision>
+    <collision name="right_panel">
+      <origin xyz="0.149 0 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.318 0.44" />
+      </geometry>
+    </collision>
+    <collision name="rear_panel">
+      <origin xyz="0 0.149 0.22" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.44" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.2575701889" rpy="0 0 0" />
+      <mass value="8.650944" />
+      <inertia ixx="0.299026173" ixy="0" ixz="0" iyy="0.299026173" iyz="0" izz="0.239331532" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="assets/wooden_stool.glb" />
+      </geometry>
+    </visual>
+  </link>
+</robot>

@@ -1,0 +1,19 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "dimensions": [
+    0.62,
+    0.36,
+    1.94
+  ],
+  "notes": "All dimensions are estimates from two photographs. The origin is at the floor centre of the circular foot. The switch faces -Y.",
+  "surfaces": [],
+  "storage": [],
+  "joints": {},
+  "body": "floor_lamp",
+  "movable": true,
+  "physics": {
+    "massKilograms": 14.0,
+    "massEstimated": true
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "units": "metres",
+  "upAxis": "Z",
+  "dimensions": [
+    2.04,
+    0.7874,
+    0.7239
+  ],
+  "notes": "Width is 204 cm, front-to-back depth is 31 inches and height is 28.5 inches. The seat height, arm thickness and blade profiles are estimates from five photographs.",
+  "surfaces": [
+    {
+      "name": "seat_1",
+      "frame": "large_sofa",
+      "height": 0.421,
+      "bounds": [
+        -0.828,
+        -0.296,
+        -0.3762,
+        0.1862
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "collision": "seat_1"
+    },
+    {
+      "name": "seat_2",
+      "frame": "large_sofa",
+      "height": 0.421,
+      "bounds": [
+        -0.266,
+        0.266,
+        -0.3762,
+        0.1862
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "collision": "seat_2"
+    },
+    {
+      "name": "seat_3",
+      "frame": "large_sofa",
+      "height": 0.421,
+      "bounds": [
+        0.296,
+        0.828,
+        -0.3762,
+        0.1862
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "collision": "seat_3"
+    }
+  ],
+  "storage": [],
+  "joints": {},
+  "body": "large_sofa",
+  "movable": true,
+  "physics": {
+    "massKilograms": 52.1862916,
+    "massEstimated": true
+  }
+}

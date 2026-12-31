@@ -1,0 +1,135 @@
+{
+  "framesPerSecond": 1,
+  "frames": [
+    {
+      "shelving_divider_window_joint": 0,
+      "shelving_divider_lower_left_joint": 0,
+      "shelving_divider_lower_right_joint": 0,
+      "shelving_divider_middle_left_joint": 0,
+      "shelving_divider_middle_right_joint": 0,
+      "shelving_divider_upper_left_joint": 0,
+      "shelving_divider_upper_right_joint": 0,
+      "shelving_divider_bench_left_joint": 0,
+      "shelving_divider_bench_right_joint": 0,
+      "shelving_divider_aisle_grey_joint": 0,
+      "shelving_divider_aisle_oak_joint": 0,
+      "tv_console_left_drawer_joint": 0,
+      "tv_console_left_flap_joint": 0,
+      "tv_console_centre_drawer_joint": 0,
+      "tv_console_right_drawer_joint": 0,
+      "tv_console_right_flap_joint": 0
+    }
+  ],
+  "objects": [
+    {
+      "large_sofa_1": [
+        2.15,
+        4.15,
+        0,
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "small_sofa_1": [
+        1.7,
+        1.95,
+        0,
+        0,
+        0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "small_sofa_2": [
+        2.8,
+        1.95,
+        0,
+        0,
+        0,
+        1.0,
+        6.123233995736766e-17
+      ],
+      "small_sofa_3": [
+        3.9,
+        3.1,
+        0,
+        0,
+        0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "wooden_stool_1": [
+        1.5,
+        3.04,
+        0,
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "wooden_stool_2": [
+        2,
+        3.04,
+        0,
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "wooden_stool_3": [
+        2.5,
+        3.04,
+        0,
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "wooden_stool_4": [
+        3,
+        3.04,
+        0,
+        0,
+        0,
+        0.0,
+        1.0
+      ],
+      "floor_lamp_1": [
+        0.33,
+        4.4,
+        0,
+        0,
+        0,
+        0.7071067811865475,
+        0.7071067811865476
+      ],
+      "floor_lamp_2": [
+        7.67,
+        4.4,
+        0,
+        0,
+        0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "chair_1": [
+        7.63,
+        0.55,
+        0,
+        0,
+        0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "chair_2": [
+        7.63,
+        1.14,
+        0,
+        0,
+        0,
+        -0.7071067811865475,
+        0.7071067811865476
+      ]
+    }
+  ]
+}

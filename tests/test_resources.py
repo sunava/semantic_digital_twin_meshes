@@ -13,7 +13,7 @@ class ResourceTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.root = Path(self.temp.name)
+        self.root = Path(self.temp.name).resolve()
         for relative in LEGACY_PATHS.values():
             (self.root / relative).mkdir(parents=True, exist_ok=True)
         self.device = self.root / 'objects/laboratory/centrifuge'
@@ -34,6 +34,12 @@ class ResourceTests(unittest.TestCase):
     def test_missing_scene_reference_is_reported(self):
         (self.environment / 'trajectory.json').unlink()
         with self.assertRaisesRegex(ValueError, 'Missing resource.*trajectory.json'):
+            validate(self.root)
+
+    def test_missing_semantics_reference_is_reported(self):
+        scene = self.environment / 'scene.json'
+        scene.write_text(json.dumps({'semantics': 'semantics.json'}))
+        with self.assertRaisesRegex(ValueError, 'Missing resource.*semantics.json'):
             validate(self.root)
 
     def test_missing_device_mesh_is_reported(self):
